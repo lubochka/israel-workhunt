@@ -31,7 +31,7 @@ def plan(root=ROOT):
     if manifest.get("versions") or manifest.get("historical_references"):
         raise ValueError("Shared CV manifest template must remain empty")
     updates = {}
-    authorities = {"MANUAL_DISCOVERY.md": "sources/MANUAL_DISCOVERY.md", "manual-discovery.json": "sources/manual-discovery.json", "context.md": "docs/skills/WORKHUNT_CONTEXT.md", "playbook.md": "JOB_SEARCH_PLAYBOOK.md", "tracking.md": "docs/skills/JOB_TRACKING.md", "opportunity-sources.json": "sources/opportunity-sources.json", "third-party-notices.md": "THIRD_PARTY_NOTICES.md", "upstream-license.txt": "sources/upstream/israel-job-search/LICENSE", "FREELANCE_PROJECT_SOURCES.md": "docs/FREELANCE_PROJECT_SOURCES.md", "REMOTE_JOB_FEEDS.md": "docs/REMOTE_JOB_FEEDS.md"}
+    authorities = {"MANUAL_DISCOVERY.md": "sources/MANUAL_DISCOVERY.md", "manual-discovery.json": "sources/manual-discovery.json", "context.md": "docs/skills/WORKHUNT_CONTEXT.md", "playbook.md": "JOB_SEARCH_PLAYBOOK.md", "tracking.md": "docs/skills/JOB_TRACKING.md", "opportunity-sources.json": "sources/opportunity-sources.json", "third-party-notices.md": "THIRD_PARTY_NOTICES.md", "upstream-license.txt": "sources/upstream/israel-job-search/LICENSE", "FREELANCE_PROJECT_SOURCES.md": "docs/FREELANCE_PROJECT_SOURCES.md", "REMOTE_JOB_FEEDS.md": "docs/REMOTE_JOB_FEEDS.md", "JOBSWORM_REFERENCE.md": "sources/JOBSWORM_REFERENCE.md", "jobsworm-seed-review.json": "sources/upstream/jobsworm/seed-review.json", "jobsworm-license.txt": "sources/upstream/jobsworm/LICENSE"}
     for package in packages(root):
         for dest, source in authorities.items():
             text = (root / source).read_text(encoding="utf-8")
@@ -43,6 +43,22 @@ def plan(root=ROOT):
                 text = text.replace("(ANGULAR_COMPANIES_ISRAEL.md)", "(" + guide + ")")
             elif dest == "third-party-notices.md":
                 text = text.replace("(sources/upstream/israel-job-search/LICENSE)", "(upstream-license.txt)")
+                text = text.replace("(sources/upstream/jobsworm/LICENSE)", "(jobsworm-license.txt)")
+                text = text.replace("(sources/JOBSWORM_REFERENCE.md)", "(JOBSWORM_REFERENCE.md)")
+            elif dest == "JOBSWORM_REFERENCE.md":
+                text = text.replace("(upstream/jobsworm/LICENSE)", "(jobsworm-license.txt)")
+                text = text.replace("(upstream/jobsworm/seed-review.json)", "(jobsworm-seed-review.json)")
+            elif dest == "jobsworm-seed-review.json":
+                receipt = json.loads(text)
+                receipt["upstream"]["license_file"] = "jobsworm-license.txt"
+                text = json.dumps(receipt, ensure_ascii=False, indent=2) + "\n"
+            elif dest == "manual-discovery.json":
+                catalog = json.loads(text)
+                for item in catalog["sources"]:
+                    provenance = item.get("directory_provenance", {})
+                    if provenance.get("license_file") == "upstream/jobsworm/LICENSE":
+                        provenance["license_file"] = "jobsworm-license.txt"
+                text = json.dumps(catalog, ensure_ascii=False, indent=2) + "\n"
             elif dest == "opportunity-sources.json":
                 catalog = json.loads(text)
                 for item in catalog["sources"]:

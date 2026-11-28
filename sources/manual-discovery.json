@@ -10,7 +10,136 @@
     "license_declared": "The Unlicense",
     "license_source": "https://github.com/engineerapart/TheRemoteFreelancer/blob/849f6c6c3b080bfbf9cd0722e72a8cfcf5aee407/LICENSE"
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "workable_public_board",
+      "name": "Workable public job board",
+      "website": "https://jobs.workable.com",
+      "aliases": [
+        "Workable",
+        "Workable public board"
+      ],
+      "opportunity_kind": "employment_jobs",
+      "discovery_method": "manual_public_search_and_specific_opportunity_review",
+      "priority": "candidate_configured",
+      "endpoints": [],
+      "channel_roles": [
+        "job_board"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "lifecycle_state": "unverified",
+      "manual_routes": [
+        {
+          "url": "https://jobs.workable.com",
+          "purpose": "Repository-referenced public discovery candidate; verify current access and exact roles during an authorized search",
+          "access": "public_manual_unverified",
+          "automated": false,
+          "method": "public_page"
+        }
+      ],
+      "directory_provenance": {
+        "repository": "https://github.com/baldiga/jobsworm",
+        "revision": "cee7dc5d9267bab98d9af00e2ef904f6d20e6c52",
+        "file": "apps/worker/jobswarm_scrape/sources/workable.py",
+        "source_url": "https://github.com/baldiga/jobsworm/blob/cee7dc5d9267bab98d9af00e2ef904f6d20e6c52/apps/worker/jobswarm_scrape/sources/workable.py",
+        "contribution": "Historical source discovery and limitations; no collector code imported",
+        "credit": "Amir Baldiga",
+        "license_declared": "MIT",
+        "license_file": "upstream/jobsworm/LICENSE"
+      },
+      "evidence": {
+        "status": "repo_reference_unverified",
+        "method": "pinned_repository_source_review",
+        "date": "2026-11-28",
+        "observation": "Pinned repository implementation describes a public board across Workable customers. This review did not open the live board or probe its API."
+      },
+      "runtime_check": {
+        "status": "not_run",
+        "live_access_verified": false,
+        "current_terms_verified": false
+      },
+      "freshness": "Use the resolved active brief and its saved source windows; shared manual preferences remain empty. An exact opportunity needs a supported publication or genuine refresh event; repository review and feed generation are not job dates. A configured extended source window requires independent exact opportunity membership under the existing contract; this directory entry grants none.",
+      "limitations": [
+        "Historical implementation reports a 20-result cap and ignored offset; query unions do not establish complete coverage.",
+        "Historical location queries rank rather than strictly filter. Verify each exact listing against the current private country and work-path policy.",
+        "Upstream probes add 24 city queries and 24 role queries (48 total), not a cross product.",
+        "Specific listing, full requirements, date event and actual application route require current verification."
+      ],
+      "references": [
+        "https://jobs.workable.com",
+        "https://github.com/baldiga/jobsworm/blob/cee7dc5d9267bab98d9af00e2ef904f6d20e6c52/apps/worker/jobswarm_scrape/sources/workable.py"
+      ],
+      "guide": "JOBSWORM_REFERENCE.md"
+    },
+    {
+      "id": "drushimavodot",
+      "name": "Drushim-Avodot",
+      "website": "https://www.drushimavodot.co.il",
+      "aliases": [
+        "Drushim Avodot"
+      ],
+      "opportunity_kind": "employment_jobs",
+      "discovery_method": "manual_public_search_and_specific_opportunity_review",
+      "priority": "candidate_configured",
+      "endpoints": [],
+      "channel_roles": [
+        "job_board"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "lifecycle_state": "unverified",
+      "manual_routes": [
+        {
+          "url": "https://www.drushimavodot.co.il",
+          "purpose": "Repository-referenced public discovery candidate; verify current access and exact roles during an authorized search",
+          "access": "public_manual_unverified",
+          "automated": false,
+          "method": "public_page",
+          "applicability": {
+            "eligible_countries_any": [
+              "IL"
+            ]
+          }
+        }
+      ],
+      "directory_provenance": {
+        "repository": "https://github.com/baldiga/jobsworm",
+        "revision": "cee7dc5d9267bab98d9af00e2ef904f6d20e6c52",
+        "file": "apps/worker/jobswarm_scrape/sources/drushimavodot.py",
+        "source_url": "https://github.com/baldiga/jobsworm/blob/cee7dc5d9267bab98d9af00e2ef904f6d20e6c52/apps/worker/jobswarm_scrape/sources/drushimavodot.py",
+        "contribution": "Historical source discovery and limitations; no collector code imported",
+        "credit": "Amir Baldiga",
+        "license_declared": "MIT",
+        "license_file": "upstream/jobsworm/LICENSE"
+      },
+      "evidence": {
+        "status": "repo_reference_unverified",
+        "method": "pinned_repository_source_review",
+        "date": "2026-11-28",
+        "observation": "Pinned repository implementation documents a general Israeli board and partner feed. Current public access, partnership and terms were not verified."
+      },
+      "runtime_check": {
+        "status": "not_run",
+        "live_access_verified": false,
+        "current_terms_verified": false
+      },
+      "freshness": "Use the resolved active brief and its saved source windows; shared manual preferences remain empty. An exact opportunity needs a supported publication or genuine refresh event; repository review and feed generation are not job dates. A configured extended source window requires independent exact opportunity membership under the existing contract; this directory entry grants none.",
+      "limitations": [
+        "Distinct from Drushim/Yad2; do not alias or merge these source identities.",
+        "General board includes non-technical work; compare actual duties with the explicitly configured role policy.",
+        "Retain original partner attribution URL separately from canonical identity; published_at and expires_at describe different events.",
+        "Specific listing, full requirements, date event and actual application route require current verification."
+      ],
+      "references": [
+        "https://www.drushimavodot.co.il",
+        "https://github.com/baldiga/jobsworm/blob/cee7dc5d9267bab98d9af00e2ef904f6d20e6c52/apps/worker/jobswarm_scrape/sources/drushimavodot.py"
+      ],
+      "guide": "JOBSWORM_REFERENCE.md"
+    }
+  ],
   "source_overrides": {},
   "lifecycle_references": [
     {

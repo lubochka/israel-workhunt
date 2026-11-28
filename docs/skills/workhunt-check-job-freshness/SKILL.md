@@ -9,3 +9,5 @@ Read the private profile/evidence ledger and `docs/skills/WORKHUNT_CONTEXT.md` i
 
 
 Read [workflow](references/workflow.md) for this task, then use [record](assets/record.md) for the requested local output. Keep completed records in `.workhunt/`. Do not count this template as a completed check.
+
+Apply source-specific date semantics only to the documented channel. Follow the [ATS and repository-reference cautions](references/workflow.md#ats-and-repository-reference-cautions): retain original publication and provider update separately rather than adopting an upstream collapsed `postedAt` value. Historical API delays do not establish website or email delays and do not authorize monitoring.

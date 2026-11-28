@@ -11,3 +11,5 @@ Read the private profile/evidence ledger and `docs/skills/WORKHUNT_CONTEXT.md` i
 Read [workflow](references/workflow.md) for this task, then use [record](assets/record.md) for the requested local output. Keep completed records in `.workhunt/`. Do not count this template as a completed check.
 
 An exact linked `proposal_observed` form may supply work-eligibility evidence only for a project, with matched ID/client/listing/navigation/evidence/time. Employment needs its own valid application route. Generic network or agency intake is source-access material; an exact agency vacancy at `agency_screening` remains subject to all normal gates.
+
+Distinguish a technically inaccessible page from employer-confirmed closure. A timeout, non-200 response, shell or generic redirect remains unverified; an exact vacancy tombstone needs its identity and wording recorded. HTTP 200 alone does not prove a live vacancy or specific form. Never copy a link-checker default that labels ambiguous responses alive. Record uncertainty precisely; do not bypass access controls or guess credentials.

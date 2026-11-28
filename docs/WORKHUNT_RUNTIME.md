@@ -24,7 +24,7 @@ Read the current private `work_location_policy` separately from saved freshness:
 
 ## Manual planning, recipient drafts and supplied outcomes
 
-Read [manual discovery](../sources/MANUAL_DISCOVERY.md) for 28 source entries and scoped historical access evidence. Public catalogs resolve from the shared release root, independently of private `.workhunt` records. An explicit `--shared-root` can select the public catalog for offline planning; outcomes use the same workspace resolver, so missing private catalog copies never silently disable source aliases.
+Read [manual discovery](../sources/MANUAL_DISCOVERY.md) for 30 effective source entries: the unchanged 28-source base plus Workable public board and Drushim-Avodot in the manual supplement. Both additions retain `repo_reference_unverified`; no current access, terms, source API or application route was checked. The existing offline resolver merges these records without a collector change. [Jobsworm guidance](../sources/JOBSWORM_REFERENCE.md) also preserves historical portfolio references and an independently repeated static comparison: 289 seed rows map to 283 existing identities, leaving all 288 employer boards unchanged. Source choices and manual windows remain explicit private settings; catalog presence grants neither enablement nor execution authority. Public catalogs resolve from the shared release root, independently of private `.workhunt` records. An explicit `--shared-root` can select the public catalog for offline planning; outcomes use the same workspace resolver, so missing private catalog copies never silently disable source aliases.
 
 ```text
 python skills/workhunt-search/scripts/discovery_routes.py WORKSPACE --source Arc --source CodementorX --employer CodeValue

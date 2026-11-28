@@ -44,11 +44,19 @@ The raw employer snapshot and a sanitized normalized shared seed are bundled. Th
 
 The upstream **MIT notice is retained unchanged** at [sources/upstream/israel-job-search/LICENSE](sources/upstream/israel-job-search/LICENSE), including `Copyright (c) 2026 israel-job-search contributors`. The personal acknowledgement of Itai accompanies that collective copyright notice. Imported registry provenance retains the upstream repository, revision, source URL, snapshot hash, and MIT attribution.
 
+## Amir Baldiga and Jobsworm
+
+**Amir Baldiga's [Jobsworm](https://github.com/baldiga/jobsworm/tree/cee7dc5d9267bab98d9af00e2ef904f6d20e6c52)** contributes the two manual source references (Workable public board and Drushim-Avodot), sixteen historical portfolio-directory links, seed-derived identity comparison data and methods adapted into eight existing skills. The [integration reference](sources/JOBSWORM_REFERENCE.md) distinguishes these contributions from current source access or opportunity verification. The upstream revision is `cee7dc5d9267bab98d9af00e2ef904f6d20e6c52`.
+
+The unchanged [MIT notice](sources/upstream/jobsworm/LICENSE) includes `Copyright (c) 2026 Amir Baldiga`. Keep it with the comparison data and packaged references, separately from Workhunt's AGPL-3.0-only license and the Ahiraz/Techmap/TheRemoteFreelancer provenance. No upstream runtime, raw seed tokens, private records or live job dataset was imported.
+
+The upstream [brand notice](https://github.com/baldiga/jobsworm/blob/cee7dc5d9267bab98d9af00e2ef904f6d20e6c52/docs/brand/NOTICE.md) excludes the Jobsworm name, Wormy mascot, logos and brand artwork from its open license. The name is used only to identify and credit the source; no artwork, product branding or endorsement is adopted.
+
 ## eranshmil and angular-companies-israel
 
 **[eranshmil](https://github.com/eranshmil) and the contributors to [angular-companies-israel](https://github.com/eranshmil/angular-companies-israel)** supplied the historical Angular employer directory. Workhunt imports all **83 company rows** from revision [`3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd`](https://github.com/eranshmil/angular-companies-israel/tree/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd), dated 2024-08-13, preserving their source values and 77 original Jobs URLs. The exact [README snapshot](https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md) and [CC0-1.0 license](https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/LICENSE) are bundled under `sources/upstream/angular-companies-israel/` without changing their bytes or license.
 
-This contribution is company-directory data, not upstream runtime code or current job evidence. Workhunt adds manual-route integration, explicit unchecked/unavailable states, source-attributed route/lifecycle observations and registry-overlap references. CC0 remains separate from project-owned AGPL-3.0-only material. The 83 rows do not alter the 288-board ATS seed or 28-source opportunity catalog, activate collection, or establish candidate fit, current hiring or eligibility.
+This contribution is company-directory data, not upstream runtime code or current job evidence. Workhunt adds manual-route integration, explicit unchecked/unavailable states, source-attributed route/lifecycle observations and registry-overlap references. CC0 remains separate from project-owned AGPL-3.0-only material. The 83 rows do not alter the 288-board ATS seed or 28-source base opportunity catalog, activate collection, or establish candidate fit, current hiring or eligibility.
 
 ## Other sources
 

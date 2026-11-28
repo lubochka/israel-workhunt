@@ -18,6 +18,8 @@ Keep employment `required_stack` separate from explicitly confirmed client-proje
 
 For an explicit manual report, show new promising projects within the selected policy with evidenced fit of at least 75% but unresolved independent checks as separate unverified notes: score/gaps, exact link, missing evidence and next check. They count zero qualified matches and receive no recommendation letter. This does not add a renderer feature, change notification silence or create an alert.
 
+Read every labeled description, requirements and additional section before scoring; a list summary with missing details cannot establish fit. Distinguish mandatory criteria, accepted alternatives and preferences, and assess actual hiring/client intent and duties rather than titles or tags alone. Preserve supported, missing and unverified required criteria separately from preferences. Upstream keyword or matching scores never replace the exact 75% calculation against private candidate evidence or the independent role, eligibility, degree, freshness, route and history gates.
+
 ## Workspace resolution
 
 Run this skill's `scripts/resolve_workspace.py [--workspace PATH]` when the workspace is uncertain. Precedence is explicit path, current checkout, then private `workspace.local.json` fallback; `workspace.json` is an unbound portable descriptor. Shared references under `references/workspace/` point to exact files in that resolved workspace; private records and CVs are never bundled. Keep automatic skill selection enabled.

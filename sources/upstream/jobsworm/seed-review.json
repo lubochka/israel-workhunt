@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-11-28",
+  "status": "independent_public_static_identity_comparison_only",
+  "upstream": {
+    "repository": "https://github.com/baldiga/jobsworm",
+    "revision": "cee7dc5d9267bab98d9af00e2ef904f6d20e6c52",
+    "file": "data/companies.seed.json",
+    "source_url": "https://github.com/baldiga/jobsworm/blob/cee7dc5d9267bab98d9af00e2ef904f6d20e6c52/data/companies.seed.json",
+    "source_utf8_sha256": "cdc69039da2908835d710df1ef094b0daaf1c0331624d5212954bfc13bd39670",
+    "license": "MIT",
+    "attribution": "Copyright (c) 2026 Amir Baldiga",
+    "license_file": "LICENSE",
+    "git_blob_sha": "5c71d7e1678bba7b3f0457c0a750a4a0bda8d209"
+  },
+  "compared_registry": {
+    "repository": "https://github.com/lubochka/israel-workhunt",
+    "revision": "b8e7719f0358ccc41f5ea15e6994852ed1380778",
+    "path": "sources/employer-boards.json",
+    "sha256": "b75f02c0209f97c534d62011df4a8243b50344cfa861a95b9ce92d173d8e29e3",
+    "stored_key_vs_derived_key_mismatches": [],
+    "overrides_checked": false,
+    "git_blob_sha": "d2bc67c84fdd5dc147d7a7b2e504b8617ded23ef",
+    "matches_pinned_public_tree_blob": true,
+    "initial_comparison_revision": "f511472cd2669012c8877b60090abf7af4ca72f1"
+  },
+  "method": [
+    "Normalize host case, leading www. and trailing dot; keep subdomains distinct. Exclude bit.ly as an employer-domain identity.",
+    "Derive provider:region:tenant from ats_provider and the tenant prefix of ats_token before ::. Case-fold tenant. Greenhouse/Lever retain EU when careers/feed host explicitly contains .eu.; otherwise the snapshot US host/default is retained. Other providers use empty region.",
+    "Compare normalized domains and public careers-board identities first, then exact provider/region/tenant from the pinned seed to all current registry keys. No fuzzy-name-only merges.",
+    "Count unique board keys separately from rows; inspect alternative-domain and shared-key groups. Preserve existing registry entries and local overrides, including identities absent upstream.",
+    "Reproduce unique_identity_sha256 by UTF-8 encoding the lexically sorted unique key list as compact JSON with separators comma and colon; no trailing newline."
+  ],
+  "counts": {
+    "upstream_rows": 289,
+    "upstream_provider_rows": {
+      "ashby": 27,
+      "comeet": 172,
+      "greenhouse": 65,
+      "lever": 11,
+      "recruitee": 3,
+      "smartrecruiters": 11
+    },
+    "upstream_unique_board_keys": 283,
+    "duplicate_extra_rows": 6,
+    "existing_registry_boards": 288,
+    "matched_rows": 289,
+    "matched_existing_unique_keys": 283,
+    "unmatched_keys": 0,
+    "ambiguous_key_matches": 0,
+    "apparent_domain_gaps_resolved_by_key": 7,
+    "new_employer_boards_added": 0,
+    "existing_keys_absent_upstream": 5,
+    "public_registry_unique_board_keys": 288
+  },
+  "unique_identity_sha256": "b96e76594b98f945256b05b16120f52d5af57377a9cc2f553505003b637692d4",
+  "duplicate_groups": [
+    {
+      "board_key": "comeet::2a.004",
+      "rows": [
+        {
+          "name": "KELA",
+          "domain": "ke-la.com"
+        },
+        {
+          "name": "Kela",
+          "domain": "kelacyber.com"
+        }
+      ]
+    },
+    {
+      "board_key": "comeet::54.002",
+      "rows": [
+        {
+          "name": "AutoLeadStar",
+          "domain": "autoleadstar.com"
+        },
+        {
+          "name": "Fullpath",
+          "domain": "fullpath.com"
+        }
+      ]
+    },
+    {
+      "board_key": "comeet::66.009",
+      "rows": [
+        {
+          "name": "riverside.fm",
+          "domain": "careers.riverside.com"
+        },
+        {
+          "name": "Riverside FM",
+          "domain": "riverside.fm"
+        }
+      ]
+    },
+    {
+      "board_key": "comeet::88.002",
+      "rows": [
+        {
+          "name": "Convexum",
+          "domain": "convexum.com"
+        },
+        {
+          "name": "Sentrycs",
+          "domain": "sentrycs.com"
+        }
+      ]
+    },
+    {
+      "board_key": "comeet::a3.00f",
+      "rows": [
+        {
+          "name": "Elementor",
+          "domain": "careers.elementor.com"
+        },
+        {
+          "name": "Elementor",
+          "domain": "elementor.com"
+        }
+      ]
+    },
+    {
+      "board_key": "greenhouse:us:tenableinc",
+      "rows": [
+        {
+          "name": "Ermetic",
+          "domain": "ermetic.com"
+        },
+        {
+          "name": "Tenable",
+          "domain": "tenable.com"
+        }
+      ]
+    }
+  ],
+  "domain_gap_resolutions": [
+    {
+      "upstream_name": "Akeyless",
+      "upstream_domain": "bit.ly",
+      "upstream_careers_url": "https://bit.ly/careers",
+      "matched_board_key": "comeet::27.006",
+      "existing_name": "Akeyless",
+      "existing_domain": "bit.ly",
+      "basis": "Exact historical provider/region/tenant identity; domain alone was insufficient"
+    },
+    {
+      "upstream_name": "riverside.fm",
+      "upstream_domain": "careers.riverside.com",
+      "upstream_careers_url": "https://careers.riverside.com/careers",
+      "matched_board_key": "comeet::66.009",
+      "existing_name": "Riverside FM",
+      "existing_domain": "riverside.fm",
+      "basis": "Exact historical provider/region/tenant identity; domain alone was insufficient"
+    },
+    {
+      "upstream_name": "Elementor",
+      "upstream_domain": "elementor.com",
+      "upstream_careers_url": "https://elementor.com/careers",
+      "matched_board_key": "comeet::a3.00f",
+      "existing_name": "Elementor",
+      "existing_domain": "careers.elementor.com",
+      "basis": "Exact historical provider/region/tenant identity; domain alone was insufficient"
+    },
+    {
+      "upstream_name": "Fullpath",
+      "upstream_domain": "fullpath.com",
+      "upstream_careers_url": "https://fullpath.com/careers",
+      "matched_board_key": "comeet::54.002",
+      "existing_name": "AutoLeadStar / Fullpath",
+      "existing_domain": "autoleadstar.com",
+      "basis": "Exact historical provider/region/tenant identity; domain alone was insufficient"
+    },
+    {
+      "upstream_name": "Kela",
+      "upstream_domain": "kelacyber.com",
+      "upstream_careers_url": "https://kelacyber.com/careers",
+      "matched_board_key": "comeet::2a.004",
+      "existing_name": "KELA",
+      "existing_domain": "ke-la.com",
+      "basis": "Exact historical provider/region/tenant identity; domain alone was insufficient"
+    },
+    {
+      "upstream_name": "Sentrycs",
+      "upstream_domain": "sentrycs.com",
+      "upstream_careers_url": "https://sentrycs.com/careers",
+      "matched_board_key": "comeet::88.002",
+      "existing_name": "Convexum / Sentrycs",
+      "existing_domain": "convexum.com",
+      "basis": "Exact historical provider/region/tenant identity; domain alone was insufficient"
+    },
+    {
+      "upstream_name": "Tenable",
+      "upstream_domain": "tenable.com",
+      "upstream_careers_url": "https://tenable.com/careers",
+      "matched_board_key": "greenhouse:us:tenableinc",
+      "existing_name": "Ermetic / Tenable",
+      "existing_domain": "ermetic.com",
+      "basis": "Exact historical provider/region/tenant identity; domain alone was insufficient"
+    }
+  ],
+  "existing_keys_absent_upstream_preserved": [
+    "comeet::a8.00d",
+    "greenhouse:us:daylightsecurity",
+    "greenhouse:us:pontera",
+    "greenhouse:us:triplewhale",
+    "lever:us:oktopost"
+  ],
+  "not_imported": [
+    "ats_token values or feed query URLs",
+    "historical confidence, verification flags or job counts",
+    "live availability or employer ownership assertions",
+    "opportunities, history, collector settings or source health"
+  ],
+  "limitations": [
+    "Historical shared board identity is not current corporate/rebrand verification or opportunity identity. Distinct requisitions remain distinct.",
+    "Akeyless bit.ly domain remains a historical data-quality issue; no replacement domain was guessed.",
+    "Only pinned public repository files and static JSON/hash/identity inspection were used; no live job-source requests, tests, collectors or application routes were executed.",
+    "No private override, source-health, candidate or application state was inspected or included."
+  ],
+  "comparison_context": "Recomputed against the pinned public seed during this transfer; no private registry, overrides or health were read.",
+  "source_review_provenance": {
+    "repository": "https://github.com/lubochka/workhunt",
+    "revision": "b2e1830d4bc60fc216f3c855ee0680c07305deae",
+    "file": "sources/upstream/jobsworm/seed-review.json",
+    "scope": "Normalization method and seed-derived identity groups retained; the public registry comparison below was independently repeated. Private override metadata is excluded."
+  }
+}
