@@ -33,7 +33,9 @@ python skills/workhunt-search/scripts/render.py . --fixture
 
 Initialization creates empty private copies; it does not authorize or enable scanning. Complete evidence and explicit search settings first. A valid profile needs configured role/title/capability patterns, country identifiers, location pattern, time zone, language and capability keys. Empty or match-all patterns are rejected before network access. `--network` is an explicit opt-in for an authorized public search; fixture mode is offline. Source discovery is disabled until explicitly selected.
 
-Review exact listings and routes using [the playbook](JOB_SEARCH_PLAYBOOK.md). The collector never applies. It retains full text and separate date meanings; qualification requires independent fit, role, capabilities, geography, education, route, freshness and history evidence. Source failures never prove closure.
+Review exact listings using [the playbook](JOB_SEARCH_PLAYBOOK.md). Employment and employee-style contracts retain application-route and country/work-path checks. Manual paid client projects require the full buyer brief, identity, fit, freshness, history and a review for explicit foreign-applicant restrictions; they do not require affirmative base-country/worldwide permission or proposal-form inspection. Unknown proposal access, credits and message fields cannot suppress an otherwise qualified card or local draft.
+
+The collector never applies. Its qualifier, renderer and packet helpers retain the older project route and positive country/work-path gates; this guidance update does not change that code. Do not use an incompatible helper to veto the corrected manual assessment or fabricate flags to make it pass. Keep factual manual evidence and the helper limitation in existing private notes. Source failures never prove closure.
 
 ```console
 python -B -m unittest discover -s skills/workhunt-search/tests -v

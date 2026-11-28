@@ -1,13 +1,16 @@
 # Verify the response route record
 
+Use for employment, or for a separately explicit request to prepare a project response through the platform or inspect its exact route. Do not populate project route fields by opening forms during search, supplied-listing assessment or preparation of a local search draft. Unknown project route/access/credits/fields are informational and cannot affect qualification, ranking, count or the requested local draft.
+
 - Title/ID: {{title_id}}
+- engagement type and exact route-inspection scope: {{engagement_type_and_scope}}
 - employer: {{employer}}
 - listing URL: {{listing_url}}
 - final URL/navigation: {{final_url_navigation}}
 - observed at: {{observed_at}}
 - identity evidence: {{identity_evidence}}
 - route state: {{route_state}}
-- login evidence: {{login_evidence}}
+- employment qualified-login evidence, or separately observed project access barrier: {{login_evidence}}
 - message field/limit/questions: {{message_field_limit_questions}}
 - access conditions: {{access_conditions}}
 
@@ -18,3 +21,5 @@
 - unresolved outcome and duplicate check; never infer receipt or retry automatically: {{remaining_evidence_gap}}
 
 Status: draft; evidence not yet collected. No external action performed.
+
+Project response observations are not search qualification decisions. A generic login does not prove a hidden form or acceptance. Preserve factual unknowns in existing private notes without inventing runtime enum values, route observations or eligibility flags.

@@ -14,6 +14,8 @@ Apply source-specific date semantics only to the documented channel. Follow the 
 
 Read [dataset, change-feed and provider date semantics](references/source-freshness.md) for AIHawk or JobSpy-derived evidence. For supplied scraped rows, use [scraped-result review](../workhunt-find-job-leads/references/scraped-result-review.md). Upstream hours filters, board-added dates, rounded day ages and missing dates that pass cutoffs do not establish publication/genuine refresh inside the active fixed bounds. Preserve configured new-run choices, saved historical windows and the separate 24-hour collector/notification/assessment/fixture rule.
 
+For paid projects, distinguish publication/refresh, submission deadline, project start and delivery date. Record explicit expiry or closure already visible in the buyer listing. Do not inspect proposal routes or seek separate current-acceptance evidence during project search/assessment; response access is not a freshness gate.
+
 ## Workspace resolution
 
 Run this skill's `scripts/resolve_workspace.py [--workspace PATH]` when the workspace is uncertain. Precedence is explicit path, current checkout, then private `workspace.local.json` fallback; `workspace.json` is an unbound portable descriptor. Shared references under `references/workspace/` point to exact files in that resolved workspace; private records and CVs are never bundled. Keep automatic skill selection enabled.

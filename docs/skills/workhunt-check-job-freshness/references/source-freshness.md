@@ -2,6 +2,8 @@
 
 Use the active brief's saved fixed bounds and time zone. Source-specific windows apply only when both run type and execution context are manual and the existing exact-opportunity membership evidence supports them. A newly selected source identity grants no freshness exception. Collector, notification, assessment and fixture contexts remain exactly 24 elapsed hours; saved runs retain their own recorded bounds and policy.
 
+For paid-project pages or supplied alerts, separate publication, genuine refresh, alert receipt, match/discovery, submission deadline, project start and delivery date. Preserve explicit closure/expiry already visible in the buyer listing; do not inspect proposal routes or require acceptance evidence during search/assessment. A supplied alert needs exact full-brief/date evidence, not a proposal-form check. Route observations belong only to separately explicitly requested platform-response preparation or route inspection. Source marketing, profile/review dates and account-access findings cannot establish a project's freshness.
+
 ## Dataset and change-feed dates
 
 The [AIHawk reference](../../../../sources/AIHAWK_REFERENCE.md) records limitations of the pinned upstream implementation. Its aggregate `posted_at` can represent original publication, first-seen or a synthetic backdate, and the inspected published row lacks a date-kind/source list. Future dates may be clamped upstream; do not treat a repaired value as current publication. Preserve raw values and recover employer date evidence before qualification.

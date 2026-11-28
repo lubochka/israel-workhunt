@@ -58,6 +58,8 @@ def plan(root=ROOT):
             if dest == "context.md":
                 text = text.replace("[profile setup](../../skills/workhunt-configure-profile/SKILL.md)", "the `workhunt-configure-profile` skill")
                 text = text.replace("(../../JOB_SEARCH_PLAYBOOK.md)", "(playbook.md)").replace("(JOB_TRACKING.md)", "(tracking.md)")
+            elif dest == "tracking.md":
+                text = text.replace("(WORKHUNT_CONTEXT.md#", "(context.md#")
             elif dest == "MANUAL_DISCOVERY.md":
                 guide = os.path.relpath(root / "sources/ANGULAR_COMPANIES_ISRAEL.md", package / "references").replace("\\", "/")
                 text = text.replace("(ANGULAR_COMPANIES_ISRAEL.md)", "(" + guide + ")")

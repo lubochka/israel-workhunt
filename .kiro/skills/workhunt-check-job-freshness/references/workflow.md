@@ -6,6 +6,8 @@ Loading historical data is distinct from creating a new profile brief. Only a ne
 
 ## ATS and repository-reference cautions
 
+For paid projects, distinguish publication/refresh from submission deadline, project start and delivery date. Record explicit expiry/closure already stated in the exact buyer listing, without inspecting proposal routes or seeking separate current-acceptance evidence during search/assessment. Account access and message fields are informational, not freshness gates. Employment route verification remains a separate employment check.
+
 The [pinned Jobsworm review](JOBSWORM_REFERENCE.md) supplies implementation cautions, not current date evidence. Apply the saved window resolved for each manual supplement under the active brief and the contracts above. Employer seed membership alone does not establish an exact opportunity's eligibility for a source-specific exception. The empty shared profile grants no extended window, and source guidance cannot change saved bounds or nonmanual behavior.
 
 | Source field or event | Required distinction |
