@@ -1298,6 +1298,15 @@
           "automated": false,
           "method": "public_page",
           "evidence_status": "upstream_documented_not_live_verified"
+        },
+        {
+          "url": "https://nodesk.co/remote-jobs/",
+          "method": "public_page",
+          "purpose": "Public manual discovery; inspect exact opportunity and destination separately",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "public_page_observed"
         }
       ],
       "lifecycle_state": "conditional",
@@ -1338,14 +1347,62 @@
         "Remote-job discovery; the exact role must establish eligibility under the configured private country and work-path policy.",
         "No Workhunt API/collector implemented or activated. The documented endpoint candidate is not a verified endpoint.",
         "Read the full description, exact response route, genuine publication/refresh evidence and canonical history before any recommendation.",
-        "Apply the saved brief and shared freshness contract. Source-specific windows require both manual run type and manual execution context, configured policy and exact opportunity membership evidence; other execution contexts remain 24 hours."
+        "Apply the saved brief and shared freshness contract. Source-specific windows require both manual run type and manual execution context, configured policy and exact opportunity membership evidence; other execution contexts remain 24 hours.",
+        "Exclude JobCopilot auto-apply, surveys, promotional services and other ads from job records.",
+        "Missing feed/location information is unknown, not worldwide eligibility.",
+        "No new API endpoint, collector, account, schedule or paid access is enabled.",
+        "Configured role and capabilities, current country/work path, original publication/genuine refresh, exact response route and canonical history require independent opportunity checks."
       ],
       "references": [
         "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
         "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/README.md",
-        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/seeds/README.md"
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/seeds/README.md",
+        "https://nodesk.co/remote-jobs/",
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/nodesk.mjs"
       ],
-      "guide": "CAREER_OPS_REFERENCE.md"
+      "guide": "CAREER_OPS_REFERENCE.md",
+      "follow_up_evidence": [
+        {
+          "date": "2026-11-28",
+          "checked_at": null,
+          "method": "parent_public_page_review",
+          "references": [
+            "https://nodesk.co/remote-jobs/"
+          ],
+          "observation": "Public remote-job page showed engineering and country labels; advertisements appear alongside discovery content.",
+          "scope": "Source-page/documentation only; no exact opportunity, work-location eligibility, freshness or form verification"
+        }
+      ],
+      "follow_up_verification": {
+        "status": "public_page_observed",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "bounded_public_page_observation",
+        "vacancy_or_form_verified": false,
+        "collector_health_updated": false
+      },
+      "follow_up_scope": "Imported historical evidence from the original Workhunt review at c1cab1e941362dcdd621e1cd85b56f040fde68e4; the public transfer did not repeat source-page or feed access. Additive 2026-11-28 public-page/documentation review. Existing evidence_status, manual-route evidence_status, directory_provenance and runtime_check describe the earlier 0486a27 documentation-only integration, not this follow-up. No Workhunt adapter/collector was executed. The separate scope_incident on Working Nomads retains its one observed unintended feed navigation.",
+      "upstream_provenance": {
+        "origin_id": "career_ops",
+        "repository": "https://github.com/career-ops-hq/career-ops",
+        "revision": "e1987a979163147a68bdaaa6a6d0bdecc3825480",
+        "file": "providers/nodesk.mjs",
+        "source_url": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/nodesk.mjs",
+        "reviewed_on": "2026-11-28",
+        "contribution": "Source discovery/reference only; upstream execution claims not independently reproduced"
+      },
+      "manual_route_reviews": [
+        {
+          "url": "https://nodesk.co/remote-jobs/",
+          "method": "public_page",
+          "purpose": "Public manual discovery; inspect exact opportunity and destination separately",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "public_page_observed"
+        }
+      ],
+      "research_guide": "CAREER_REPOSITORY_ADAPTATION.md"
     },
     {
       "id": "jobspresso",
@@ -1378,6 +1435,15 @@
           "automated": false,
           "method": "public_page",
           "evidence_status": "upstream_documented_not_live_verified"
+        },
+        {
+          "url": "https://jobspresso.co/remote-jobs-worldwide/",
+          "method": "public_page",
+          "purpose": "Public manual discovery; inspect exact opportunity and destination separately",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "public_page_observed"
         }
       ],
       "lifecycle_state": "conditional",
@@ -1418,14 +1484,84 @@
         "Upstream documents 100 feed items per request rather than the default 10; this does not establish exhaustive coverage.",
         "No Workhunt API/collector implemented or activated. The documented endpoint candidate is not a verified endpoint.",
         "Read the full description, exact response route, genuine publication/refresh evidence and canonical history before any recommendation.",
-        "Apply the saved brief and shared freshness contract. Source-specific windows require both manual run type and manual execution context, configured policy and exact opportunity membership evidence; other execution contexts remain 24 hours."
+        "Apply the saved brief and shared freshness contract. Source-specific windows require both manual run type and manual execution context, configured policy and exact opportunity membership evidence; other execution contexts remain 24 hours.",
+        "Daily additions and the advertised 120-day removal policy do not establish freshness of an exact job.",
+        "Verify detailed country restrictions even when a category says worldwide.",
+        "No new API endpoint, collector, account, schedule or paid access is enabled.",
+        "Configured role and capabilities, current country/work path, original publication/genuine refresh, exact response route and canonical history require independent opportunity checks."
       ],
       "references": [
         "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
         "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/README.md",
-        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/seeds/README.md"
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/seeds/README.md",
+        "https://jobspresso.co/",
+        "https://jobspresso.co/remote-jobs-worldwide/",
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/jobspresso.mjs",
+        "https://jobspresso.co/remote-work/"
       ],
-      "guide": "CAREER_OPS_REFERENCE.md"
+      "guide": "CAREER_OPS_REFERENCE.md",
+      "follow_up_evidence": [
+        {
+          "date": "2026-11-28",
+          "checked_at": null,
+          "method": "parent_public_page_review",
+          "references": [
+            "https://jobspresso.co/",
+            "https://jobspresso.co/remote-jobs-worldwide/"
+          ],
+          "observation": "Public pages exposed engineering/worldwide discovery. Detailed country text may be more restrictive than a worldwide label.",
+          "scope": "Source-page/documentation only; no exact opportunity, work-location eligibility, freshness or form verification"
+        },
+        {
+          "date": "2026-11-28",
+          "checked_at": null,
+          "method": "source_review_worker_public_page_review",
+          "references": [
+            "https://jobspresso.co/remote-work/"
+          ],
+          "observation": "Page states daily additions and removal after 120 days; neither establishes exact listing freshness.",
+          "scope": "Board policy only, no vacancy verification"
+        }
+      ],
+      "follow_up_verification": {
+        "status": "public_page_observed",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "bounded_public_page_observation",
+        "vacancy_or_form_verified": false,
+        "collector_health_updated": false
+      },
+      "follow_up_scope": "Imported historical evidence from the original Workhunt review at c1cab1e941362dcdd621e1cd85b56f040fde68e4; the public transfer did not repeat source-page or feed access. Additive 2026-11-28 public-page/documentation review. Existing evidence_status, manual-route evidence_status, directory_provenance and runtime_check describe the earlier 0486a27 documentation-only integration, not this follow-up. No Workhunt adapter/collector was executed. The separate scope_incident on Working Nomads retains its one observed unintended feed navigation.",
+      "upstream_provenance": {
+        "origin_id": "career_ops",
+        "repository": "https://github.com/career-ops-hq/career-ops",
+        "revision": "e1987a979163147a68bdaaa6a6d0bdecc3825480",
+        "file": "providers/jobspresso.mjs",
+        "source_url": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/jobspresso.mjs",
+        "reviewed_on": "2026-11-28",
+        "contribution": "Source discovery/reference only; upstream execution claims not independently reproduced"
+      },
+      "manual_route_reviews": [
+        {
+          "url": "https://jobspresso.co/",
+          "method": "public_page",
+          "purpose": "Public manual discovery; inspect exact opportunity and destination separately",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "public_page_observed"
+        },
+        {
+          "url": "https://jobspresso.co/remote-jobs-worldwide/",
+          "method": "public_page",
+          "purpose": "Public manual discovery; inspect exact opportunity and destination separately",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "public_page_observed"
+        }
+      ],
+      "research_guide": "CAREER_REPOSITORY_ADAPTATION.md"
     },
     {
       "id": "working_nomads",
@@ -1458,6 +1594,15 @@
           "automated": false,
           "method": "public_page",
           "evidence_status": "upstream_documented_not_live_verified"
+        },
+        {
+          "url": "https://www.workingnomads.com/jobs",
+          "method": "public_page",
+          "purpose": "Public manual discovery; inspect exact opportunity and destination separately",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "public_page_observed"
         }
       ],
       "lifecycle_state": "conditional",
@@ -1498,14 +1643,82 @@
         "Board-wide remote-job discovery; country, time-zone and engagement restrictions require exact listing evidence.",
         "No Workhunt API/collector implemented or activated. The documented endpoint candidate is not a verified endpoint.",
         "Read the full description, exact response route, genuine publication/refresh evidence and canonical history before any recommendation.",
-        "Apply the saved brief and shared freshness contract. Source-specific windows require both manual run type and manual execution context, configured policy and exact opportunity membership evidence; other execution contexts remain 24 hours."
+        "Apply the saved brief and shared freshness contract. Source-specific windows require both manual run type and manual execution context, configured policy and exact opportunity membership evidence; other execution contexts remain 24 hours.",
+        "Contract label alone does not establish a buyer-deliverable project.",
+        "Public and Premium inventory differ; no subscription was started.",
+        "No new API endpoint, collector, account, schedule or paid access is enabled.",
+        "Configured role and capabilities, current country/work path, original publication/genuine refresh, exact response route and canonical history require independent opportunity checks."
       ],
       "references": [
         "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
         "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/README.md",
-        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/seeds/README.md"
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/seeds/README.md",
+        "https://www.workingnomads.com/jobs",
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/workingnomads.mjs",
+        "https://www.workingnomads.com/premium-subscription"
       ],
-      "guide": "CAREER_OPS_REFERENCE.md"
+      "guide": "CAREER_OPS_REFERENCE.md",
+      "follow_up_evidence": [
+        {
+          "date": "2026-11-28",
+          "checked_at": null,
+          "method": "parent_public_page_review",
+          "references": [
+            "https://www.workingnomads.com/jobs"
+          ],
+          "observation": "Public jobs page showed contract/full-time categories and region labels. Public and Premium coverage differ.",
+          "scope": "Source-page/documentation only; no exact opportunity, work-location eligibility, freshness or form verification"
+        },
+        {
+          "date": "2026-11-28",
+          "checked_at": null,
+          "method": "parent_public_page_review",
+          "references": [
+            "https://www.workingnomads.com/premium-subscription"
+          ],
+          "observation": "First-party Premium page separately advertises paid access; public and Premium scope remain distinct. No prices imported or subscription started.",
+          "scope": "Access-product documentation only; no opportunity or form verification"
+        }
+      ],
+      "follow_up_verification": {
+        "status": "public_page_observed",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "bounded_public_page_observation",
+        "vacancy_or_form_verified": false,
+        "collector_health_updated": false
+      },
+      "follow_up_scope": "Imported historical evidence from the original Workhunt review at c1cab1e941362dcdd621e1cd85b56f040fde68e4; the public transfer did not repeat source-page or feed access. Additive 2026-11-28 public-page/documentation review. Existing evidence_status, manual-route evidence_status, directory_provenance and runtime_check describe the earlier 0486a27 documentation-only integration, not this follow-up. No Workhunt adapter/collector was executed. The separate scope_incident on Working Nomads retains its one observed unintended feed navigation.",
+      "upstream_provenance": {
+        "origin_id": "career_ops",
+        "repository": "https://github.com/career-ops-hq/career-ops",
+        "revision": "e1987a979163147a68bdaaa6a6d0bdecc3825480",
+        "file": "providers/workingnomads.mjs",
+        "source_url": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/workingnomads.mjs",
+        "reviewed_on": "2026-11-28",
+        "contribution": "Source discovery/reference only; upstream execution claims not independently reproduced"
+      },
+      "manual_route_reviews": [
+        {
+          "url": "https://www.workingnomads.com/jobs",
+          "method": "public_page",
+          "purpose": "Public manual discovery; inspect exact opportunity and destination separately",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "public_page_observed"
+        }
+      ],
+      "research_guide": "CAREER_REPOSITORY_ADAPTATION.md",
+      "scope_incident": {
+        "date": "2026-11-28",
+        "actor": "parent",
+        "method": "public_web_navigation",
+        "url": "https://www.workingnomads.com/api/exposed_jobs/",
+        "observation": "A footer link labeled API was followed expecting documentation and returned a public feed once. This unintended read was not repeated or used as collector/adapter health, opportunity history or qualification evidence.",
+        "observed_feed_reads": 1,
+        "telemetry_limit": "One observed public web navigation; underlying HTTP retry count was not available."
+      }
     },
     {
       "id": "startup_jobs",
@@ -1618,6 +1831,15 @@
           "automated": false,
           "method": "public_page",
           "evidence_status": "upstream_documented_not_live_verified"
+        },
+        {
+          "url": "https://4dayweek.io/job-search",
+          "method": "public_page",
+          "purpose": "Public manual discovery; inspect exact opportunity and destination separately",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "public_page_observed"
         }
       ],
       "lifecycle_state": "conditional",
@@ -1658,14 +1880,73 @@
         "Reduced-hours roles; do not assume candidate schedule, hours or pay preferences from the board theme.",
         "No Workhunt API/collector implemented or activated. The documented endpoint candidate is not a verified endpoint.",
         "Read the full description, exact response route, genuine publication/refresh evidence and canonical history before any recommendation.",
-        "Apply the saved brief and shared freshness contract. Source-specific windows require both manual run type and manual execution context, configured policy and exact opportunity membership evidence; other execution contexts remain 24 hours."
+        "Apply the saved brief and shared freshness contract. Source-specific windows require both manual run type and manual execution context, configured policy and exact opportunity membership evidence; other execution contexts remain 24 hours.",
+        "Record actual hours/days, pay basis and country for each role; no schedule preference was inferred for the candidate.",
+        "Optional Pro early access can limit freshness of public coverage; no subscription was started.",
+        "No new API endpoint, collector, account, schedule or paid access is enabled.",
+        "Configured role and capabilities, current country/work path, original publication/genuine refresh, exact response route and canonical history require independent opportunity checks."
       ],
       "references": [
         "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
         "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/README.md",
-        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/seeds/README.md"
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/seeds/README.md",
+        "https://4dayweek.io/",
+        "https://4dayweek.io/job-search",
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/4dayweek.mjs"
       ],
-      "guide": "CAREER_OPS_REFERENCE.md"
+      "guide": "CAREER_OPS_REFERENCE.md",
+      "follow_up_evidence": [
+        {
+          "date": "2026-11-28",
+          "checked_at": null,
+          "method": "parent_public_page_review",
+          "references": [
+            "https://4dayweek.io/",
+            "https://4dayweek.io/job-search"
+          ],
+          "observation": "Public pages showed flexible, compressed and reduced schedules rather than one uniform four-day/full-salary arrangement.",
+          "scope": "Source-page/documentation only; no exact opportunity, work-location eligibility, freshness or form verification"
+        }
+      ],
+      "follow_up_verification": {
+        "status": "public_page_observed",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "bounded_public_page_observation",
+        "vacancy_or_form_verified": false,
+        "collector_health_updated": false
+      },
+      "follow_up_scope": "Imported historical evidence from the original Workhunt review at c1cab1e941362dcdd621e1cd85b56f040fde68e4; the public transfer did not repeat source-page or feed access. Additive 2026-11-28 public-page/documentation review. Existing evidence_status, manual-route evidence_status, directory_provenance and runtime_check describe the earlier 0486a27 documentation-only integration, not this follow-up. No Workhunt adapter/collector was executed. The separate scope_incident on Working Nomads retains its one observed unintended feed navigation.",
+      "upstream_provenance": {
+        "origin_id": "career_ops",
+        "repository": "https://github.com/career-ops-hq/career-ops",
+        "revision": "e1987a979163147a68bdaaa6a6d0bdecc3825480",
+        "file": "providers/4dayweek.mjs",
+        "source_url": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/4dayweek.mjs",
+        "reviewed_on": "2026-11-28",
+        "contribution": "Source discovery/reference only; upstream execution claims not independently reproduced"
+      },
+      "manual_route_reviews": [
+        {
+          "url": "https://4dayweek.io/",
+          "method": "public_page",
+          "purpose": "Public manual discovery; inspect exact opportunity and destination separately",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "public_page_observed"
+        },
+        {
+          "url": "https://4dayweek.io/job-search",
+          "method": "public_page",
+          "purpose": "Public manual discovery; inspect exact opportunity and destination separately",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "public_page_observed"
+        }
+      ],
+      "research_guide": "CAREER_REPOSITORY_ADAPTATION.md"
     },
     {
       "id": "a16z_speedrun",
@@ -1826,6 +2107,182 @@
         "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/seeds/README.md"
       ],
       "guide": "CAREER_OPS_REFERENCE.md"
+    },
+    {
+      "id": "freehire",
+      "name": "Freehire",
+      "website": "https://freehire.me/",
+      "opportunity_kind": "remote_jobs_and_contracts",
+      "discovery_method": "documented_candidate",
+      "priority": "documented_candidate",
+      "endpoints": [],
+      "channel_roles": [
+        "job_board",
+        "aggregator"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "aliases": [
+        "freehire.me"
+      ],
+      "source_relationships": [],
+      "source_group": "manual_opportunity_catalog",
+      "selected_for_search": false,
+      "lifecycle_state": "documented_candidate",
+      "manual_routes": [
+        {
+          "url": "https://freehire.me/",
+          "method": "public_page",
+          "purpose": "Documentation/access review only; exact opportunity route not checked",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "documentation_only"
+        },
+        {
+          "url": "https://freehire.me/docs/api",
+          "method": "public_page",
+          "purpose": "Documentation/access review only; exact opportunity route not checked",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "documentation_only"
+        }
+      ],
+      "verification": {
+        "status": "documentation_only",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false,
+        "collector_health_updated": false
+      },
+      "upstream_provenance": {
+        "origin_id": "community_portals",
+        "repository": "https://github.com/ai-job-search-dev/community-portals",
+        "revision": "24c17637c9cd226ae9df512a2f3dd352d359c8cc",
+        "file": "portals/global/freehire-search/SKILL.md",
+        "source_url": "https://github.com/ai-job-search-dev/community-portals/blob/24c17637c9cd226ae9df512a2f3dd352d359c8cc/portals/global/freehire-search/SKILL.md",
+        "reviewed_on": "2026-11-28",
+        "contribution": "Source discovery/reference only; upstream execution claims not independently reproduced"
+      },
+      "research_evidence": [
+        {
+          "date": "2026-11-28",
+          "checked_at": null,
+          "method": "parent_public_page_review",
+          "references": [
+            "https://freehire.me/",
+            "https://freehire.me/docs/api"
+          ],
+          "observation": "Homepage and first-party API documentation reviewed only; no exact listing, API response, application redirect or adapter behavior verified.",
+          "scope": "Source-page/documentation only; no exact opportunity, work-location eligibility, freshness or form verification"
+        }
+      ],
+      "runtime_check": {
+        "status": "not_run",
+        "scope": "No Workhunt adapter/collector or upstream code execution for this source addition"
+      },
+      "limitations": [
+        "First-party documentation supersedes the upstream assumption that public url contains an original employer link.",
+        "Public url may be empty and source_url absent when apply_url redirects; original links require paid /data/jobs access.",
+        "Successful detail retrieval may still return a closed job with closed_at.",
+        "Public reads are documented for personal/noncommercial use; current terms, permitted storage and any product use need separate review.",
+        "Date-only output, posted_within_days or ingestion times alone do not prove elapsed-hour freshness; no universal refresh interval.",
+        "Geography facets can OR together and ignored parameters may be reported; no filter or empty geography is eligibility proof.",
+        "No new API endpoint, collector, account, schedule or paid access is enabled.",
+        "Configured role and capabilities, current country/work path, original publication/genuine refresh, exact response route and canonical history require independent opportunity checks."
+      ],
+      "references": [
+        "https://freehire.me/",
+        "https://freehire.me/docs/api",
+        "https://github.com/ai-job-search-dev/community-portals/blob/24c17637c9cd226ae9df512a2f3dd352d359c8cc/portals/global/freehire-search/SKILL.md"
+      ],
+      "guide": "CAREER_REPOSITORY_ADAPTATION.md",
+      "review_reason": "Exact opportunity qualification remains required; source-page observation is not a recommendation",
+      "selection_note": "Deferred by source-selection guidance. selected_for_search is metadata, not a current resolver filter: the candidate remains visible in offline inventory; enabled:false routes are omitted from fallback suggestions."
+    },
+    {
+      "id": "solid_jobs",
+      "name": "SOLID.Jobs",
+      "website": "https://solid.jobs/",
+      "opportunity_kind": "remote_jobs_and_contracts",
+      "discovery_method": "manual_public_search_and_specific_opportunity_review",
+      "priority": "conditional_manual_channel",
+      "endpoints": [],
+      "channel_roles": [
+        "job_board",
+        "aggregator"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "aliases": [
+        "SOLID Jobs"
+      ],
+      "source_relationships": [],
+      "source_group": "manual_opportunity_catalog",
+      "selected_for_search": true,
+      "lifecycle_state": "conditional",
+      "manual_routes": [
+        {
+          "url": "https://solid.jobs/",
+          "method": "public_page",
+          "purpose": "Public manual discovery; inspect exact opportunity and destination separately",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "public_page_observed"
+        }
+      ],
+      "verification": {
+        "status": "public_page_observed",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "bounded_public_page_observation",
+        "vacancy_or_form_verified": false,
+        "collector_health_updated": false
+      },
+      "upstream_provenance": {
+        "origin_id": "community_portals",
+        "repository": "https://github.com/ai-job-search-dev/community-portals",
+        "revision": "24c17637c9cd226ae9df512a2f3dd352d359c8cc",
+        "file": "portals/pl/solidjobs-search/SKILL.md",
+        "source_url": "https://github.com/ai-job-search-dev/community-portals/blob/24c17637c9cd226ae9df512a2f3dd352d359c8cc/portals/pl/solidjobs-search/SKILL.md",
+        "reviewed_on": "2026-11-28",
+        "contribution": "Source discovery/reference only; upstream execution claims not independently reproduced"
+      },
+      "research_evidence": [
+        {
+          "date": "2026-11-28",
+          "checked_at": null,
+          "method": "parent_public_page_review",
+          "references": [
+            "https://solid.jobs/"
+          ],
+          "observation": "Public Poland-oriented IT discovery page opened. Upstream API/terms claims were read as documentation, not tested.",
+          "scope": "Source-page/documentation only; no exact opportunity, work-location eligibility, freshness or form verification"
+        }
+      ],
+      "runtime_check": {
+        "status": "not_run",
+        "scope": "No Workhunt adapter/collector or upstream code execution for this source addition"
+      },
+      "limitations": [
+        "Conditional Poland-oriented source: remote or B2B is not evidence of eligibility for the configured country and work path.",
+        "Check required working language independently of ad language; require supported candidate language evidence; do not infer Polish proficiency.",
+        "Keep actual salary currency/period and B2B/employment basis separate; no universal pay or eligibility claim.",
+        "Upstream calendar-day/14-day filters and retained undated offers are not adopted as Workhunt freshness rules.",
+        "No new API endpoint, collector, account, schedule or paid access is enabled.",
+        "Configured role and capabilities, current country/work path, original publication/genuine refresh, exact response route and canonical history require independent opportunity checks."
+      ],
+      "references": [
+        "https://solid.jobs/",
+        "https://github.com/ai-job-search-dev/community-portals/blob/24c17637c9cd226ae9df512a2f3dd352d359c8cc/portals/pl/solidjobs-search/SKILL.md"
+      ],
+      "guide": "CAREER_REPOSITORY_ADAPTATION.md",
+      "review_reason": "Exact opportunity qualification remains required; source-page observation is not a recommendation"
     }
   ],
   "manual_route_guide": "MANUAL_DISCOVERY.md",
@@ -1840,5 +2297,90 @@
     "credit": "Codinronan (originator), Andy Chase (maintainer), as credited by upstream README",
     "license_declared": "The Unlicense",
     "license_source": "https://github.com/engineerapart/TheRemoteFreelancer/blob/849f6c6c3b080bfbf9cd0722e72a8cfcf5aee407/LICENSE"
-  }
+  },
+  "repository_adaptation_provenance": [
+    {
+      "id": "career_ops",
+      "repository": "https://github.com/career-ops-hq/career-ops",
+      "revision": "e1987a979163147a68bdaaa6a6d0bdecc3825480",
+      "license_declared": "MIT (root code/documentation only)",
+      "credit": "Santiago Fernández de Valderrama",
+      "license_path": "career-ops-license.txt",
+      "reviewed_paths": [
+        "providers/workingnomads.mjs",
+        "providers/jobspresso.mjs",
+        "providers/nodesk.mjs",
+        "providers/4dayweek.mjs",
+        "modes/discover.md",
+        "modes/proposal.md",
+        "modes/master-profile.md",
+        "modes/retro.md"
+      ],
+      "contribution": "Four existing board identities enriched with source-page evidence and selectively adapted evidence/proposal/discovery methods; no runtime or employers dataset imported",
+      "reviewed_on": "2026-11-28",
+      "guide": "CAREER_REPOSITORY_ADAPTATION.md",
+      "license_source": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/LICENSE"
+    },
+    {
+      "id": "ai_job_search",
+      "repository": "https://github.com/ai-job-search-dev/ai-job-search",
+      "revision": "f8934a4134a35fb5c80a268f15c271d0174c282d",
+      "license_declared": "MIT",
+      "credit": "Mads Lorentzen",
+      "license_path": "ai-job-search-license.txt",
+      "reviewed_paths": [
+        ".claude/agents/application-reviewer.md",
+        ".claude/skills/job-application-assistant/03-writing-style.md",
+        ".claude/skills/job-application-assistant/04-job-evaluation.md",
+        ".claude/skills/job-application-assistant/06-cover-letter-templates.md",
+        ".claude/skills/job-application-assistant/07-interview-prep.md",
+        ".claude/skills/job-application-assistant/08-application-forms.md",
+        ".claude/skills/job-application-assistant/10-echo-traps.md",
+        ".claude/commands/interview.md",
+        ".claude/commands/outcome.md",
+        ".claude/commands/expand.md",
+        ".claude/commands/add-portal.md",
+        ".claude/skills/upskill/SKILL.md"
+      ],
+      "contribution": "Evidence, writing, form, interview and skill-gap methods adapted to existing Workhunt policies; no candidate examples or automation imported",
+      "reviewed_on": "2026-11-28",
+      "guide": "CAREER_REPOSITORY_ADAPTATION.md",
+      "license_source": "https://github.com/ai-job-search-dev/ai-job-search/blob/f8934a4134a35fb5c80a268f15c271d0174c282d/LICENSE"
+    },
+    {
+      "id": "community_portals",
+      "repository": "https://github.com/ai-job-search-dev/community-portals",
+      "revision": "24c17637c9cd226ae9df512a2f3dd352d359c8cc",
+      "license_declared": "MIT",
+      "credit": "Mads Lorentzen and community-portals contributors",
+      "license_path": "community-portals-license.txt",
+      "reviewed_paths": [
+        "portals/global/freehire-search/SKILL.md",
+        "portals/global/freehire-search/url-reference.md",
+        "portals/pl/solidjobs-search/SKILL.md"
+      ],
+      "contribution": "Freehire and conditional SOLID.Jobs discovery references; upstream access claims remain attributed and no CLI imported",
+      "reviewed_on": "2026-11-28",
+      "guide": "CAREER_REPOSITORY_ADAPTATION.md",
+      "license_source": "https://github.com/ai-job-search-dev/community-portals/blob/24c17637c9cd226ae9df512a2f3dd352d359c8cc/LICENSE"
+    }
+  ],
+  "repository_transfer_provenance": [
+    {
+      "source_repository": "https://github.com/lubochka/workhunt",
+      "source_revision": "c1cab1e941362dcdd621e1cd85b56f040fde68e4",
+      "prerequisite_revision": "0486a27b861b5efab23df9d17e8cad5b33a008c9",
+      "source_ids": [
+        "nodesk",
+        "jobspresso",
+        "working_nomads",
+        "four_day_week",
+        "freehire",
+        "solid_jobs"
+      ],
+      "observations_origin": "Imported historical source-review evidence dated 2026-11-28. Parent/worker actor labels and the Working Nomads scope incident refer to the original source review, not this public transfer. Missing exact observation times remain null.",
+      "public_transfer_live_reverification_performed": false,
+      "policy_adaptation": "Public profiles remain empty. Apply configured capabilities and current private work_location_policy independently of saved freshness; imported source metadata does not override those contracts."
+    }
+  ]
 }

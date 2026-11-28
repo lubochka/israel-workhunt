@@ -18,6 +18,8 @@ Keep employment `required_stack` separate from explicitly confirmed client-proje
 
 For an explicit manual report, show new promising projects within the selected policy with evidenced fit of at least 75% but unresolved independent checks as separate unverified notes: score/gaps, exact link, missing evidence and next check. They count zero qualified matches and receive no recommendation letter. This does not add a renderer feature, change notification silence or create an alert.
 
+For requested local supporting drafts, use [evidence and answer review](../workhunt-apply/references/evidence-and-answer-review.md). Tie claims to the selected private CV/source, answer observed questions in order, retain supported technical terms while rewriting employer slogans, and measure only observed field limits. Keep working language separate from advertisement/application language. Report actual message-field availability and unresolved evidence; local completeness review establishes neither independent verification nor sending. Use the configured report language and label every draft as unsent. Recommendation letters remain limited to qualified opportunities; separately requested clarification drafts retain unresolved status.
+
 ## Workspace resolution
 
 Run this skill's `scripts/resolve_workspace.py [--workspace PATH]` when the workspace is uncertain. Precedence is explicit path, current checkout, then private `workspace.local.json` fallback; `workspace.json` is an unbound portable descriptor. Shared references under `references/workspace/` point to exact files in that resolved workspace; private records and CVs are never bundled. Keep automatic skill selection enabled.

@@ -1,6 +1,6 @@
 # Remote job and contract sources
 
-Read the authoritative [35-source catalog](opportunity-sources.json). These are dated reference notes, not active collectors or fresh provider verification. Source selection follows explicit private preferences.
+Read the authoritative [37-source base catalog](opportunity-sources.json). These are dated reference notes, not active collectors or fresh provider verification. Source selection follows explicit private preferences.
 
 ## Himalayas (`himalayas`)
 
@@ -52,7 +52,7 @@ Limitations: No public project-discovery API, RSS feed or global new-project web
 
 ## Career Ops candidates, documented 2026-11-28
 
-Read [pinned provenance and endpoint candidates](CAREER_OPS_REFERENCE.md). NoDesk (`nodesk`), Jobspresso (`jobspresso`), Working Nomads (`working_nomads`), Startup Jobs (`startup_jobs`), 4 Day Week (`four_day_week`), a16z speedrun (`a16z_speedrun`) and Arbeitnow (`arbeitnow`) have upstream documentation only, empty verified `endpoints` and `runtime_check.status: not_run`. Their public-page routes are candidate navigation starts; no Workhunt collector or current access check is implied.
+Read [pinned provenance and endpoint candidates](CAREER_OPS_REFERENCE.md). NoDesk (`nodesk`), Jobspresso (`jobspresso`), Working Nomads (`working_nomads`), Startup Jobs (`startup_jobs`), 4 Day Week (`four_day_week`), a16z speedrun (`a16z_speedrun`) and Arbeitnow (`arbeitnow`) retain original upstream-documentation evidence, empty verified `endpoints` and `runtime_check.status: not_run`. Four now also carry separately dated historical source-page observations, as described below. Their public-page routes are candidate navigation starts; no Workhunt collector or current access check is implied.
 
 | Source | Evidence and coverage limit |
 | --- | --- |
@@ -65,3 +65,7 @@ Read [pinned provenance and endpoint candidates](CAREER_OPS_REFERENCE.md). NoDes
 | Arbeitnow | EU/DACH-heavy discovery needs exact evidence matching configured private country/work-path policy. |
 
 Apply the saved brief and shared freshness contract, including manual-context and exact-membership requirements for configured source windows. Employment versus client project comes from the actual brief. Supplied alert receipt is discovery, not publication; intake does not authorize live verification, mailbox access or sending. HN remains the existing `hn` identity.
+
+## Later source and method review
+
+The [AI Job Search follow-up](CAREER_REPOSITORY_ADAPTATION.md) adds Freehire and conditional SOLID.Jobs and retains bounded source-review observations for NoDesk, Jobspresso, Working Nomads and 4dayweek.io. Exact times remain unknown; this public transfer did not repeat the visits. Freehire remains documentation-only with disabled manual routes. Source-selection metadata does not enable a collector or an empty profile. Exact working-language, country/work-path, saved-date, history and response-route checks remain required.

@@ -2,6 +2,7 @@
 import argparse
 import json
 import os
+import re
 import sys
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 from pathlib import Path
@@ -32,6 +33,12 @@ def plan(root=ROOT):
         raise ValueError("Shared CV manifest template must remain empty")
     updates = {}
     authorities = {"MANUAL_DISCOVERY.md": "sources/MANUAL_DISCOVERY.md", "manual-discovery.json": "sources/manual-discovery.json", "context.md": "docs/skills/WORKHUNT_CONTEXT.md", "playbook.md": "JOB_SEARCH_PLAYBOOK.md", "tracking.md": "docs/skills/JOB_TRACKING.md", "opportunity-sources.json": "sources/opportunity-sources.json", "third-party-notices.md": "THIRD_PARTY_NOTICES.md", "upstream-license.txt": "sources/upstream/israel-job-search/LICENSE", "FREELANCE_PROJECT_SOURCES.md": "docs/FREELANCE_PROJECT_SOURCES.md", "REMOTE_JOB_FEEDS.md": "docs/REMOTE_JOB_FEEDS.md", "JOBSWORM_REFERENCE.md": "sources/JOBSWORM_REFERENCE.md", "jobsworm-seed-review.json": "sources/upstream/jobsworm/seed-review.json", "jobsworm-license.txt": "sources/upstream/jobsworm/LICENSE", "CAREER_OPS_REFERENCE.md": "sources/CAREER_OPS_REFERENCE.md", "career-ops-license.txt": "sources/upstream/career-ops/LICENSE"}
+    authorities.update({
+        "CAREER_REPOSITORY_ADAPTATION.md": "sources/CAREER_REPOSITORY_ADAPTATION.md",
+        "ai-job-search-license.txt": "sources/upstream/ai-job-search/LICENSE",
+        "community-portals-license.txt": "sources/upstream/community-portals/LICENSE",
+    })
+    method_origins = ("career-ops", "ai-job-search", "community-portals")
     for package in packages(root):
         for dest, source in authorities.items():
             text = (root / source).read_text(encoding="utf-8")
@@ -47,6 +54,16 @@ def plan(root=ROOT):
                 text = text.replace("(sources/JOBSWORM_REFERENCE.md)", "(JOBSWORM_REFERENCE.md)")
                 text = text.replace("(sources/upstream/career-ops/LICENSE)", "(career-ops-license.txt)")
                 text = text.replace("(sources/CAREER_OPS_REFERENCE.md)", "(CAREER_OPS_REFERENCE.md)")
+                text = text.replace("(sources/CAREER_REPOSITORY_ADAPTATION.md)", "(CAREER_REPOSITORY_ADAPTATION.md)")
+                for origin in method_origins:
+                    text = text.replace("(sources/upstream/" + origin + "/LICENSE)", "(" + origin + "-license.txt)")
+            elif dest == "CAREER_REPOSITORY_ADAPTATION.md":
+                for origin in method_origins:
+                    text = text.replace("(upstream/" + origin + "/LICENSE)", "(" + origin + "-license.txt)")
+                for relative in set(re.findall(r"\]\((\.\./(?:docs|skills)/[^)]+)\)", text)):
+                    target, separator, anchor = relative.partition("#")
+                    local = os.path.relpath((root / "sources" / target).resolve(), package / "references").replace("\\", "/")
+                    text = text.replace("(" + relative + ")", "(" + local + separator + anchor + ")")
             elif dest == "JOBSWORM_REFERENCE.md":
                 text = text.replace("(upstream/jobsworm/LICENSE)", "(jobsworm-license.txt)")
                 text = text.replace("(upstream/jobsworm/seed-review.json)", "(jobsworm-seed-review.json)")
@@ -69,10 +86,15 @@ def plan(root=ROOT):
                     provenance = item.get("directory_provenance", {})
                     if provenance.get("retained_notice") == "upstream/career-ops/LICENSE":
                         provenance["retained_notice"] = "career-ops-license.txt"
+                for provenance in catalog.get("repository_adaptation_provenance", []):
+                    for origin in method_origins:
+                        if provenance.get("license_path") == "upstream/" + origin + "/LICENSE":
+                            provenance["license_path"] = origin + "-license.txt"
                 text = json.dumps(catalog, ensure_ascii=False, indent=2) + "\n"
             elif dest in {"FREELANCE_PROJECT_SOURCES.md", "REMOTE_JOB_FEEDS.md"}:
                 text = text.replace("(../sources/opportunity-sources.json)", "(opportunity-sources.json)")
                 text = text.replace("(../sources/CAREER_OPS_REFERENCE.md)", "(CAREER_OPS_REFERENCE.md)")
+                text = text.replace("(../sources/CAREER_REPOSITORY_ADAPTATION.md)", "(CAREER_REPOSITORY_ADAPTATION.md)")
             elif dest == "CAREER_OPS_REFERENCE.md":
                 text = text.replace("(upstream/career-ops/LICENSE)", "(career-ops-license.txt)")
                 text = text.replace("(../docs/REMOTE_JOB_FEEDS.md)", "(REMOTE_JOB_FEEDS.md)")
