@@ -18,7 +18,7 @@
 - employment message-field observation or unknown: {{employment_message_field}}
 
 - Current country/work path: {{current_work_location_policy}}
-- Employment exact country/path evidence, or project full-brief/known-conditions restriction screen; source and time: {{work_eligibility_evidence}}
+- Employment exact country/path evidence, or project available-evidence explicit-conflict screen; source and time: {{work_eligibility_evidence}}
 - Mandatory/optional conditions and uncertainty: {{work_eligibility_constraints}}
 - Evidence limit (full-ad absence versus confirmation): {{work_eligibility_limit}}
 
@@ -29,10 +29,19 @@ Status: draft; evidence not yet collected. No external action performed.
 - Actual backend/other fit gaps and independent unresolved gates: {{gaps_and_next_check}}
 - Manual unverified note for unresolved non-route project checks, if applicable: {{score_link_missing_evidence}}; zero qualified count, no recommendation letter.
 
-For paid projects, no explicit foreign-applicant restriction in the complete brief and known applicable platform conditions passes the geographic search screen without affirmative home-country/worldwide permission. Incomplete briefs and material ambiguous restrictions stay unresolved. Unknown proposal access, login, credits, membership, payout setup and fields cannot demote, reduce count/rank or withhold the requested local draft. Keep route/fields not inspected and show the actual supporting source; an inaccessible direct link alone does not suppress an otherwise qualified project with independently evidenced exact identity and full brief.
+For an identified paid project, show and pass geography on available evidence unless a concrete explicit applicable restriction conflicts with the configured base country or established requirements. No complete brief, affirmative permission, confirmation or proof of absence is required. Client location alone is not a restriction; disclose preferences/ambiguity while showing and retain the exact quote, source and conflict reason for an exclusion. Missing requirements, fit, date, identity and history remain separate checks; visibility alone is not qualification, a new count or recommendation-draft readiness. Unknown proposal access, login, credits, membership, payout setup and fields cannot demote, reduce count/rank or withhold the requested local draft. Keep route/fields not inspected and show the actual supporting source; an inaccessible direct link alone does not suppress an otherwise qualified project with independently evidenced exact identity and full brief.
 
 - Client outcome, supported experience and proposed first step: {{client_outcome_and_supported_approach}}
 - Attributed budget/currency/basis, timing and open commercial questions: {{commercial_terms}}
 - Legacy helper limitation, if applicable; no invented status/route/eligibility evidence: {{helper_limit}}
 
 Use the configured report language. Label every draft `Draft — not sent`; do not invent a response channel, field, attachment, price, availability or commitment. Route inspection later requires a separate explicit platform-response preparation or exact route-inspection request.
+
+- Presentation context: {{first_in_this_run_or_pre_run_presentation}}
+- Current status and independent missing checks: {{actual_status_and_limits}}
+- Explicit conflicting geographic restriction, if any; quote/source/conflict reason: {{restriction_evidence}}
+- Ambiguous/preference wording disclosed while showing: {{disclosed_wording}}
+- Current-run progress reference and final completion label; count this identity at most once: {{progress_completion_context}}
+- Requested private checkpoint result, actual commit/link or failure only: {{private_save_result}}
+
+Use this record for requested candidate visibility as well as completed cards. Unscored, below-threshold and excluded candidates retain their actual status and receive no qualifying recommendation draft. A geography pass does not establish the other qualification gates. Completed records remain private.

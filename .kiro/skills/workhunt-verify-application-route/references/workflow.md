@@ -4,7 +4,7 @@ During an authorized employment search or exact employment-link check, follow th
 
 ## Separately requested project response inspection
 
-Do not use this branch during paid-project search, supplied-listing assessment or preparation of a local draft accompanying a search card. Verify the exact full buyer brief, identity, fit, foreign-applicant restriction screen, freshness and history without opening response forms. Unknown login, credits, membership, payout setup, access or fields cannot exclude, demote, reduce count or withhold the requested draft. Keep route/fields not inspected in existing private notes.
+Do not use this branch during paid-project search, supplied-listing assessment or preparation of a local draft accompanying a search card. Assess full requirements, identity, fit, freshness and history separately without opening response forms. For an identified paid project, geography passes and it is shown on available evidence unless an explicit concrete applicable restriction conflicts with the configured base country or established requirements. Do not require complete requirements or affirmative permission for geography; disclose ambiguous/preference wording while showing. Visibility alone is not a qualified count or draft. Unknown login, credits, membership, payout setup, access or fields cannot exclude, demote, reduce count or withhold the requested draft. Keep route/fields not inspected in existing private notes.
 
 Only a separate explicit request to prepare a response through the platform or inspect the exact project's route permits these steps:
 
