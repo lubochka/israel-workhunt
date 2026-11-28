@@ -304,7 +304,7 @@ class ManualChannelTests(OfflineCase):
     def test_private_workdir_resolves_public_catalog_for_planning_and_outcomes(self):
         before = {p: p.read_bytes() for p in self.work.rglob("*") if p.is_file()}
         catalog = routes.load_catalog(self.work)
-        self.assertEqual(len(catalog["sources"]), 30)
+        self.assertEqual(len(catalog["sources"]), 37)
         self.assertEqual(routes.resolve_source(catalog, "CodementorX")["id"], "arc")
         self.assertEqual(before, {p: p.read_bytes() for p in self.work.rglob("*") if p.is_file()})
         records.save(self.work / "data/jobs.json", {"opportunities": [{"id": "synthetic:1", "source": "CodementorX"}]})
@@ -339,7 +339,7 @@ class ManualChannelTests(OfflineCase):
 
     def test_current_catalog_retains_base_and_manual_supplements_without_duplicate_guru(self):
         expected = {'freelancer','freelancehunt','upwork','fl_ru','codeur','himalayas','remote_ok','we_work_remotely','jobicy','remotive','peopleperhour','workana','freelancermap','xplace','fiverr','guru','malt','lemon_io','proxify','yunojuno','toptal','contra','braintrust'}
-        self.assertEqual(set(self.catalog["sources"]), expected | {'arc','hn','scalable_path','x_team','gun_io','workable_public_board','drushimavodot'})
+        self.assertEqual(set(self.catalog["sources"]), expected | {'arc','hn','scalable_path','x_team','gun_io','workable_public_board','drushimavodot','nodesk','jobspresso','working_nomads','startup_jobs','four_day_week','a16z_speedrun','arbeitnow'})
         guru = routes.resolve_source(self.catalog, "Guru")
         self.assertIn("403", guru["evidence"]["observation"])
         self.assertEqual(guru["discovery_method"], "manual_public_project_search_and_quote")

@@ -31,7 +31,7 @@ def plan(root=ROOT):
     if manifest.get("versions") or manifest.get("historical_references"):
         raise ValueError("Shared CV manifest template must remain empty")
     updates = {}
-    authorities = {"MANUAL_DISCOVERY.md": "sources/MANUAL_DISCOVERY.md", "manual-discovery.json": "sources/manual-discovery.json", "context.md": "docs/skills/WORKHUNT_CONTEXT.md", "playbook.md": "JOB_SEARCH_PLAYBOOK.md", "tracking.md": "docs/skills/JOB_TRACKING.md", "opportunity-sources.json": "sources/opportunity-sources.json", "third-party-notices.md": "THIRD_PARTY_NOTICES.md", "upstream-license.txt": "sources/upstream/israel-job-search/LICENSE", "FREELANCE_PROJECT_SOURCES.md": "docs/FREELANCE_PROJECT_SOURCES.md", "REMOTE_JOB_FEEDS.md": "docs/REMOTE_JOB_FEEDS.md", "JOBSWORM_REFERENCE.md": "sources/JOBSWORM_REFERENCE.md", "jobsworm-seed-review.json": "sources/upstream/jobsworm/seed-review.json", "jobsworm-license.txt": "sources/upstream/jobsworm/LICENSE"}
+    authorities = {"MANUAL_DISCOVERY.md": "sources/MANUAL_DISCOVERY.md", "manual-discovery.json": "sources/manual-discovery.json", "context.md": "docs/skills/WORKHUNT_CONTEXT.md", "playbook.md": "JOB_SEARCH_PLAYBOOK.md", "tracking.md": "docs/skills/JOB_TRACKING.md", "opportunity-sources.json": "sources/opportunity-sources.json", "third-party-notices.md": "THIRD_PARTY_NOTICES.md", "upstream-license.txt": "sources/upstream/israel-job-search/LICENSE", "FREELANCE_PROJECT_SOURCES.md": "docs/FREELANCE_PROJECT_SOURCES.md", "REMOTE_JOB_FEEDS.md": "docs/REMOTE_JOB_FEEDS.md", "JOBSWORM_REFERENCE.md": "sources/JOBSWORM_REFERENCE.md", "jobsworm-seed-review.json": "sources/upstream/jobsworm/seed-review.json", "jobsworm-license.txt": "sources/upstream/jobsworm/LICENSE", "CAREER_OPS_REFERENCE.md": "sources/CAREER_OPS_REFERENCE.md", "career-ops-license.txt": "sources/upstream/career-ops/LICENSE"}
     for package in packages(root):
         for dest, source in authorities.items():
             text = (root / source).read_text(encoding="utf-8")
@@ -45,6 +45,8 @@ def plan(root=ROOT):
                 text = text.replace("(sources/upstream/israel-job-search/LICENSE)", "(upstream-license.txt)")
                 text = text.replace("(sources/upstream/jobsworm/LICENSE)", "(jobsworm-license.txt)")
                 text = text.replace("(sources/JOBSWORM_REFERENCE.md)", "(JOBSWORM_REFERENCE.md)")
+                text = text.replace("(sources/upstream/career-ops/LICENSE)", "(career-ops-license.txt)")
+                text = text.replace("(sources/CAREER_OPS_REFERENCE.md)", "(CAREER_OPS_REFERENCE.md)")
             elif dest == "JOBSWORM_REFERENCE.md":
                 text = text.replace("(upstream/jobsworm/LICENSE)", "(jobsworm-license.txt)")
                 text = text.replace("(upstream/jobsworm/seed-review.json)", "(jobsworm-seed-review.json)")
@@ -64,9 +66,23 @@ def plan(root=ROOT):
                 for item in catalog["sources"]:
                     if item.get("guide"):
                         item["guide"] = Path(item["guide"]).name
+                    provenance = item.get("directory_provenance", {})
+                    if provenance.get("retained_notice") == "upstream/career-ops/LICENSE":
+                        provenance["retained_notice"] = "career-ops-license.txt"
                 text = json.dumps(catalog, ensure_ascii=False, indent=2) + "\n"
             elif dest in {"FREELANCE_PROJECT_SOURCES.md", "REMOTE_JOB_FEEDS.md"}:
                 text = text.replace("(../sources/opportunity-sources.json)", "(opportunity-sources.json)")
+                text = text.replace("(../sources/CAREER_OPS_REFERENCE.md)", "(CAREER_OPS_REFERENCE.md)")
+            elif dest == "CAREER_OPS_REFERENCE.md":
+                text = text.replace("(upstream/career-ops/LICENSE)", "(career-ops-license.txt)")
+                text = text.replace("(../docs/REMOTE_JOB_FEEDS.md)", "(REMOTE_JOB_FEEDS.md)")
+            if dest in {"CAREER_OPS_REFERENCE.md", "MANUAL_DISCOVERY.md"}:
+                # Canonical focused and runtime packages have different depths.
+                # Resolve these shared-guide links before provider packaging.
+                for name in ("workhunt-import-job-alerts", "workhunt-plan-skill-gaps"):
+                    target = root / "docs/skills" / name / "SKILL.md"
+                    relative = os.path.relpath(target, package / "references").replace("\\", "/")
+                    text = text.replace(f"(../docs/skills/{name}/SKILL.md)", f"({relative})")
             updates[package / "references" / dest] = text.encode("utf-8")
         if package.name == "workhunt-search":
             updates[package / "assets/profile.example.json"] = (root / "templates/profile.template.json").read_bytes()

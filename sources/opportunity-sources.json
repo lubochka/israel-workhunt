@@ -1266,11 +1266,571 @@
         "https://gun.io/faq/"
       ],
       "guide": "MANUAL_DISCOVERY.md"
+    },
+    {
+      "id": "nodesk",
+      "name": "NoDesk",
+      "website": "https://nodesk.co/",
+      "opportunity_kind": "remote_jobs_and_contracts",
+      "discovery_method": "manual_public_search_and_specific_opportunity_review",
+      "priority": "conditional_manual_candidate",
+      "endpoints": [],
+      "documented_endpoint_candidates": [
+        {
+          "url": "https://nodesk.co/remote-jobs/index.xml",
+          "format": "rss",
+          "evidence_status": "upstream_documented_not_live_verified",
+          "source_url": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+          "implemented_in_workhunt": false
+        }
+      ],
+      "channel_roles": [
+        "job_board"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "manual_routes": [
+        {
+          "url": "https://nodesk.co/",
+          "purpose": "Candidate public navigation start; locate the exact listing during a separately authorized search. Access and job routes are unverified.",
+          "access": "public_manual",
+          "automated": false,
+          "method": "public_page",
+          "evidence_status": "upstream_documented_not_live_verified"
+        }
+      ],
+      "lifecycle_state": "conditional",
+      "aliases": [],
+      "source_relationships": [],
+      "evidence_status": "upstream_documented_not_live_verified",
+      "directory_provenance": {
+        "repository": "https://github.com/career-ops-hq/career-ops",
+        "revision": "e1987a979163147a68bdaaa6a6d0bdecc3825480",
+        "file": "docs/SUPPORTED_JOB_BOARDS.md",
+        "source_url": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+        "contribution": "Source-reference candidate only; no upstream executable code or employer rows imported.",
+        "credit": "Santiago Fernández de Valderrama and Career Ops contributors",
+        "license_declared": "MIT",
+        "license_source": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/LICENSE",
+        "retained_notice": "upstream/career-ops/LICENSE"
+      },
+      "research_evidence": [
+        {
+          "date": "2026-11-28",
+          "method": "pinned_upstream_repository_document_review",
+          "observation": "Remote-job discovery; the exact role must establish eligibility under the configured private country and work-path policy. This is upstream documentation, not a Workhunt source or vacancy check.",
+          "references": [
+            "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+            "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/README.md"
+          ]
+        }
+      ],
+      "runtime_check": {
+        "status": "not_run",
+        "scope": "Career Ops source-reference integration; no live board, API/feed, collector or application-route calls."
+      },
+      "eligibility": {
+        "configured_work_path": "unverified_per_opportunity",
+        "note": "Require exact opportunity evidence matching the explicitly configured private base_country and work_path. Source domicile, remote wording and time zone alone are insufficient; an unconfigured policy has no country fallback."
+      },
+      "limitations": [
+        "Remote-job discovery; the exact role must establish eligibility under the configured private country and work-path policy.",
+        "No Workhunt API/collector implemented or activated. The documented endpoint candidate is not a verified endpoint.",
+        "Read the full description, exact response route, genuine publication/refresh evidence and canonical history before any recommendation.",
+        "Apply the saved brief and shared freshness contract. Source-specific windows require both manual run type and manual execution context, configured policy and exact opportunity membership evidence; other execution contexts remain 24 hours."
+      ],
+      "references": [
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/README.md",
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/seeds/README.md"
+      ],
+      "guide": "CAREER_OPS_REFERENCE.md"
+    },
+    {
+      "id": "jobspresso",
+      "name": "Jobspresso",
+      "website": "https://jobspresso.co/",
+      "opportunity_kind": "remote_jobs_and_contracts",
+      "discovery_method": "manual_public_search_and_specific_opportunity_review",
+      "priority": "conditional_manual_candidate",
+      "endpoints": [],
+      "documented_endpoint_candidates": [
+        {
+          "url": "https://jobspresso.co/feed/job_feed/?posts_per_page=100",
+          "format": "rss",
+          "evidence_status": "upstream_documented_not_live_verified",
+          "source_url": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+          "implemented_in_workhunt": false
+        }
+      ],
+      "channel_roles": [
+        "job_board"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "manual_routes": [
+        {
+          "url": "https://jobspresso.co/",
+          "purpose": "Candidate public navigation start; locate the exact listing during a separately authorized search. Access and job routes are unverified.",
+          "access": "public_manual",
+          "automated": false,
+          "method": "public_page",
+          "evidence_status": "upstream_documented_not_live_verified"
+        }
+      ],
+      "lifecycle_state": "conditional",
+      "aliases": [],
+      "source_relationships": [],
+      "evidence_status": "upstream_documented_not_live_verified",
+      "directory_provenance": {
+        "repository": "https://github.com/career-ops-hq/career-ops",
+        "revision": "e1987a979163147a68bdaaa6a6d0bdecc3825480",
+        "file": "docs/SUPPORTED_JOB_BOARDS.md",
+        "source_url": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+        "contribution": "Source-reference candidate only; no upstream executable code or employer rows imported.",
+        "credit": "Santiago Fernández de Valderrama and Career Ops contributors",
+        "license_declared": "MIT",
+        "license_source": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/LICENSE",
+        "retained_notice": "upstream/career-ops/LICENSE"
+      },
+      "research_evidence": [
+        {
+          "date": "2026-11-28",
+          "method": "pinned_upstream_repository_document_review",
+          "observation": "Upstream documents 100 feed items per request rather than the default 10; this does not establish exhaustive coverage. This is upstream documentation, not a Workhunt source or vacancy check.",
+          "references": [
+            "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+            "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/README.md"
+          ]
+        }
+      ],
+      "runtime_check": {
+        "status": "not_run",
+        "scope": "Career Ops source-reference integration; no live board, API/feed, collector or application-route calls."
+      },
+      "eligibility": {
+        "configured_work_path": "unverified_per_opportunity",
+        "note": "Require exact opportunity evidence matching the explicitly configured private base_country and work_path. Source domicile, remote wording and time zone alone are insufficient; an unconfigured policy has no country fallback."
+      },
+      "limitations": [
+        "Upstream documents 100 feed items per request rather than the default 10; this does not establish exhaustive coverage.",
+        "No Workhunt API/collector implemented or activated. The documented endpoint candidate is not a verified endpoint.",
+        "Read the full description, exact response route, genuine publication/refresh evidence and canonical history before any recommendation.",
+        "Apply the saved brief and shared freshness contract. Source-specific windows require both manual run type and manual execution context, configured policy and exact opportunity membership evidence; other execution contexts remain 24 hours."
+      ],
+      "references": [
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/README.md",
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/seeds/README.md"
+      ],
+      "guide": "CAREER_OPS_REFERENCE.md"
+    },
+    {
+      "id": "working_nomads",
+      "name": "Working Nomads",
+      "website": "https://www.workingnomads.com/",
+      "opportunity_kind": "remote_jobs_and_contracts",
+      "discovery_method": "manual_public_search_and_specific_opportunity_review",
+      "priority": "conditional_manual_candidate",
+      "endpoints": [],
+      "documented_endpoint_candidates": [
+        {
+          "url": "https://www.workingnomads.com/api/exposed_jobs/",
+          "format": "json",
+          "evidence_status": "upstream_documented_not_live_verified",
+          "source_url": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+          "implemented_in_workhunt": false
+        }
+      ],
+      "channel_roles": [
+        "job_board"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "manual_routes": [
+        {
+          "url": "https://www.workingnomads.com/",
+          "purpose": "Candidate public navigation start; locate the exact listing during a separately authorized search. Access and job routes are unverified.",
+          "access": "public_manual",
+          "automated": false,
+          "method": "public_page",
+          "evidence_status": "upstream_documented_not_live_verified"
+        }
+      ],
+      "lifecycle_state": "conditional",
+      "aliases": [],
+      "source_relationships": [],
+      "evidence_status": "upstream_documented_not_live_verified",
+      "directory_provenance": {
+        "repository": "https://github.com/career-ops-hq/career-ops",
+        "revision": "e1987a979163147a68bdaaa6a6d0bdecc3825480",
+        "file": "docs/SUPPORTED_JOB_BOARDS.md",
+        "source_url": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+        "contribution": "Source-reference candidate only; no upstream executable code or employer rows imported.",
+        "credit": "Santiago Fernández de Valderrama and Career Ops contributors",
+        "license_declared": "MIT",
+        "license_source": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/LICENSE",
+        "retained_notice": "upstream/career-ops/LICENSE"
+      },
+      "research_evidence": [
+        {
+          "date": "2026-11-28",
+          "method": "pinned_upstream_repository_document_review",
+          "observation": "Board-wide remote-job discovery; country, time-zone and engagement restrictions require exact listing evidence. This is upstream documentation, not a Workhunt source or vacancy check.",
+          "references": [
+            "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+            "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/README.md"
+          ]
+        }
+      ],
+      "runtime_check": {
+        "status": "not_run",
+        "scope": "Career Ops source-reference integration; no live board, API/feed, collector or application-route calls."
+      },
+      "eligibility": {
+        "configured_work_path": "unverified_per_opportunity",
+        "note": "Require exact opportunity evidence matching the explicitly configured private base_country and work_path. Source domicile, remote wording and time zone alone are insufficient; an unconfigured policy has no country fallback."
+      },
+      "limitations": [
+        "Board-wide remote-job discovery; country, time-zone and engagement restrictions require exact listing evidence.",
+        "No Workhunt API/collector implemented or activated. The documented endpoint candidate is not a verified endpoint.",
+        "Read the full description, exact response route, genuine publication/refresh evidence and canonical history before any recommendation.",
+        "Apply the saved brief and shared freshness contract. Source-specific windows require both manual run type and manual execution context, configured policy and exact opportunity membership evidence; other execution contexts remain 24 hours."
+      ],
+      "references": [
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/README.md",
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/seeds/README.md"
+      ],
+      "guide": "CAREER_OPS_REFERENCE.md"
+    },
+    {
+      "id": "startup_jobs",
+      "name": "Startup Jobs",
+      "website": "https://startup.jobs/",
+      "opportunity_kind": "remote_jobs_and_contracts",
+      "discovery_method": "manual_public_search_and_specific_opportunity_review",
+      "priority": "conditional_manual_candidate",
+      "endpoints": [],
+      "documented_endpoint_candidates": [
+        {
+          "url": "https://startup.jobs/feeds/jobs",
+          "format": "rss",
+          "evidence_status": "upstream_documented_not_live_verified",
+          "source_url": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+          "implemented_in_workhunt": false
+        }
+      ],
+      "channel_roles": [
+        "job_board"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "manual_routes": [
+        {
+          "url": "https://startup.jobs/",
+          "purpose": "Candidate public navigation start; locate the exact listing during a separately authorized search. Access and job routes are unverified.",
+          "access": "public_manual",
+          "automated": false,
+          "method": "public_page",
+          "evidence_status": "upstream_documented_not_live_verified"
+        }
+      ],
+      "lifecycle_state": "conditional",
+      "aliases": [],
+      "source_relationships": [],
+      "evidence_status": "upstream_documented_not_live_verified",
+      "directory_provenance": {
+        "repository": "https://github.com/career-ops-hq/career-ops",
+        "revision": "e1987a979163147a68bdaaa6a6d0bdecc3825480",
+        "file": "docs/SUPPORTED_JOB_BOARDS.md",
+        "source_url": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+        "contribution": "Source-reference candidate only; no upstream executable code or employer rows imported.",
+        "credit": "Santiago Fernández de Valderrama and Career Ops contributors",
+        "license_declared": "MIT",
+        "license_source": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/LICENSE",
+        "retained_notice": "upstream/career-ops/LICENSE"
+      },
+      "research_evidence": [
+        {
+          "date": "2026-11-28",
+          "method": "pinned_upstream_repository_document_review",
+          "observation": "Upstream describes roughly 50 recent matching postings with no pagination; an unscoped feed cannot establish full-day or complete coverage. This is upstream documentation, not a Workhunt source or vacancy check.",
+          "references": [
+            "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+            "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/README.md"
+          ]
+        }
+      ],
+      "runtime_check": {
+        "status": "not_run",
+        "scope": "Career Ops source-reference integration; no live board, API/feed, collector or application-route calls."
+      },
+      "eligibility": {
+        "configured_work_path": "unverified_per_opportunity",
+        "note": "Require exact opportunity evidence matching the explicitly configured private base_country and work_path. Source domicile, remote wording and time zone alone are insufficient; an unconfigured policy has no country fallback."
+      },
+      "limitations": [
+        "Upstream describes roughly 50 recent matching postings with no pagination; an unscoped feed cannot establish full-day or complete coverage.",
+        "No Workhunt API/collector implemented or activated. The documented endpoint candidate is not a verified endpoint.",
+        "Read the full description, exact response route, genuine publication/refresh evidence and canonical history before any recommendation.",
+        "Apply the saved brief and shared freshness contract. Source-specific windows require both manual run type and manual execution context, configured policy and exact opportunity membership evidence; other execution contexts remain 24 hours."
+      ],
+      "references": [
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/README.md",
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/seeds/README.md"
+      ],
+      "guide": "CAREER_OPS_REFERENCE.md"
+    },
+    {
+      "id": "four_day_week",
+      "name": "4 Day Week",
+      "website": "https://4dayweek.io/",
+      "opportunity_kind": "remote_jobs_and_contracts",
+      "discovery_method": "manual_public_search_and_specific_opportunity_review",
+      "priority": "conditional_manual_candidate",
+      "endpoints": [],
+      "documented_endpoint_candidates": [
+        {
+          "url": "https://4dayweek.io/api/jobs",
+          "format": "json",
+          "evidence_status": "upstream_documented_not_live_verified",
+          "source_url": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+          "implemented_in_workhunt": false
+        }
+      ],
+      "channel_roles": [
+        "job_board"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "manual_routes": [
+        {
+          "url": "https://4dayweek.io/",
+          "purpose": "Candidate public navigation start; locate the exact listing during a separately authorized search. Access and job routes are unverified.",
+          "access": "public_manual",
+          "automated": false,
+          "method": "public_page",
+          "evidence_status": "upstream_documented_not_live_verified"
+        }
+      ],
+      "lifecycle_state": "conditional",
+      "aliases": [],
+      "source_relationships": [],
+      "evidence_status": "upstream_documented_not_live_verified",
+      "directory_provenance": {
+        "repository": "https://github.com/career-ops-hq/career-ops",
+        "revision": "e1987a979163147a68bdaaa6a6d0bdecc3825480",
+        "file": "docs/SUPPORTED_JOB_BOARDS.md",
+        "source_url": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+        "contribution": "Source-reference candidate only; no upstream executable code or employer rows imported.",
+        "credit": "Santiago Fernández de Valderrama and Career Ops contributors",
+        "license_declared": "MIT",
+        "license_source": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/LICENSE",
+        "retained_notice": "upstream/career-ops/LICENSE"
+      },
+      "research_evidence": [
+        {
+          "date": "2026-11-28",
+          "method": "pinned_upstream_repository_document_review",
+          "observation": "Reduced-hours roles; do not assume candidate schedule, hours or pay preferences from the board theme. This is upstream documentation, not a Workhunt source or vacancy check.",
+          "references": [
+            "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+            "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/README.md"
+          ]
+        }
+      ],
+      "runtime_check": {
+        "status": "not_run",
+        "scope": "Career Ops source-reference integration; no live board, API/feed, collector or application-route calls."
+      },
+      "eligibility": {
+        "configured_work_path": "unverified_per_opportunity",
+        "note": "Require exact opportunity evidence matching the explicitly configured private base_country and work_path. Source domicile, remote wording and time zone alone are insufficient; an unconfigured policy has no country fallback."
+      },
+      "limitations": [
+        "Reduced-hours roles; do not assume candidate schedule, hours or pay preferences from the board theme.",
+        "No Workhunt API/collector implemented or activated. The documented endpoint candidate is not a verified endpoint.",
+        "Read the full description, exact response route, genuine publication/refresh evidence and canonical history before any recommendation.",
+        "Apply the saved brief and shared freshness contract. Source-specific windows require both manual run type and manual execution context, configured policy and exact opportunity membership evidence; other execution contexts remain 24 hours."
+      ],
+      "references": [
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/README.md",
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/seeds/README.md"
+      ],
+      "guide": "CAREER_OPS_REFERENCE.md"
+    },
+    {
+      "id": "a16z_speedrun",
+      "name": "a16z speedrun talent network",
+      "website": "https://speedrun-talent-network.com/",
+      "opportunity_kind": "remote_jobs_and_contracts",
+      "discovery_method": "manual_public_search_and_specific_opportunity_review",
+      "priority": "conditional_manual_candidate",
+      "endpoints": [],
+      "documented_endpoint_candidates": [
+        {
+          "url": "https://speedrun-talent-network.com/api/v1/jobs",
+          "format": "json",
+          "evidence_status": "upstream_documented_not_live_verified",
+          "source_url": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+          "implemented_in_workhunt": false
+        }
+      ],
+      "channel_roles": [
+        "job_board"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "manual_routes": [
+        {
+          "url": "https://speedrun-talent-network.com/",
+          "purpose": "Candidate public navigation start; locate the exact listing during a separately authorized search. Access and job routes are unverified.",
+          "access": "public_manual",
+          "automated": false,
+          "method": "public_page",
+          "evidence_status": "upstream_documented_not_live_verified"
+        }
+      ],
+      "lifecycle_state": "conditional",
+      "aliases": [],
+      "source_relationships": [],
+      "evidence_status": "upstream_documented_not_live_verified",
+      "directory_provenance": {
+        "repository": "https://github.com/career-ops-hq/career-ops",
+        "revision": "e1987a979163147a68bdaaa6a6d0bdecc3825480",
+        "file": "docs/SUPPORTED_JOB_BOARDS.md",
+        "source_url": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+        "contribution": "Source-reference candidate only; no upstream executable code or employer rows imported.",
+        "credit": "Santiago Fernández de Valderrama and Career Ops contributors",
+        "license_declared": "MIT",
+        "license_source": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/LICENSE",
+        "retained_notice": "upstream/career-ops/LICENSE"
+      },
+      "research_evidence": [
+        {
+          "date": "2026-11-28",
+          "method": "pinned_upstream_repository_document_review",
+          "observation": "Portfolio-company discovery; identify the actual employer and requisition, retaining masked employer identities as unknown. This is upstream documentation, not a Workhunt source or vacancy check.",
+          "references": [
+            "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+            "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/README.md"
+          ]
+        }
+      ],
+      "runtime_check": {
+        "status": "not_run",
+        "scope": "Career Ops source-reference integration; no live board, API/feed, collector or application-route calls."
+      },
+      "eligibility": {
+        "configured_work_path": "unverified_per_opportunity",
+        "note": "Require exact opportunity evidence matching the explicitly configured private base_country and work_path. Source domicile, remote wording and time zone alone are insufficient; an unconfigured policy has no country fallback."
+      },
+      "limitations": [
+        "Portfolio-company discovery; identify the actual employer and requisition, retaining masked employer identities as unknown.",
+        "No Workhunt API/collector implemented or activated. The documented endpoint candidate is not a verified endpoint.",
+        "Read the full description, exact response route, genuine publication/refresh evidence and canonical history before any recommendation.",
+        "Apply the saved brief and shared freshness contract. Source-specific windows require both manual run type and manual execution context, configured policy and exact opportunity membership evidence; other execution contexts remain 24 hours."
+      ],
+      "references": [
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/README.md",
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/seeds/README.md"
+      ],
+      "guide": "CAREER_OPS_REFERENCE.md"
+    },
+    {
+      "id": "arbeitnow",
+      "name": "Arbeitnow",
+      "website": "https://www.arbeitnow.com/",
+      "opportunity_kind": "remote_jobs_and_contracts",
+      "discovery_method": "manual_public_search_and_specific_opportunity_review",
+      "priority": "conditional_manual_candidate",
+      "endpoints": [],
+      "documented_endpoint_candidates": [
+        {
+          "url": "https://www.arbeitnow.com/api/job-board-api",
+          "format": "json",
+          "evidence_status": "upstream_documented_not_live_verified",
+          "source_url": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+          "implemented_in_workhunt": false
+        }
+      ],
+      "channel_roles": [
+        "job_board"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "manual_routes": [
+        {
+          "url": "https://www.arbeitnow.com/",
+          "purpose": "Candidate public navigation start; locate the exact listing during a separately authorized search. Access and job routes are unverified.",
+          "access": "public_manual",
+          "automated": false,
+          "method": "public_page",
+          "evidence_status": "upstream_documented_not_live_verified"
+        }
+      ],
+      "lifecycle_state": "conditional",
+      "aliases": [],
+      "source_relationships": [],
+      "evidence_status": "upstream_documented_not_live_verified",
+      "directory_provenance": {
+        "repository": "https://github.com/career-ops-hq/career-ops",
+        "revision": "e1987a979163147a68bdaaa6a6d0bdecc3825480",
+        "file": "docs/SUPPORTED_JOB_BOARDS.md",
+        "source_url": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+        "contribution": "Source-reference candidate only; no upstream executable code or employer rows imported.",
+        "credit": "Santiago Fernández de Valderrama and Career Ops contributors",
+        "license_declared": "MIT",
+        "license_source": "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/LICENSE",
+        "retained_notice": "upstream/career-ops/LICENSE"
+      },
+      "research_evidence": [
+        {
+          "date": "2026-11-28",
+          "method": "pinned_upstream_repository_document_review",
+          "observation": "EU/DACH-heavy discovery; remote/EU labels do not establish eligibility under the configured private country and work-path policy. This is upstream documentation, not a Workhunt source or vacancy check.",
+          "references": [
+            "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+            "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/README.md"
+          ]
+        }
+      ],
+      "runtime_check": {
+        "status": "not_run",
+        "scope": "Career Ops source-reference integration; no live board, API/feed, collector or application-route calls."
+      },
+      "eligibility": {
+        "configured_work_path": "unverified_per_opportunity",
+        "note": "Require exact opportunity evidence matching the explicitly configured private base_country and work_path. Source domicile, remote wording and time zone alone are insufficient; an unconfigured policy has no country fallback."
+      },
+      "limitations": [
+        "EU/DACH-heavy discovery; remote/EU labels do not establish eligibility under the configured private country and work-path policy.",
+        "No Workhunt API/collector implemented or activated. The documented endpoint candidate is not a verified endpoint.",
+        "Read the full description, exact response route, genuine publication/refresh evidence and canonical history before any recommendation.",
+        "Apply the saved brief and shared freshness contract. Source-specific windows require both manual run type and manual execution context, configured policy and exact opportunity membership evidence; other execution contexts remain 24 hours."
+      ],
+      "references": [
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/docs/SUPPORTED_JOB_BOARDS.md",
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/providers/README.md",
+        "https://github.com/career-ops-hq/career-ops/blob/e1987a979163147a68bdaaa6a6d0bdecc3825480/seeds/README.md"
+      ],
+      "guide": "CAREER_OPS_REFERENCE.md"
     }
   ],
   "manual_route_guide": "MANUAL_DISCOVERY.md",
   "manual_route_resolver": "../skills/workhunt-search/scripts/discovery_routes.py",
-  "updated_on": "2026-11-26",
+  "updated_on": "2026-11-28",
   "directory_provenance": {
     "repository": "https://github.com/engineerapart/TheRemoteFreelancer",
     "revision": "849f6c6c3b080bfbf9cd0722e72a8cfcf5aee407",

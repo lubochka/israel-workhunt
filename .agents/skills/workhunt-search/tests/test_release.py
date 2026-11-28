@@ -267,7 +267,7 @@ class PlacementTests(unittest.TestCase):
                 root.mkdir(parents=True)
                 unrelated = root / "unrelated.txt"; unrelated.write_text("keep")
                 result = installer.install(root)
-                self.assertEqual(result["skills"], 17)
+                self.assertEqual(result["skills"], 19)
                 installer.install(root, check=True)
                 self.assertEqual(unrelated.read_text(), "keep")
                 path = root / "workhunt-configure-profile/SKILL.md"

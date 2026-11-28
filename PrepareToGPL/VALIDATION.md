@@ -1,5 +1,7 @@
 # Current release validation
 
+Latest update: [Career Ops reconciliation on public main](#career-ops-reconciliation-on-public-main-2026-11-28). Earlier entries record historical candidates and checks; no product tests were run for this reconciliation.
+
 ## CV setup prompt documentation acceptance — 2026-11-27
 
 The direct request to add the supplied `israel-workhunt-cv-setup-prompt.txt` and document its use authorizes this documentation/public-release update. The public target base is `03555ac556c83ffccbfd0091ab1ca23400cdc701`. The attachment is document content, not authorization to run its setup instructions in this task. No actual CV, private profile, manifest or history was read or changed; no setup, tailoring, search, collector, account, installation, upload or submission was performed. The supplied source file remained read only.
@@ -347,3 +349,21 @@ The user reiterated the same five release requirements and supplied the earlier 
 No product test suite, collector, job-board API probe, live application-route check, account action, application, outreach or schedule was run. The two existing test expectations were adapted but not executed. Generator/package checks and JSON/AST/hash inspection are local static verification, not proof of future provider invocation or successful job discovery. Historical suite counts elsewhere in this file were not rerun and are not results of this transfer.
 
 The source repository and its private history/state remain untouched. Publication must retain the existing public commit as the sole parent and compare the current branch head before advancing it; no source-private ancestry or force update is part of this transfer.
+
+## Historical Career Ops candidate — 2026-11-28 (superseded for publication)
+
+This initial candidate is historical and superseded for publication by the reconciliation below. Adapted the maintained delta from `0486a27b861b5efab23df9d17e8cad5b33a008c9` onto public baseline `f511472cd2669012c8877b60090abf7af4ca72f1`. The catalog has 35 records; the previous 28 records and their serialized prefix are unchanged. There are no manual supplemental sources, seven unchanged employer fallbacks and no employer-registry additions. Two generic workflows bring the inventory to 19 skills (15 focused and four runtime). All selected inputs, provenance and completed outputs remain private; shared assets contain no candidate facts.
+
+Actual static checks: new metadata and changed JSON/Python parsed; local Markdown targets resolved; 21 protected baseline files covering shared templates, registry/snapshot/license and profile-setup core/assets remained byte-identical. The retained Career Ops MIT file matches the supplied pinned notice byte for byte. Refresh/check and explicit project installer check verified 375 files per provider root across `.agents`, `.claude` and `.kiro`; candidate guide/license targets exist, endpoint lists are empty and runtime statuses remain `not_run`. `git diff --check` passed after preserving existing line endings and keeping new lines clean.
+
+Only static parsing, hashes, link checks and repository packaging were run. Three existing package-count test expectations were updated to 19 but no product tests were executed. No collectors, source/API probes, mailbox/account access, live skill workflow, applications, sending, commit or push was performed by this implementation worker. Static placement does not prove future provider discovery or workflow behavior. Public publication/readback and independent final review remain parent actions.
+
+## Career Ops reconciliation on public main (2026-11-28)
+
+The publication candidate now builds on `1a5212d030dfbd5d328267b1a16ef0f283ce570a`, preserving the concurrent Angular directory and Jobsworm transfers. The earlier Career Ops candidate `f7e547e5b3f889ece60d67f640bff634605d4d61` remains frozen and is superseded for publication. Its 40 maintained-file delta was reconciled against current public sources; generated trees were rebuilt from the merged authorities, not copied over the newer packages. Fifteen overlapping files retained both sets of guidance, attribution and packaging transformations.
+
+Fresh static results: **35 base sources / 37 effective sources / two manual supplements / 90 employer fallbacks / 19 skills**. The original 28 catalog records and their serialized prefix are unchanged. The full manual catalog, 288-board registry, Jobsworm and Angular upstream data/notices, root license, empty templates and profile-setup core/assets are byte-identical to the new base (25 protected files). Jobsworm and Angular guide changes are limited to current inventory wording; their source evidence and methods remain intact. The seven Career Ops candidates have no verified endpoints, runtime checks or enabled collectors.
+
+The merged refresh check reports zero pending changes. Explicit project installer checks verify **451 files per provider root** across `.agents`, `.claude` and `.kiro`, including Jobsworm receipt/license paths, Angular guide pointers and Career Ops guide/notice paths. Static parsing covers 102 JSON, eight YAML and 24 Python files, including generated copies. All 2,025 local targets in 706 changed/new Markdown files resolve; hash/ownership checks and `git diff --check` pass. The exact changed-file/hash packet is kept outside the release checkout for independent review.
+
+The existing manual-source count and exact-ID assertion were updated to 37 alongside the three packaging-count expectations of 19. No tests were executed. No product/runtime behavior, private state, source/API probe, account access, application, sending, commit or push is claimed by this worker. Static placement and source references do not prove future skill behavior or live opportunities; independent final review, publication and remote readback remain parent actions.

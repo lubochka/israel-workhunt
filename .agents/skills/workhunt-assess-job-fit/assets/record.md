@@ -23,3 +23,9 @@ Status: draft; evidence not yet collected. No external action performed.
 - Exact buyer scope, capability keys, deliverables and listing evidence: {{private_project_scope}}
 - Actual backend/other fit gaps and independent unresolved gates: {{gaps_and_next_check}}
 - Manual unverified note, if applicable: {{score_link_missing_evidence}}; zero qualified count, no recommendation letter.
+
+| Distinct mandatory requirement, duration and accepted alternatives | Candidate evidence and locator | Conclusion: met / unmet / unresolved | Evidence quality: supported / partial / unknown | Point: 1 / 0 |
+| --- | --- | --- | --- | --- |
+| | | | | |
+
+Evidence quality does not change the exact 75% gate or independent exclusions. A supported unmet conclusion earns 0; partial or unknown fulfillment earns 0. Keep preferred requirements outside the mandatory denominator. Distinguish demonstrated capability gaps from missing proof; retain cited opportunity IDs for a separately requested gap plan. Keep completed records in `.workhunt/`.

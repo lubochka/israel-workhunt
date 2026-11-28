@@ -1,0 +1,4 @@
+interface:
+  display_name: "Import job alerts"
+  short_description: "Intake supplied alerts without searching or sending"
+  default_prompt: "Use $workhunt-import-job-alerts to intake these supplied job alerts as unverified leads and reconcile canonical history."

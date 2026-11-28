@@ -122,7 +122,7 @@ class DeliveryBoundaryTests(OfflineCase):
 class PortablePackagingTests(unittest.TestCase):
     def test_installed_setup_first_run_without_profile_and_unbound_distribution(self):
         files, _, sources = installer.package()
-        self.assertEqual(len(sources), 17)
+        self.assertEqual(len(sources), 19)
         for key, value in files.items():
             if key.endswith("workspace.json"):
                 self.assertIsNone(json.loads(value)["workspace"])

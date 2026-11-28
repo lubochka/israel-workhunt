@@ -10,3 +10,5 @@ Read `references/context.md`, `references/tracking.md` and `references/playbook.
 Apply the current private country/work-path policy independently of saved freshness. Unknown or conflicting exact-opportunity eligibility cannot qualify; no remote label, CV location or saved policy grants legal status or execution authority.
 
 Read [recipient drafts](references/recipient-drafts.md) for employer/vacancy, client/project, network/admission and agency/specific-vacancy contracts. Use the actual recipient, supported content, observed field limits and attributed claim/attachment/portfolio evidence. All prepared drafts remain `not_sent`; draft readiness is separate from opportunity qualification and external authorization. Network admission stays outside recommendation counts.
+
+Consult a separately requested [skill-gap plan](../../docs/skills/workhunt-plan-skill-gaps/SKILL.md) only for cited evidence needs relevant to the exact opportunity. Planned learning is not completed work and cannot substantiate screening answers, remove an exclusion or confer submission authority. Keep proposed learning/proof separate from application claims.

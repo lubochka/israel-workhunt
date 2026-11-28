@@ -33,10 +33,10 @@ refresh = module("workhunt_refresh", ROOT / "tools/refresh_workhunt_references.p
 
 
 class PackagingTests(OfflineCase):
-    def test_complete_17_skill_temp_home_install_check_and_private_data_exclusion(self):
+    def test_complete_19_skill_temp_home_install_check_and_private_data_exclusion(self):
         root = self.work / "home with spaces/.agents/skills"
         result = installer.install(root)
-        self.assertEqual(result["skills"], 17)
+        self.assertEqual(result["skills"], 19)
         self.assertTrue(installer.install(root, check=True)["references_verified"])
         inventory = installer.inventory(root)
         self.assertFalse(any(key.endswith((".pdf", ".docx")) or "/data/jobs.json" in key or "/data/applied_jobs.json" in key for key in inventory))

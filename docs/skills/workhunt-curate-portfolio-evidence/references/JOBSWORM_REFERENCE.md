@@ -4,7 +4,7 @@
 
 ## Source integration
 
-The existing resolver combines the unchanged 28 records in `opportunity-sources.json` with two records in `manual-discovery.json`: **30 effective discovery sources**. Both new records have `repo_reference_unverified` evidence. No public board, provider API, application form or current terms were checked for this integration. No new paid-project marketplace was identified; keep employment and client-project searches separate.
+The existing resolver combines 35 records in `opportunity-sources.json` (all previous 28 preserved plus seven Career Ops candidates) with the two Jobsworm records in `manual-discovery.json`: **37 effective discovery sources**. Both new records have `repo_reference_unverified` evidence. No public board, provider API, application form or current terms were checked for this integration. No new paid-project marketplace was identified; keep employment and client-project searches separate.
 
 | Manual source | Use during a later authorized search | Limits retained from the pinned implementation |
 | --- | --- | --- |

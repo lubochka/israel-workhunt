@@ -1,6 +1,6 @@
 # Employer source maintenance
 
-The shared seed contains 288 public boards from the pinned MIT-licensed `israel-job-search` snapshot: 168 Comeet, 67 Greenhouse, 27 Ashby, 12 Lever, 11 SmartRecruiters and 3 Recruitee. It is separate from the 30 effective manual discovery sources: the unchanged 28-source base plus two unverified employment-board supplements. Imported enabled/priority fields are uniform defaults, not a candidate's choices; health starts unverified.
+The shared seed contains 288 public boards from the pinned MIT-licensed `israel-job-search` snapshot: 168 Comeet, 67 Greenhouse, 27 Ashby, 12 Lever, 11 SmartRecruiters and 3 Recruitee. It is separate from the 37 effective manual discovery sources: the 35-source base, preserving all previous 28 entries and adding seven Career Ops candidates, plus two unverified employment-board supplements. Imported enabled/priority fields are uniform defaults, not a candidate's choices; health starts unverified.
 
 The exact snapshot is [companies-7e3a2a8.json](upstream/israel-job-search/companies-7e3a2a8.json), revision `7e3a2a8a21c7bea967ddccf6812163ee45adc2f2`, SHA-256 `a2cfbf275e043f0c133059f9aed54a226d8f682199d0d9e5713d15ffd24f657d`. The [MIT license](upstream/israel-job-search/LICENSE) remains unchanged. Comeet `uid::token` values are public board identifiers from this snapshot.
 

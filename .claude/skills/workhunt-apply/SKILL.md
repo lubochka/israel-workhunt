@@ -11,6 +11,8 @@ Apply the current private country/work-path policy independently of saved freshn
 
 Read [recipient drafts](references/recipient-drafts.md) for employer/vacancy, client/project, network/admission and agency/specific-vacancy contracts. Use the actual recipient, supported content, observed field limits and attributed claim/attachment/portfolio evidence. All prepared drafts remain `not_sent`; draft readiness is separate from opportunity qualification and external authorization. Network admission stays outside recommendation counts.
 
+Consult a separately requested [skill-gap plan](../workhunt-plan-skill-gaps/SKILL.md) only for cited evidence needs relevant to the exact opportunity. Planned learning is not completed work and cannot substantiate screening answers, remove an exclusion or confer submission authority. Keep proposed learning/proof separate from application claims.
+
 ## Workspace resolution
 
 Run this skill's `scripts/resolve_workspace.py [--workspace PATH]` when the workspace is uncertain. Precedence is explicit path, current checkout, then private `workspace.local.json` fallback; `workspace.json` is an unbound portable descriptor. Shared references under `references/workspace/` point to exact files in that resolved workspace; private records and CVs are never bundled. Keep automatic skill selection enabled.

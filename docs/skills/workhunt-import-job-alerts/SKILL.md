@@ -1,0 +1,10 @@
+---
+name: workhunt-import-job-alerts
+description: Intake job or project alerts pasted by the user or supplied as .eml/.txt files into Workhunt's canonical unverified leads. Use when asked to import or organize supplied alerts, including LinkedIn tracking links; do not initiate mailbox access, searches, verification or sending.
+---
+
+# Import supplied job alerts
+
+Read the private profile/evidence ledger and `docs/skills/WORKHUNT_CONTEXT.md` in the selected workspace. The latter is a project reference; installed packages carry a shared copy in `references/context.md`. Use `references/playbook.md` and `references/tracking.md` when installed outside the repository. Do not infer candidate criteria from this package. Preserve user scope, privacy, uncertainty and actual evidence. Keep supplied personal data, input provenance and completed outputs in ignored `.workhunt/`; shared assets remain empty.
+
+Read the [workflow](references/workflow.md), then use the [empty record](assets/intake-receipt.md) for the requested output. Read [Career Ops provenance](references/CAREER_OPS_REFERENCE.md) for attribution and adaptation limits. A template or planned check is not completed evidence.

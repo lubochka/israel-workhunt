@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan skill gaps"
+  short_description: "Plan learning and proof from unique opportunity evidence"
+  default_prompt: "Use $workhunt-plan-skill-gaps to identify recurring skill or evidence gaps in relevant opportunities and propose a practical plan."

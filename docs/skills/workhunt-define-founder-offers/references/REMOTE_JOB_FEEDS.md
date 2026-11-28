@@ -1,6 +1,6 @@
 # Remote job and contract sources
 
-Read the authoritative [28-source catalog](opportunity-sources.json). These are dated reference notes, not active collectors or fresh provider verification. Source selection follows explicit private preferences.
+Read the authoritative [35-source catalog](opportunity-sources.json). These are dated reference notes, not active collectors or fresh provider verification. Source selection follows explicit private preferences.
 
 ## Himalayas (`himalayas`)
 
@@ -48,4 +48,20 @@ https://www.usebraintrust.com/
 
 Access: Account saved-search settings; separately authorized mailbox access would be needed for ingestion.
 
-Limitations: No public project-discovery API, RSS feed or global new-project webhook was verified.; Filter each opportunity for contract type, actual .NET and Angular work, country, hours and mandatory qualifications.; Payment-country support does not override client location restrictions.
+Limitations: No public project-discovery API, RSS feed or global new-project webhook was verified.; Filter each opportunity for contract type, actual configured capabilities, country, hours and mandatory qualifications.; Payment-country support does not override client location restrictions.
+
+## Career Ops candidates, documented 2026-11-28
+
+Read [pinned provenance and endpoint candidates](CAREER_OPS_REFERENCE.md). NoDesk (`nodesk`), Jobspresso (`jobspresso`), Working Nomads (`working_nomads`), Startup Jobs (`startup_jobs`), 4 Day Week (`four_day_week`), a16z speedrun (`a16z_speedrun`) and Arbeitnow (`arbeitnow`) have upstream documentation only, empty verified `endpoints` and `runtime_check.status: not_run`. Their public-page routes are candidate navigation starts; no Workhunt collector or current access check is implied.
+
+| Source | Evidence and coverage limit |
+| --- | --- |
+| NoDesk | Inspect the exact remote role, hiring countries and response route. |
+| Jobspresso | The documented bounded RSS feed is partial discovery; retain actual employer and original listing. |
+| Working Nomads | A board-wide feed does not establish relevant-role coverage or country/work-path eligibility. |
+| Startup Jobs | Upstream describes roughly 50 recent matches without pagination; one feed does not prove a full-day search. |
+| 4 Day Week | Inspect actual hours and engagement type without inferring candidate schedule or pay preferences. |
+| a16z speedrun | Resolve actual employer/requisition; portfolio membership or masked identity is not a full description. |
+| Arbeitnow | EU/DACH-heavy discovery needs exact evidence matching configured private country/work-path policy. |
+
+Apply the saved brief and shared freshness contract, including manual-context and exact-membership requirements for configured source windows. Employment versus client project comes from the actual brief. Supplied alert receipt is discovery, not publication; intake does not authorize live verification, mailbox access or sending. HN remains the existing `hn` identity.

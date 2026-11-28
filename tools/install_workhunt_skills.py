@@ -1,4 +1,4 @@
-"""Package and verify 17 Workhunt skills; preserve modified or unowned installations."""
+"""Package and verify 19 Workhunt skills; preserve modified or unowned installations."""
 import argparse
 import hashlib
 import json
@@ -25,8 +25,8 @@ def inventory(root):
 def canonical_sources(project):
     values = {name: project / "skills" / name for name in ENTRY_NAMES}
     values.update({p.name: p for p in (project / "docs/skills").glob("workhunt-*") if (p / "SKILL.md").is_file()})
-    if len(values) != 17:
-        raise ValueError("Expected 4 runtime and 13 modular skills; review the source manifest")
+    if len(values) != 19:
+        raise ValueError("Expected 4 runtime and 15 modular skills; review the source manifest")
     return values
 
 
