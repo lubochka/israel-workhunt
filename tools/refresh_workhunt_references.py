@@ -1,6 +1,7 @@
 """Synchronize only shared English authorities and empty templates; never private state."""
 import argparse
 import json
+import os
 import sys
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 from pathlib import Path
@@ -37,6 +38,9 @@ def plan(root=ROOT):
             if dest == "context.md":
                 text = text.replace("[profile setup](../../skills/workhunt-configure-profile/SKILL.md)", "the `workhunt-configure-profile` skill")
                 text = text.replace("(../../JOB_SEARCH_PLAYBOOK.md)", "(playbook.md)").replace("(JOB_TRACKING.md)", "(tracking.md)")
+            elif dest == "MANUAL_DISCOVERY.md":
+                guide = os.path.relpath(root / "sources/ANGULAR_COMPANIES_ISRAEL.md", package / "references").replace("\\", "/")
+                text = text.replace("(ANGULAR_COMPANIES_ISRAEL.md)", "(" + guide + ")")
             elif dest == "third-party-notices.md":
                 text = text.replace("(sources/upstream/israel-job-search/LICENSE)", "(upstream-license.txt)")
             elif dest == "opportunity-sources.json":

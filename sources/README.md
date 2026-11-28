@@ -1,5 +1,9 @@
 # Source references
 
+## Angular employer directory
+
+[Angular companies in Israel](ANGULAR_COMPANIES_ISRAEL.md) adds all 83 companies from the pinned `eranshmil/angular-companies-israel` directory to the existing manual employer catalog, preserving original URLs, separate CC0 provenance, registry-overlap references and explicit route/review states. This employer directory does not increase the 28 opportunity-source identities or the 288 ATS registry entries. The 2024 directory and its historical hiring marks are not current job evidence. Use the active saved `other` bounds, normally 24 hours for a new run; an extension requires both a configured saved window and independent exact opportunity membership in its source group. The import enables no private profile source or collector.
+
 `opportunity-sources.json` preserves the original 23 source IDs within the expanded 28-entry catalog and source-specific access, authentication, freshness, retention, fee and eligibility limitations. Historical observations are dated 2026-11-25 and 2026-11-26 and are not live verification for this release. No provider is default-enabled. Candidate-specific ranking and example queries were removed.
 
 Choose search queries and provider access from the private profile. Never create credentials, connect accounts, pay fees, schedule polling or send proposals from this catalog alone. An access/admission page is not a specific opportunity.

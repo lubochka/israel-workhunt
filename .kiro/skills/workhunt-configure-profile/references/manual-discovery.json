@@ -270,6 +270,5100 @@
       },
       "collector_health_updated": false,
       "tenant_changed": false
+    },
+    {
+      "id": "angular_israel_10bis",
+      "name": "10Bis",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L32",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 32
+      },
+      "upstream_record": {
+        "name": "10Bis",
+        "homepage": "https://10bis.co.il",
+        "alias": "Takeaway",
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://careers.takeaway.com/global/en/c/it-product-jobs",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-10bis-EI_IE656928.11,16.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/ten-bis"
+          }
+        ],
+        "source_line": 32
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://careers.takeaway.com/global/en/c/it-product-jobs",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_888_holdings",
+      "name": "888 Holdings",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L33",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 33
+      },
+      "upstream_record": {
+        "name": "888 Holdings",
+        "homepage": "https://corporate.888.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Herzliya",
+        "jobs_url": "https://jobs.888.com",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-888-Holdings-EI_IE40024.11,23.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/888holdings"
+          }
+        ],
+        "source_line": 33
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "needs_review",
+      "verification": {
+        "status": "official_search_results_only",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://jobs.888.com/",
+          "method": "public_search",
+          "purpose": "Official 888 careers result; current page/application access not verified",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "official_search_results_only",
+          "query": "site:jobs.888.com 888 Israel careers"
+        },
+        {
+          "url": "https://careers.evokeplc.com/en/",
+          "method": "public_search",
+          "purpose": "Related group careers result; deduplicate exact opportunities",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "official_search_results_only",
+          "query": "site:careers.evokeplc.com/en/ evoke careers"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_search",
+        "evidence_urls": [
+          "https://www.evokeplc.com/careers/",
+          "https://jobs.888.com/",
+          "https://careers.evokeplc.com/en/"
+        ],
+        "observation": "Upstream 888 board still appears in official results with Israel roles. evoke official parent careers lists 888 and another group careers board; avoid duplicate counting.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      },
+      "source_relationships": [
+        {
+          "kind": "group_careers_reference",
+          "name": "evoke / 888",
+          "evidence_url": "https://www.evokeplc.com/careers/",
+          "checked_on": "2026-11-28",
+          "same_ats_identity_proven": false
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_algopix",
+      "name": "Algopix",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L34",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 34
+      },
+      "upstream_record": {
+        "name": "Algopix",
+        "homepage": "https://algopix.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://algopix.com/jobs",
+        "reference_links": [
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/algopix"
+          }
+        ],
+        "source_line": 34
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://algopix.com/jobs",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_allegro_ai",
+      "name": "Allegro AI",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L35",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 35
+      },
+      "upstream_record": {
+        "name": "Allegro AI",
+        "homepage": "https://allegro.ai",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://allegro.ai/company/jobs",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Allegro-IL-EI_IE2252253.11,21.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/seematics-systems"
+          }
+        ],
+        "source_line": 35
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": false,
+      "lifecycle_state": "unresolved_identity",
+      "verification": {
+        "status": "unresolved_identity_mapping",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://allegro.ai/company/jobs",
+          "method": "public_page",
+          "purpose": "Inaccessible legacy URL; no independently established successor mapping",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "inaccessible_via_public_page"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_page_and_public_search",
+        "evidence_urls": [
+          "https://allegro.ai/company/jobs",
+          "https://clear.ml/careers"
+        ],
+        "observation": "Legacy URL inaccessible. ClearML careers found; evidence reviewed did not independently establish full legal company/board successor mapping, so do not silently replace.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      },
+      "source_relationships": [
+        {
+          "kind": "unverified_possible_successor",
+          "name": "ClearML",
+          "evidence_url": "https://clear.ml/careers",
+          "checked_on": "2026-11-28",
+          "same_ats_identity_proven": false,
+          "note": "Not adopted as an alias or enabled route; identity mapping remains unresolved"
+        }
+      ],
+      "review_reason": "All discovery routes are disabled pending the documented route, lifecycle or identity review; retain historical provenance."
+    },
+    {
+      "id": "angular_israel_apple",
+      "name": "Apple",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L36",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 36
+      },
+      "upstream_record": {
+        "name": "Apple",
+        "homepage": "https://apple.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Herzliya",
+        "jobs_url": "https://jobs.apple.com/en-us/search?sort=relevance&location=israel-ISR&team=apps-and-frameworks-SFTWR-AF",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Apple-EI_IE1138.11,16.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/mnc_page/apple"
+          }
+        ],
+        "source_line": 36
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://jobs.apple.com/en-us/search?sort=relevance&location=israel-ISR&team=apps-and-frameworks-SFTWR-AF",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_artlist",
+      "name": "Artlist",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L37",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 37
+      },
+      "upstream_record": {
+        "name": "Artlist",
+        "homepage": "https://artlist.io/",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Ra'anana",
+        "jobs_url": "https://comeet.com/jobs/artlist/85.003",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Artlist-EI_IE3493977.11,18.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/artilist"
+          }
+        ],
+        "source_line": 37
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [
+        {
+          "board_key": "comeet::85.003",
+          "company": "Artlist",
+          "relationship": "company_level_discovery_overlap",
+          "matching_basis": [
+            "exact_provider_tenant",
+            "normalized_company_name"
+          ],
+          "historical_upstream_provider_tenant_match": true,
+          "current_same_ats_identity_verified": false,
+          "grants_extended_freshness": false
+        }
+      ],
+      "manual_routes": [
+        {
+          "url": "https://comeet.com/jobs/artlist/85.003",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_audiocodes",
+      "name": "AudioCodes",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L38",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 38
+      },
+      "upstream_record": {
+        "name": "AudioCodes",
+        "homepage": "link",
+        "alias": null,
+        "hiring_marker": "✓",
+        "location": "Or Yehuda / Beer Sheva / Haifa",
+        "jobs_url": "https://www.audiocodes.com/careers/positions",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://www.glassdoor.com/Overview/Working-at-AudioCodes-EI_IE9376.11,21.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/audiocodes"
+          }
+        ],
+        "source_line": 38
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "careers_route_observed",
+      "verification": {
+        "status": "official_careers_page_opened",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://www.audiocodes.com/careers",
+          "method": "public_page",
+          "purpose": "Official careers page opened; exact vacancy and form still require verification",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "official_careers_page_opened"
+        },
+        {
+          "url": "https://www.audiocodes.com/careers/positions",
+          "method": "public_page",
+          "purpose": "Historical upstream route; observed redirect target is preferred",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "superseded_by_observed_redirect",
+          "resolved_url": "https://www.audiocodes.com/careers"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_page",
+        "evidence_urls": [
+          "https://www.audiocodes.com/careers/positions"
+        ],
+        "observation": "Upstream homepage is literal 'link'. Upstream Jobs URL redirects to official /careers.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      },
+      "homepage_correction": {
+        "url": "https://www.audiocodes.com/",
+        "replaces_upstream_literal": "link",
+        "evidence_url": "https://www.audiocodes.com/careers",
+        "checked_on": "2026-11-28"
+      }
+    },
+    {
+      "id": "angular_israel_autoleadstar",
+      "name": "AutoLeadStar",
+      "aliases": [
+        "Fullpath"
+      ],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L39",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 39
+      },
+      "upstream_record": {
+        "name": "AutoLeadStar",
+        "homepage": "https://autoleadstar.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Jerusalem",
+        "jobs_url": "https://autoleadstar.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-AutoLeadStar-EI_IE2257168.11,23.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/autoleadstar"
+          }
+        ],
+        "source_line": 39
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "documented_rebrand_needs_route_check",
+      "verification": {
+        "status": "official_search_results_only",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [
+        {
+          "board_key": "comeet::54.002",
+          "company": "AutoLeadStar / Fullpath",
+          "relationship": "company_level_discovery_overlap",
+          "matching_basis": [
+            "homepage_domain"
+          ],
+          "historical_upstream_provider_tenant_match": false,
+          "current_same_ats_identity_verified": false,
+          "grants_extended_freshness": false
+        }
+      ],
+      "manual_routes": [
+        {
+          "url": "https://www.fullpath.com/careers/",
+          "method": "public_search",
+          "purpose": "Official careers search result under documented new name; page access not verified",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "official_search_results_only",
+          "query": "site:www.fullpath.com/careers/ Fullpath"
+        },
+        {
+          "url": "https://autoleadstar.com/careers",
+          "method": "public_page",
+          "purpose": "Legacy careers route inaccessible via public page tool; retained for provenance",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "inaccessible_via_public_page"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_search",
+        "evidence_urls": [
+          "https://www.fullpath.com/blog/autoleadstar-is-now-fullpath/",
+          "https://www.fullpath.com/careers/"
+        ],
+        "observation": "Official rebrand article dated 2023-02-21; official careers result lists Israel opportunities. Legacy upstream careers URL is inaccessible via public page tool.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      },
+      "source_relationships": [
+        {
+          "kind": "renamed_to",
+          "name": "Fullpath",
+          "evidence_url": "https://www.fullpath.com/blog/autoleadstar-is-now-fullpath/",
+          "checked_on": "2026-11-28",
+          "same_ats_identity_proven": false,
+          "date": "2023-02-21"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_ayyeka",
+      "name": "Ayyeka",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L40",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 40
+      },
+      "upstream_record": {
+        "name": "Ayyeka",
+        "homepage": "https://ayyeka.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Jerusalem",
+        "jobs_url": null,
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://www.glassdoor.com/Overview/Working-at-Ayyeka-Technologies-EI_IE1444846.11,30.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/ayyeka"
+          }
+        ],
+        "source_line": 40
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "needs_review",
+      "verification": {
+        "status": "employer_linked_board_fetch_failed_404",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://www.ayyeka.com/about",
+          "method": "public_page",
+          "purpose": "Official About navigation for recovery; linked board is unresolved",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "official_navigation_page_opened"
+        },
+        {
+          "url": "https://ayyeka.breezy.hr/",
+          "method": "public_page",
+          "purpose": "Employer-linked board returned 404; retained disabled pending successful recovery",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "fetch_failed_404"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_page",
+        "evidence_urls": [
+          "https://www.ayyeka.com/about"
+        ],
+        "observation": "Official About page links to Breezy under Join Our Team; Breezy page fetch returned 404. Keep unresolved until a future successful board check.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      }
+    },
+    {
+      "id": "angular_israel_beaconcure",
+      "name": "Beaconcure",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L41",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 41
+      },
+      "upstream_record": {
+        "name": "Beaconcure",
+        "homepage": "https://beaconcure.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://beaconcure.com/careers",
+        "reference_links": [
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/beaconcure"
+          }
+        ],
+        "source_line": 41
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://beaconcure.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_belong",
+      "name": "Belong",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L42",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 42
+      },
+      "upstream_record": {
+        "name": "Belong",
+        "homepage": "https://belong.life",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Bnei Atarot",
+        "jobs_url": "https://belong.life/jobs/",
+        "reference_links": [
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/belong"
+          }
+        ],
+        "source_line": 42
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://belong.life/jobs/",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_britannica_knowledge_systems",
+      "name": "Britannica Knowledge Systems",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L43",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 43
+      },
+      "upstream_record": {
+        "name": "Britannica Knowledge Systems",
+        "homepage": "https://britannica-ks.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://britannica-ks.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Britannica-Knowledge-Systems-EI_IE2108718.11,39.htm"
+          }
+        ],
+        "source_line": 43
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://britannica-ks.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_chargeafter",
+      "name": "ChargeAfter",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L44",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 44
+      },
+      "upstream_record": {
+        "name": "ChargeAfter",
+        "homepage": "https://chargeafter.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Ramat Gan",
+        "jobs_url": "https://comeet.com/jobs/chargeafter/C5.004",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-ChargeAfter-EI_IE2012080.11,22.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/chargeafter"
+          }
+        ],
+        "source_line": 44
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://comeet.com/jobs/chargeafter/C5.004",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_city_hive",
+      "name": "City Hive",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L45",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 45
+      },
+      "upstream_record": {
+        "name": "City Hive",
+        "homepage": "https://cityhive.net",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://cityhive.net/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-City-Hive-EI_IE3162888.11,20.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/city-hive"
+          }
+        ],
+        "source_line": 45
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://cityhive.net/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_claroty",
+      "name": "Claroty",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L46",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 46
+      },
+      "upstream_record": {
+        "name": "Claroty",
+        "homepage": "https://claroty.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://comeet.com/jobs/Claroty/F2.004",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Claroty-EI_IE2534828.11,18.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/claroty"
+          }
+        ],
+        "source_line": 46
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [
+        {
+          "board_key": "comeet::f2.004",
+          "company": "Claroty",
+          "relationship": "company_level_discovery_overlap",
+          "matching_basis": [
+            "exact_provider_tenant",
+            "normalized_company_name",
+            "homepage_domain"
+          ],
+          "historical_upstream_provider_tenant_match": true,
+          "current_same_ats_identity_verified": false,
+          "grants_extended_freshness": false
+        }
+      ],
+      "manual_routes": [
+        {
+          "url": "https://comeet.com/jobs/Claroty/F2.004",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_codefresh",
+      "name": "Codefresh",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L47",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 47
+      },
+      "upstream_record": {
+        "name": "Codefresh",
+        "homepage": "https://codefresh.io",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://codefresh.io/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Codefresh-EI_IE2889021.11,20.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/codefresh"
+          }
+        ],
+        "source_line": 47
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "acquired_careers_redirect_observed",
+      "verification": {
+        "status": "redirected_careers_page_opened",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://octopus.com/company/careers",
+          "method": "public_page",
+          "purpose": "Observed official careers redirect destination; no shared ATS identity inferred",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "redirected_careers_page_opened"
+        },
+        {
+          "url": "https://codefresh.io/careers",
+          "method": "public_page",
+          "purpose": "Historical careers URL redirects to the preferred destination",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "superseded_by_observed_redirect",
+          "resolved_url": "https://octopus.com/company/careers"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_page",
+        "evidence_urls": [
+          "https://codefresh.io/careers",
+          "https://octopus.com/company/careers",
+          "https://octopus.com/codefresh"
+        ],
+        "observation": "Exact upstream Codefresh careers URL redirected to Octopus Deploy careers; direct official destination page opened with View open positions. Official Octopus Codefresh page states acquisition in February 2024. No roles evaluated.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      },
+      "source_relationships": [
+        {
+          "kind": "acquired_by",
+          "name": "Octopus Deploy",
+          "evidence_url": "https://octopus.com/codefresh",
+          "checked_on": "2026-11-28",
+          "same_ats_identity_proven": false,
+          "date": "2024-02",
+          "date_precision": "month"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_contentsquare",
+      "name": "Contentsquare",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L48",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 48
+      },
+      "upstream_record": {
+        "name": "Contentsquare",
+        "homepage": "https://contentsquare.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://jobs.lever.co/contentsquare?department=RD",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Contentsquare-EI_IE1106723.11,24.htm"
+          }
+        ],
+        "source_line": 48
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "careers_navigation_observed",
+      "verification": {
+        "status": "official_careers_navigation_opened_ats_page_403",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://contentsquare.com/careers/",
+          "method": "public_page",
+          "purpose": "Official careers navigation opened and links to Lever; verify exact list/details",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "official_navigation_page_opened"
+        },
+        {
+          "url": "https://jobs.lever.co/contentsquare?department=RD",
+          "method": "isolated_browser",
+          "purpose": "Exact upstream functional department query; isolated-browser recovery remains unchecked",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked_with_isolated_browser"
+        },
+        {
+          "url": "https://jobs.lever.co/contentsquare?department=RD",
+          "method": "public_page",
+          "purpose": "Public-page tool returned 403 for this exact query; not proof of closure",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "fetch_failed_403"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_page",
+        "evidence_urls": [
+          "https://jobs.lever.co/contentsquare?department=RD",
+          "https://contentsquare.com/careers/"
+        ],
+        "observation": "Exact upstream Lever URL with department=RD returned 403 via public-page tool. Official careers page opened and See open positions links to Lever. Functional upstream query is preserved; 403 is a method access failure, not a closed-board claim. No roles assessed.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      }
+    },
+    {
+      "id": "angular_israel_convizit",
+      "name": "Convizit",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L49",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 49
+      },
+      "upstream_record": {
+        "name": "Convizit",
+        "homepage": "https://convizit.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://convizit.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Convizit-EI_IE3484362.11,19.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/convizit"
+          }
+        ],
+        "source_line": 49
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://convizit.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_craft_io",
+      "name": "Craft.io",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L50",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 50
+      },
+      "upstream_record": {
+        "name": "Craft.io",
+        "homepage": "https://craft.io",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": null,
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Craft-io-EI_IE1947334.11,19.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/craft-io"
+          }
+        ],
+        "source_line": 50
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "careers_route_observed",
+      "verification": {
+        "status": "official_careers_page_opened",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://craft.io/careers/",
+          "method": "public_page",
+          "purpose": "Official careers page opened; exact vacancy and form still require verification",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "official_careers_page_opened"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_page",
+        "evidence_urls": [
+          "https://craft.io/careers/"
+        ],
+        "observation": "Page has open-positions heading; no roles were evaluated.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      }
+    },
+    {
+      "id": "angular_israel_cyberark",
+      "name": "CyberArk",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L51",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 51
+      },
+      "upstream_record": {
+        "name": "CyberArk",
+        "homepage": "https://cyberark.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Petah Tikva",
+        "jobs_url": "https://careers.cyberark.com",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-CyberArk-EI_IE30042.11,19.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/cyberark-software"
+          }
+        ],
+        "source_line": 51
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://careers.cyberark.com",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_cyberbit",
+      "name": "Cyberbit",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L52",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 52
+      },
+      "upstream_record": {
+        "name": "Cyberbit",
+        "homepage": "https://cyberbit.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Ra'anana",
+        "jobs_url": "https://cyberbit.com/company/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Cyberbit-EI_IE1423206.11,19.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/cyberbit"
+          }
+        ],
+        "source_line": 52
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://cyberbit.com/company/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_cybereason",
+      "name": "Cybereason",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L53",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 53
+      },
+      "upstream_record": {
+        "name": "Cybereason",
+        "homepage": "https://cybereason.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://cybereason.com/company/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Cybereason-EI_IE1077181.11,21.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/cybereason"
+          }
+        ],
+        "source_line": 53
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://cybereason.com/company/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_cyberproof",
+      "name": "CyberProof",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L54",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 54
+      },
+      "upstream_record": {
+        "name": "CyberProof",
+        "homepage": "https://cyberproof.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://cyberproof.com/career-opportunities",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-CyberProof-EI_IE3281729.11,21.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/mnc_page/cyberproof"
+          }
+        ],
+        "source_line": 54
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://cyberproof.com/career-opportunities",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_datorama",
+      "name": "Datorama",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L55",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 55
+      },
+      "upstream_record": {
+        "name": "Datorama",
+        "homepage": "https://datorama.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://salesforce.wd1.myworkdayjobs.com/datorama",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Datorama-EI_IE941576.11,19.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/datorama"
+          }
+        ],
+        "source_line": 55
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://salesforce.wd1.myworkdayjobs.com/datorama",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_deepchecks",
+      "name": "deepchecks",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L56",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 56
+      },
+      "upstream_record": {
+        "name": "deepchecks",
+        "homepage": "https://deepchecks.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": null,
+        "reference_links": [
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/deepchecks"
+          }
+        ],
+        "source_line": 56
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "careers_route_observed",
+      "verification": {
+        "status": "official_careers_page_opened",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://deepchecks.com/careers/",
+          "method": "public_page",
+          "purpose": "Official careers page opened; exact vacancy and form still require verification",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "official_careers_page_opened"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_page",
+        "evidence_urls": [
+          "https://deepchecks.com/careers/"
+        ],
+        "observation": "Page states Deepchecks is joining forces with Check Point. No specific opening/application acceptance evaluated.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      },
+      "source_relationships": [
+        {
+          "kind": "joining_forces_announced",
+          "name": "Check Point",
+          "evidence_url": "https://deepchecks.com/careers/",
+          "checked_on": "2026-11-28",
+          "same_ats_identity_proven": false,
+          "note": "Career page wording only; exact corporate/intake transition not established"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_driivz",
+      "name": "driivz",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L57",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 57
+      },
+      "upstream_record": {
+        "name": "driivz",
+        "homepage": "https://driivz.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Hod Hasharon",
+        "jobs_url": "https://driivz.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-driivz-EI_IE3515257.11,17.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/driivz"
+          }
+        ],
+        "source_line": 57
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [
+        {
+          "board_key": "comeet::c4.00b",
+          "company": "Driivz",
+          "relationship": "company_level_discovery_overlap",
+          "matching_basis": [
+            "normalized_company_name",
+            "homepage_domain"
+          ],
+          "historical_upstream_provider_tenant_match": false,
+          "current_same_ats_identity_verified": false,
+          "grants_extended_freshness": false
+        }
+      ],
+      "manual_routes": [
+        {
+          "url": "https://driivz.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_elevation",
+      "name": "Elevation",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L58",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 58
+      },
+      "upstream_record": {
+        "name": "Elevation",
+        "homepage": "https://elevation.ac",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://comeet.com/jobs/elevation/E4.007",
+        "reference_links": [
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/elevation"
+          }
+        ],
+        "source_line": 58
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://comeet.com/jobs/elevation/E4.007",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_essence_group",
+      "name": "Essence Group",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L59",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 59
+      },
+      "upstream_record": {
+        "name": "Essence Group",
+        "homepage": "https://essence-grp.com",
+        "alias": null,
+        "hiring_marker": "✗",
+        "location": "Herzliya",
+        "jobs_url": "https://www.essence-grp.com/about/careers/",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://www.glassdoor.com/Overview/Working-at-Essence-Group-Israel-EI_IE392024.11,31.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/essence-smartcare"
+          }
+        ],
+        "source_line": 59
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://www.essence-grp.com/about/careers/",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_etoro",
+      "name": "eToro",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L60",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 60
+      },
+      "upstream_record": {
+        "name": "eToro",
+        "homepage": "https://etoro.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Bnei Brak",
+        "jobs_url": "https://etoro.com/about/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://www.glassdoor.com/Overview/Working-at-eToro-Social-Trading-EI_IE531161.11,31.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/etoro"
+          }
+        ],
+        "source_line": 60
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [
+        {
+          "board_key": "comeet::41.009",
+          "company": "eToro",
+          "relationship": "company_level_discovery_overlap",
+          "matching_basis": [
+            "normalized_company_name",
+            "homepage_domain"
+          ],
+          "historical_upstream_provider_tenant_match": false,
+          "current_same_ats_identity_verified": false,
+          "grants_extended_freshness": false
+        }
+      ],
+      "manual_routes": [
+        {
+          "url": "https://etoro.com/about/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_finastra",
+      "name": "Finastra",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L61",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 61
+      },
+      "upstream_record": {
+        "name": "Finastra",
+        "homepage": "https://finastra.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Kfar Saba",
+        "jobs_url": "https://dh.wd3.myworkdayjobs.com/DHC/2/refreshFacet/318c8bb6f553100021d223d9780d30be",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Finastra-EI_IE1689268.11,19.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/mnc_page/finastra"
+          }
+        ],
+        "source_line": 61
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "needs_review",
+      "verification": {
+        "status": "employer_linked_ats_page_no_readable_content",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://finastra.wd3.myworkdayjobs.com/FINC",
+          "method": "isolated_browser",
+          "purpose": "Employer-linked ATS; fresh isolated-browser inspection remains unperformed",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked_with_isolated_browser"
+        },
+        {
+          "url": "https://www.finastra.com/careers/life-at-finastra",
+          "method": "public_page",
+          "purpose": "Official navigation page linking the candidate ATS; not an exact job/application",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "official_navigation_page_opened"
+        },
+        {
+          "url": "https://finastra.wd3.myworkdayjobs.com/FINC",
+          "method": "public_page",
+          "purpose": "Public-page read had no readable ATS content; not evidence of zero roles",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "no_readable_content"
+        },
+        {
+          "url": "https://dh.wd3.myworkdayjobs.com/DHC/2/refreshFacet/318c8bb6f553100021d223d9780d30be",
+          "method": "public_page",
+          "purpose": "Historical refreshFacet endpoint is not a public board landing; replacement linkage is documented",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "invalid_public_board_route"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_page",
+        "evidence_urls": [
+          "https://www.finastra.com/careers/life-at-finastra"
+        ],
+        "observation": "Official View open positions links to FINC. Upstream URL uses /refreshFacet/ and should not be used as a public board URL.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      }
+    },
+    {
+      "id": "angular_israel_forescout",
+      "name": "Forescout",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L62",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 62
+      },
+      "upstream_record": {
+        "name": "Forescout",
+        "homepage": "https://forescout.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://forescout.com/company/careers/open-positions",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Forescout-Technologies-EI_IE262243.11,33.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/forescout-technologies"
+          }
+        ],
+        "source_line": 62
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://forescout.com/company/careers/open-positions",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_fortinet",
+      "name": "Fortinet",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L63",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 63
+      },
+      "upstream_record": {
+        "name": "Fortinet",
+        "homepage": "https://fortinet.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Herzliya",
+        "jobs_url": "https://fortinet.com/corporate/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://www.glassdoor.com/Overview/Working-at-Fortinet-EI_IE23128.11,19.htm"
+          }
+        ],
+        "source_line": 63
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://fortinet.com/corporate/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_genoox",
+      "name": "Genoox",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L64",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 64
+      },
+      "upstream_record": {
+        "name": "Genoox",
+        "homepage": "https://genoox.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://genoox.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Genoox-EI_IE2952145.11,17.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/genoox"
+          }
+        ],
+        "source_line": 64
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://genoox.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_getpackage",
+      "name": "GetPackage",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L65",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 65
+      },
+      "upstream_record": {
+        "name": "GetPackage",
+        "homepage": "https://getpackage.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Rishon LeZion",
+        "jobs_url": "https://getpackage.com/jobs",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://www.glassdoor.com/Overview/Working-at-GetPackage-EI_IE5559521.11,21.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/getpackage"
+          }
+        ],
+        "source_line": 65
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://getpackage.com/jobs",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_graduway",
+      "name": "Graduway",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L66",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 66
+      },
+      "upstream_record": {
+        "name": "Graduway",
+        "homepage": "https://graduway.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Ra'anana",
+        "jobs_url": null,
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Graduway-EI_IE1312772.11,19.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/graduway"
+          }
+        ],
+        "source_line": 66
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "needs_review",
+      "verification": {
+        "status": "employer_linked_ats_page_no_readable_content",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://gravyty.bamboohr.com/careers",
+          "method": "isolated_browser",
+          "purpose": "Employer-linked ATS; fresh isolated-browser inspection remains unperformed",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked_with_isolated_browser"
+        },
+        {
+          "url": "https://gravyty.com/about-us/",
+          "method": "public_page",
+          "purpose": "Official navigation page linking the candidate ATS; not an exact job/application",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "official_navigation_page_opened"
+        },
+        {
+          "url": "https://gravyty.bamboohr.com/careers",
+          "method": "public_page",
+          "purpose": "Public-page read had no readable ATS content; not evidence of zero roles",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "no_readable_content"
+        }
+      ],
+      "source_relationships": [
+        {
+          "kind": "product_listed_by",
+          "name": "Gravyty",
+          "evidence_url": "https://gravyty.com/about-us/",
+          "checked_on": "2026-11-28",
+          "same_ats_identity_proven": false
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_page",
+        "evidence_urls": [
+          "https://gravyty.com/about-us/"
+        ],
+        "observation": "Official Gravyty About page lists Graduway among products and links BambooHR careers; ATS public-page read returned no readable content. Product/group relationship does not establish a shared historical ATS identity.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      }
+    },
+    {
+      "id": "angular_israel_guardicore",
+      "name": "Guardicore",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L67",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 67
+      },
+      "upstream_record": {
+        "name": "Guardicore",
+        "homepage": "https://guardicore.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://guardicore.com/company/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Guardicore-EI_IE941664.11,21.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/guardicore"
+          }
+        ],
+        "source_line": 67
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": false,
+      "lifecycle_state": "acquired_needs_route_review",
+      "verification": {
+        "status": "acquisition_confirmed_careers_route_not_checked",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://guardicore.com/company/careers",
+          "method": "public_page",
+          "purpose": "Legacy careers URL inaccessible; no replacement careers route checked",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "inaccessible_via_public_page"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_page_and_official_acquisition_evidence",
+        "evidence_urls": [
+          "https://www.ir.akamai.com/node/27446"
+        ],
+        "observation": "Akamai announced completed Guardicore acquisition 2021-10-21. Legacy careers URL inaccessible via public page tool.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      },
+      "source_relationships": [
+        {
+          "kind": "acquired_by",
+          "name": "Akamai",
+          "evidence_url": "https://www.ir.akamai.com/node/27446",
+          "checked_on": "2026-11-28",
+          "same_ats_identity_proven": false,
+          "date": "2021-10-21"
+        }
+      ],
+      "review_reason": "All discovery routes are disabled pending the documented route, lifecycle or identity review; retain historical provenance."
+    },
+    {
+      "id": "angular_israel_home365",
+      "name": "Home365",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L68",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 68
+      },
+      "upstream_record": {
+        "name": "Home365",
+        "homepage": "https://home365.co",
+        "alias": "ClipCall",
+        "hiring_marker": "?",
+        "location": "Ramat Gan",
+        "jobs_url": null,
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-ClipCall-EI_IE1353828.11,19.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/clipcall1"
+          }
+        ],
+        "source_line": 68
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "careers_route_observed",
+      "verification": {
+        "status": "official_careers_page_opened",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://www.home365.co/jobs/",
+          "method": "public_page",
+          "purpose": "Official careers page opened; exact vacancy and form still require verification",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "official_careers_page_opened"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_page",
+        "evidence_urls": [
+          "https://www.home365.co/jobs/"
+        ],
+        "observation": "Official jobs/careers page; no specific role, country permission or application acceptance evaluated.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      }
+    },
+    {
+      "id": "angular_israel_hp",
+      "name": "HP",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L69",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 69
+      },
+      "upstream_record": {
+        "name": "HP",
+        "homepage": "https://hp.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Nes Ziona",
+        "jobs_url": "https://jobs.hp.com/en-us/?prefilters=none&CloudSearchLocation=Israel&CloudSearchValue=angular",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-HP-Inc-EI_IE1093161.11,17.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/mnc_page/hp"
+          }
+        ],
+        "source_line": 69
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://jobs.hp.com/en-us/?prefilters=none&CloudSearchLocation=Israel&CloudSearchValue=angular",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_illusive_networks",
+      "name": "Illusive Networks",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L70",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 70
+      },
+      "upstream_record": {
+        "name": "Illusive Networks",
+        "homepage": "https://illusivenetworks.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://illusivenetworks.com/company/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Illusive-Networks-EI_IE1146599.11,28.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/illusive"
+          }
+        ],
+        "source_line": 70
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": false,
+      "lifecycle_state": "acquired_needs_route_review",
+      "verification": {
+        "status": "acquisition_confirmed_careers_route_not_checked",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://illusivenetworks.com/company/careers",
+          "method": "public_page",
+          "purpose": "Legacy careers URL inaccessible; no replacement careers route checked",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "inaccessible_via_public_page"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_page_and_official_acquisition_evidence",
+        "evidence_urls": [
+          "https://www.proofpoint.com/us/blog/corporate-news/proofpoint-closes-acquisition-illusive-1"
+        ],
+        "observation": "Proofpoint official post dated 2022-12-28 confirms completion. Legacy careers URL inaccessible via public page tool.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      },
+      "source_relationships": [
+        {
+          "kind": "acquired_by",
+          "name": "Proofpoint",
+          "evidence_url": "https://www.proofpoint.com/us/blog/corporate-news/proofpoint-closes-acquisition-illusive-1",
+          "checked_on": "2026-11-28",
+          "same_ats_identity_proven": false,
+          "date": "2022-12-28"
+        }
+      ],
+      "review_reason": "All discovery routes are disabled pending the documented route, lifecycle or identity review; retain historical provenance."
+    },
+    {
+      "id": "angular_israel_intelligo_group",
+      "name": "Intelligo Group",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L71",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 71
+      },
+      "upstream_record": {
+        "name": "Intelligo Group",
+        "homepage": "https://intelligo.ai",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Petah Tikva",
+        "jobs_url": "https://boards.greenhouse.io/intelligogroup",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Intelligo-Group-EI_IE2075419.11,26.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/intelligo-group"
+          }
+        ],
+        "source_line": 71
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "careers_route_observed",
+      "verification": {
+        "status": "official_careers_page_opened_legacy_board_404",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://careers.intelligo.ai/",
+          "method": "public_page",
+          "purpose": "Observed careers page and employer backlink; exact role/form still need review",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "official_careers_page_opened"
+        },
+        {
+          "url": "https://boards.greenhouse.io/intelligogroup",
+          "method": "public_page",
+          "purpose": "Legacy Greenhouse URL returned 404; preserved but disabled",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "fetch_failed_404"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_page_and_public_search",
+        "evidence_urls": [
+          "https://boards.greenhouse.io/intelligogroup",
+          "https://careers.intelligo.ai/"
+        ],
+        "observation": "Old Greenhouse URL returned 404. Official careers page opened with Intelligo name, company-homepage backlink, current job links and Teamtailor attribution. No new ATS collector identity or application verification is inferred.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      }
+    },
+    {
+      "id": "angular_israel_ironsource",
+      "name": "ironSource",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L72",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 72
+      },
+      "upstream_record": {
+        "name": "ironSource",
+        "homepage": "https://ironsrc.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://company.ironsrc.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-ironSource-EI_IE746102.11,21.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/ironsource"
+          }
+        ],
+        "source_line": 72
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://company.ironsrc.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_lightico",
+      "name": "Lightico",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L73",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 73
+      },
+      "upstream_record": {
+        "name": "Lightico",
+        "homepage": "https://lightico.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://lightico.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://www.glassdoor.com/Overview/Working-at-Lightico-EI_IE3230680.11,19.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/lightico"
+          }
+        ],
+        "source_line": 73
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://lightico.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_litigate",
+      "name": "LitiGate",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L74",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 74
+      },
+      "upstream_record": {
+        "name": "LitiGate",
+        "homepage": "https://litigate.ai",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://litigate.ai/careers",
+        "reference_links": [
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/paralegal-ai"
+          }
+        ],
+        "source_line": 74
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://litigate.ai/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_locusview",
+      "name": "LocusView",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L75",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 75
+      },
+      "upstream_record": {
+        "name": "LocusView",
+        "homepage": "https://locusview.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Herzliya",
+        "jobs_url": "https://locusview.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-LocusView-EI_IE2599431.11,20.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/nortecview"
+          }
+        ],
+        "source_line": 75
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://locusview.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_matific",
+      "name": "Matific",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L76",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 76
+      },
+      "upstream_record": {
+        "name": "Matific",
+        "homepage": "https://matific.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Ramat Gan",
+        "jobs_url": "https://comeet.com/jobs/matific/62.000",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Matific-EI_IE1285100.11,18.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/matific"
+          }
+        ],
+        "source_line": 76
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://comeet.com/jobs/matific/62.000",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_millennium",
+      "name": "Millennium",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L77",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 77
+      },
+      "upstream_record": {
+        "name": "Millennium",
+        "homepage": "https://mlp.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Ramat Gan",
+        "jobs_url": "https://mlp.com/job-listings/information-technology",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Millennium-EI_IE850344.11,21.htm"
+          }
+        ],
+        "source_line": 77
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://mlp.com/job-listings/information-technology",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_morphisec",
+      "name": "Morphisec",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L78",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 78
+      },
+      "upstream_record": {
+        "name": "Morphisec",
+        "homepage": "https://morphisec.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Be'er Sheva",
+        "jobs_url": "https://morphisec.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Morphisec-EI_IE2600772.11,20.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/morphisec"
+          }
+        ],
+        "source_line": 78
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [
+        {
+          "board_key": "comeet::65.00c",
+          "company": "Morphisec",
+          "relationship": "company_level_discovery_overlap",
+          "matching_basis": [
+            "normalized_company_name",
+            "homepage_domain"
+          ],
+          "historical_upstream_provider_tenant_match": false,
+          "current_same_ats_identity_verified": false,
+          "grants_extended_freshness": false
+        }
+      ],
+      "manual_routes": [
+        {
+          "url": "https://morphisec.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_next_insurance",
+      "name": "Next Insurance",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L79",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 79
+      },
+      "upstream_record": {
+        "name": "Next Insurance",
+        "homepage": "https://nextinsurance.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Kfar Saba",
+        "jobs_url": "https://nextinsurance.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Next-Insurance-EI_IE1885275.11,25.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/next-insurance"
+          }
+        ],
+        "source_line": 79
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://nextinsurance.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_novisign",
+      "name": "NoviSign",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L80",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 80
+      },
+      "upstream_record": {
+        "name": "NoviSign",
+        "homepage": "https://novisign.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Kfar Saba",
+        "jobs_url": "https://novisign.com/about/careers",
+        "reference_links": [
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/novisign"
+          }
+        ],
+        "source_line": 80
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://novisign.com/about/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_nvidia",
+      "name": "NVIDIA",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L81",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 81
+      },
+      "upstream_record": {
+        "name": "NVIDIA",
+        "homepage": "https://nvidia.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Yokneam",
+        "jobs_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-NVIDIA-EI_IE7633.11,17.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/mnc_page/nvidia"
+          }
+        ],
+        "source_line": 81
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_optimove",
+      "name": "Optimove",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L82",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 82
+      },
+      "upstream_record": {
+        "name": "Optimove",
+        "homepage": "https://optimove.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://optimove.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Mobius-Solutions-EI_IE1038045.11,27.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/optimove"
+          }
+        ],
+        "source_line": 82
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [
+        {
+          "board_key": "greenhouse:us:optimove",
+          "company": "Optimove",
+          "relationship": "company_level_discovery_overlap",
+          "matching_basis": [
+            "normalized_company_name",
+            "homepage_domain"
+          ],
+          "historical_upstream_provider_tenant_match": false,
+          "current_same_ats_identity_verified": false,
+          "grants_extended_freshness": false
+        }
+      ],
+      "manual_routes": [
+        {
+          "url": "https://optimove.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_otoma",
+      "name": "Otoma",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L83",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 83
+      },
+      "upstream_record": {
+        "name": "Otoma",
+        "homepage": "https://otoma.com",
+        "alias": null,
+        "hiring_marker": "✓",
+        "location": "Tel Aviv",
+        "jobs_url": "https://otoma.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://www.glassdoor.com/Overview/Working-at-Otoma-EI_IE3033680.11,16.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/insightguard"
+          }
+        ],
+        "source_line": 83
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://otoma.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_parametrix_insurance",
+      "name": "Parametrix Insurance",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L84",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 84
+      },
+      "upstream_record": {
+        "name": "Parametrix Insurance",
+        "homepage": "https://parametrixinsurance.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://parametrixinsurance.com/careers",
+        "reference_links": [
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/parametrix"
+          }
+        ],
+        "source_line": 84
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://parametrixinsurance.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_pecan",
+      "name": "Pecan",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L85",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 85
+      },
+      "upstream_record": {
+        "name": "Pecan",
+        "homepage": "https://pecan.ai",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://pecan.ai/careers",
+        "reference_links": [
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/pecan"
+          }
+        ],
+        "source_line": 85
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://pecan.ai/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_project_verte",
+      "name": "Project Verte",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L86",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 86
+      },
+      "upstream_record": {
+        "name": "Project Verte",
+        "homepage": "https://projectverte.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Rishon LeZion",
+        "jobs_url": "https://projectverte.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Project-Verte-EI_IE2370829.11,24.htm"
+          }
+        ],
+        "source_line": 86
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://projectverte.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_proteantecs",
+      "name": "proteanTecs",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L87",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 87
+      },
+      "upstream_record": {
+        "name": "proteanTecs",
+        "homepage": "https://proteantecs.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://proteantecs.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Protean-EI_IE2168757.11,18.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/proteantecs"
+          }
+        ],
+        "source_line": 87
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [
+        {
+          "board_key": "comeet::d5.00e",
+          "company": "Proteantecs",
+          "relationship": "company_level_discovery_overlap",
+          "matching_basis": [
+            "normalized_company_name",
+            "homepage_domain"
+          ],
+          "historical_upstream_provider_tenant_match": false,
+          "current_same_ats_identity_verified": false,
+          "grants_extended_freshness": false
+        }
+      ],
+      "manual_routes": [
+        {
+          "url": "https://proteantecs.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_ravin",
+      "name": "Ravin",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L88",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 88
+      },
+      "upstream_record": {
+        "name": "Ravin",
+        "homepage": "https://ravin.ai",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Haifa",
+        "jobs_url": "https://ravin.ai/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Ravin-AI-EI_IE3491512.11,19.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/ravin"
+          }
+        ],
+        "source_line": 88
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://ravin.ai/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_reali",
+      "name": "Reali",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L89",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 89
+      },
+      "upstream_record": {
+        "name": "Reali",
+        "homepage": "https://reali.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://reali.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Reali-EI_IE2007553.11,16.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/mnc_page/reali"
+          }
+        ],
+        "source_line": 89
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": false,
+      "lifecycle_state": "reported_wind_down_needs_review",
+      "verification": {
+        "status": "careers_404_and_adviser_reported_wind_down",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://reali.com/careers",
+          "method": "public_page",
+          "purpose": "404 and adviser-reported wind down; disabled pending review",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "fetch_failed_404"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_page_and_restructuring_adviser_report",
+        "evidence_urls": [
+          "https://reali.com/careers",
+          "https://www.force10partners.com/engagement/reali/"
+        ],
+        "observation": "Exact upstream careers URL returned 404. Force 10 Partners official engagement account identifies an out-of-court wind down of Reali operations/assets. This is the restructuring adviser account, not an employer declaration; retain historical row pending review.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      },
+      "review_reason": "All discovery routes are disabled pending the documented route, lifecycle or identity review; retain historical provenance."
+    },
+    {
+      "id": "angular_israel_remarkety",
+      "name": "Remarkety",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L90",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 90
+      },
+      "upstream_record": {
+        "name": "Remarkety",
+        "homepage": "https://remarkety.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Remote",
+        "jobs_url": "https://remarkety.com/category/jobs",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Remarkety-EI_IE2609158.11,20.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/remarkety"
+          }
+        ],
+        "source_line": 90
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://remarkety.com/category/jobs",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_riskified",
+      "name": "Riskified",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L91",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 91
+      },
+      "upstream_record": {
+        "name": "Riskified",
+        "homepage": "https://riskified.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://riskified.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Riskified-EI_IE1013313.11,20.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/riskified"
+          }
+        ],
+        "source_line": 91
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [
+        {
+          "board_key": "greenhouse:us:riskified",
+          "company": "Riskified",
+          "relationship": "company_level_discovery_overlap",
+          "matching_basis": [
+            "normalized_company_name",
+            "homepage_domain"
+          ],
+          "historical_upstream_provider_tenant_match": false,
+          "current_same_ats_identity_verified": false,
+          "grants_extended_freshness": false
+        }
+      ],
+      "manual_routes": [
+        {
+          "url": "https://riskified.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_sealights",
+      "name": "SeaLights",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L92",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 92
+      },
+      "upstream_record": {
+        "name": "SeaLights",
+        "homepage": "https://sealights.io",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Remote",
+        "jobs_url": "https://sealights.io/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-SeaLights-EI_IE1855440.11,20.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/sealights"
+          }
+        ],
+        "source_line": 92
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://sealights.io/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_sentinelone",
+      "name": "SentinelOne",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L93",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 93
+      },
+      "upstream_record": {
+        "name": "SentinelOne",
+        "homepage": "https://sentinelone.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://sentinelone.com/jobs",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-SentinelOne-EI_IE1361978.11,22.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/sentinelone"
+          }
+        ],
+        "source_line": 93
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://sentinelone.com/jobs",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_shield",
+      "name": "Shield",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L94",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 94
+      },
+      "upstream_record": {
+        "name": "Shield",
+        "homepage": "https://shieldfc.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Ramat Gan",
+        "jobs_url": "https://shieldfc.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Shield-Financial-Compliance-EI_IE2333582.11,38.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/shield-financial-compliance"
+          }
+        ],
+        "source_line": 94
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://shieldfc.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_siemplify",
+      "name": "Siemplify",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L95",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 95
+      },
+      "upstream_record": {
+        "name": "Siemplify",
+        "homepage": "https://www.siemplify.co",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://www.siemplify.co/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://www.glassdoor.com/Overview/Working-at-Siemplify-EI_IE1553687.11,20.htm"
+          }
+        ],
+        "source_line": 95
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://www.siemplify.co/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_skybox_security",
+      "name": "Skybox Security",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L96",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 96
+      },
+      "upstream_record": {
+        "name": "Skybox Security",
+        "homepage": "https://skyboxsecurity.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Herzliya",
+        "jobs_url": "https://careers-skyboxsecurity.icims.com",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Skybox-Security-EI_IE261269.11,26.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/skybox"
+          }
+        ],
+        "source_line": 96
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": false,
+      "lifecycle_state": "reported_closed_needs_review",
+      "verification": {
+        "status": "closure_reported_by_industry_company",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://careers-skyboxsecurity.icims.com",
+          "method": "public_page",
+          "purpose": "Disabled after Tufin reported closure; historical record retained, employer confirmation absent",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "closure_reported_by_industry_company"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "industry_company_report",
+        "evidence_urls": [
+          "https://www.tufin.com/tufin-expresspath-program"
+        ],
+        "observation": "Tufin states Skybox closed operations 2025-02-24. This is not the company itself; preserve historical source, flag manual verification, do not count as active board.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      },
+      "review_reason": "All discovery routes are disabled pending the documented route, lifecycle or identity review; retain historical provenance."
+    },
+    {
+      "id": "angular_israel_skyline_robotics",
+      "name": "Skyline Robotics",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L97",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 97
+      },
+      "upstream_record": {
+        "name": "Skyline Robotics",
+        "homepage": "https://skylinerobotics.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://skylinerobotics.com/careers",
+        "reference_links": [
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/skyline-robotics"
+          }
+        ],
+        "source_line": 97
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://skylinerobotics.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_solitics",
+      "name": "Solitics",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L98",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 98
+      },
+      "upstream_record": {
+        "name": "Solitics",
+        "homepage": "https://solitics.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": null,
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Solitics-EI_IE4211351.11,19.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/beezer-technologies"
+          }
+        ],
+        "source_line": 98
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "careers_route_observed",
+      "verification": {
+        "status": "official_careers_page_opened",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://solitics.com/careers/",
+          "method": "public_page",
+          "purpose": "Official careers page opened; exact vacancy and form still require verification",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "official_careers_page_opened"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_page",
+        "evidence_urls": [
+          "https://solitics.com/about-us/",
+          "https://solitics.com/careers/"
+        ],
+        "observation": "Official About page View Careers leads to careers page listing roles via BambooHR; no role-level fit or freshness evaluated.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      }
+    },
+    {
+      "id": "angular_israel_source_defense",
+      "name": "Source Defense",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L99",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 99
+      },
+      "upstream_record": {
+        "name": "Source Defense",
+        "homepage": "https://sourcedefense.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Rosh Haayin",
+        "jobs_url": "https://sourcedefense.com/company/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Source-Defense-EI_IE2960425.11,25.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/source-defense"
+          }
+        ],
+        "source_line": 99
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://sourcedefense.com/company/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_stanley_black_decker",
+      "name": "Stanley Black & Decker",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L100",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 100
+      },
+      "upstream_record": {
+        "name": "Stanley Black & Decker",
+        "homepage": "http://stanleyblackanddecker.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Ness Ziona",
+        "jobs_url": "https://stanleyhealthcare.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Stanley-Black-and-Decker-EI_IE350350.11,35.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/mnc_page/stanley-healthcare"
+          }
+        ],
+        "source_line": 100
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://stanleyhealthcare.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_tastewise",
+      "name": "Tastewise",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L101",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 101
+      },
+      "upstream_record": {
+        "name": "Tastewise",
+        "homepage": "https://tastewise.io",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://tastewise.io/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Tastewise-EI_IE3287840.11,20.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/fooddos"
+          }
+        ],
+        "source_line": 101
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://tastewise.io/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_thales",
+      "name": "Thales",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L102",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 102
+      },
+      "upstream_record": {
+        "name": "Thales",
+        "homepage": "https://thalesgroup.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Petah Tikva",
+        "jobs_url": "https://jobs.thalesgroup.com/search-jobs/israel",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/thales"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/mnc_page/thales"
+          }
+        ],
+        "source_line": 102
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://jobs.thalesgroup.com/search-jobs/israel",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_tracxpoint",
+      "name": "Tracxpoint",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L103",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 103
+      },
+      "upstream_record": {
+        "name": "Tracxpoint",
+        "homepage": "https://tracxpoint.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Haifa",
+        "jobs_url": "https://tracxpoint.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-TRACXPOINT-EI_IE3898080.11,21.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/tracxpoint"
+          }
+        ],
+        "source_line": 103
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://tracxpoint.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_transmit_security",
+      "name": "Transmit Security",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L104",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 104
+      },
+      "upstream_record": {
+        "name": "Transmit Security",
+        "homepage": "https://transmitsecurity.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://boards.greenhouse.io/transmitsecurity",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://www.glassdoor.com/Overview/Working-at-Transmit-Security-EI_IE2897849.11,28.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/transmit-security"
+          }
+        ],
+        "source_line": 104
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [
+        {
+          "board_key": "greenhouse:us:transmitsecurity",
+          "company": "Transmit Security",
+          "relationship": "company_level_discovery_overlap",
+          "matching_basis": [
+            "exact_provider_tenant",
+            "normalized_company_name",
+            "homepage_domain"
+          ],
+          "historical_upstream_provider_tenant_match": true,
+          "current_same_ats_identity_verified": false,
+          "grants_extended_freshness": false
+        }
+      ],
+      "manual_routes": [
+        {
+          "url": "https://boards.greenhouse.io/transmitsecurity",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_uveye",
+      "name": "UVeye",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L105",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 105
+      },
+      "upstream_record": {
+        "name": "UVeye",
+        "homepage": "https://uveye.com/",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://uveye.com/careers/",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-UVeye-EI_IE2480119.11,16.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/uveye"
+          }
+        ],
+        "source_line": 105
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [
+        {
+          "board_key": "comeet::92.00f",
+          "company": "UVeye",
+          "relationship": "company_level_discovery_overlap",
+          "matching_basis": [
+            "normalized_company_name",
+            "homepage_domain"
+          ],
+          "historical_upstream_provider_tenant_match": false,
+          "current_same_ats_identity_verified": false,
+          "grants_extended_freshness": false
+        }
+      ],
+      "manual_routes": [
+        {
+          "url": "https://uveye.com/careers/",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_varonis",
+      "name": "Varonis",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L106",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 106
+      },
+      "upstream_record": {
+        "name": "Varonis",
+        "homepage": "https://varonis.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Herzliya",
+        "jobs_url": "https://info.varonis.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Varonis-Systems-EI_IE300225.11,26.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/varonis"
+          }
+        ],
+        "source_line": 106
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://info.varonis.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_vdoo",
+      "name": "Vdoo",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L107",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 107
+      },
+      "upstream_record": {
+        "name": "Vdoo",
+        "homepage": "https://vdoo.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://comeet.com/jobs/vdoo/83.00C",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-VDOO-EI_IE2303105.11,15.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/vdoo"
+          }
+        ],
+        "source_line": 107
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": false,
+      "lifecycle_state": "acquired_needs_identity_review",
+      "verification": {
+        "status": "official_search_results_only",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://join.jfrog.com/",
+          "method": "public_search",
+          "purpose": "Related acquirer discovery candidate; disabled pending identity/deduplication review",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "official_search_results_only",
+          "query": "site:join.jfrog.com JFrog careers"
+        },
+        {
+          "url": "https://comeet.com/jobs/vdoo/83.00C",
+          "method": "public_page",
+          "purpose": "Historical Vdoo board retained disabled for identity review; closure not established",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "historical_board_identity_review"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_search",
+        "evidence_urls": [
+          "https://jfrog.com/press-room/jfrog-completes-acquisition-of-vdoo/",
+          "https://join.jfrog.com/"
+        ],
+        "observation": "Official search results support JFrog acquisition completion on 2021-07-19 and a JFrog careers route. Review the related-company board and duplicate identities before enabling this row.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      },
+      "source_relationships": [
+        {
+          "kind": "acquired_by",
+          "name": "JFrog",
+          "evidence_url": "https://jfrog.com/press-room/jfrog-completes-acquisition-of-vdoo/",
+          "checked_on": "2026-11-28",
+          "same_ats_identity_proven": false,
+          "date": "2021-07-19"
+        }
+      ],
+      "review_reason": "All discovery routes are disabled pending the documented route, lifecycle or identity review; retain historical provenance."
+    },
+    {
+      "id": "angular_israel_vulcan",
+      "name": "Vulcan",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L108",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 108
+      },
+      "upstream_record": {
+        "name": "Vulcan",
+        "homepage": "https://vulcan.io",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://vulcan.io/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Vulcan-Cyber-EI_IE2326040.11,23.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/vulcan-cyber"
+          }
+        ],
+        "source_line": 108
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "acquired_related_route_needs_identity_review",
+      "verification": {
+        "status": "related_acquirer_careers_page_opened",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://www.tenable.com/careers",
+          "method": "public_page",
+          "purpose": "Related acquirer careers discovery; verify actual employer/requisition and deduplicate",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "related_acquirer_careers_page_opened"
+        },
+        {
+          "url": "https://vulcan.io/careers",
+          "method": "public_page",
+          "purpose": "Legacy route supplied stale cached content; retained disabled pending current review",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "stale_cached_content"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_page",
+        "evidence_urls": [
+          "https://investors.tenable.com/news-releases/news-release-details/tenable-completes-acquisition-vulcan-cyber",
+          "https://www.tenable.com/careers",
+          "https://vulcan.io/careers"
+        ],
+        "observation": "Tenable official completion announcement is dated 2025-02-07. Its careers page opened with Search jobs and an Israel/Tel Aviv office. Upstream Vulcan URL returned cached 2024 content (public tool crawl age: 2.5 years); it is not current hiring evidence. Related-parent route does not establish identical ATS identity.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      },
+      "source_relationships": [
+        {
+          "kind": "acquired_by",
+          "name": "Tenable",
+          "evidence_url": "https://investors.tenable.com/news-releases/news-release-details/tenable-completes-acquisition-vulcan-cyber",
+          "checked_on": "2026-11-28",
+          "same_ats_identity_proven": false,
+          "date": "2025-02-07"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_walkme",
+      "name": "WalkMe",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L109",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 109
+      },
+      "upstream_record": {
+        "name": "WalkMe",
+        "homepage": "https://walkme.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://walkme.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-WalkMe-EI_IE699721.11,17.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/walkme"
+          }
+        ],
+        "source_line": 109
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [
+        {
+          "board_key": "lever:us:walkme",
+          "company": "WalkMe",
+          "relationship": "company_level_discovery_overlap",
+          "matching_basis": [
+            "normalized_company_name",
+            "homepage_domain"
+          ],
+          "historical_upstream_provider_tenant_match": false,
+          "current_same_ats_identity_verified": false,
+          "grants_extended_freshness": false
+        }
+      ],
+      "manual_routes": [
+        {
+          "url": "https://walkme.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_way2vat",
+      "name": "WAY2VAT",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L110",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 110
+      },
+      "upstream_record": {
+        "name": "WAY2VAT",
+        "homepage": "https://way2vat.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://way2vat.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://www.glassdoor.com/Overview/Working-at-WAY2VAT-EI_IE2345509.11,18.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/way2vat"
+          }
+        ],
+        "source_line": 110
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://way2vat.com/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_yotpo",
+      "name": "Yotpo",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L111",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 111
+      },
+      "upstream_record": {
+        "name": "Yotpo",
+        "homepage": "https://yotpo.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Tel Aviv",
+        "jobs_url": "https://yotpo.com/jobs",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Yotpo-EI_IE860943.11,16.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/yotpo"
+          }
+        ],
+        "source_line": 111
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [
+        {
+          "board_key": "greenhouse:us:yotpo",
+          "company": "Yotpo",
+          "relationship": "company_level_discovery_overlap",
+          "matching_basis": [
+            "normalized_company_name",
+            "homepage_domain"
+          ],
+          "historical_upstream_provider_tenant_match": false,
+          "current_same_ats_identity_verified": false,
+          "grants_extended_freshness": false
+        }
+      ],
+      "manual_routes": [
+        {
+          "url": "https://yotpo.com/jobs",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_zebra_medical_vision",
+      "name": "Zebra Medical Vision",
+      "aliases": [
+        "Nanox.AI"
+      ],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L112",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 112
+      },
+      "upstream_record": {
+        "name": "Zebra Medical Vision",
+        "homepage": "https://zebra-med.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Shefayim",
+        "jobs_url": "https://zebra-med.com/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Zebra-Medical-Vision-EI_IE2879192.11,31.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/company_page/zebra-medical-vision"
+          }
+        ],
+        "source_line": 112
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "documented_rebrand_needs_route_check",
+      "verification": {
+        "status": "official_careers_search_result_page_403",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://www.nanox.vision/careers/",
+          "method": "public_search",
+          "purpose": "Related group careers search result; page remains inaccessible and eligibility unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "official_search_results_only",
+          "query": "site:www.nanox.vision/careers/ Nanox"
+        },
+        {
+          "url": "https://www.nanox.vision/careers/",
+          "method": "public_page",
+          "purpose": "Direct public page returned 403; access failure does not establish closure",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "fetch_failed_403"
+        },
+        {
+          "url": "https://zebra-med.com/careers",
+          "method": "public_page",
+          "purpose": "Inaccessible legacy route retained for provenance",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "inaccessible_via_public_page"
+        }
+      ],
+      "research_evidence": {
+        "date": "2026-11-28",
+        "method": "public_page_and_public_search",
+        "evidence_urls": [
+          "https://investors.nanox.vision/news-releases/news-release-details/nanox-completes-merger-zebra-medical-vision-ltd-re-brand-nanoxai/",
+          "https://www.nanox.vision/careers/",
+          "https://zebra-med.com/careers"
+        ],
+        "observation": "Official Nanox announcement dated 2021-11-08 explicitly states Zebra Medical Vision is now Nanox.AI. Related Nanox careers URL appeared in official search results but its direct page returned 403; old Zebra careers URL was inaccessible. No working board or application verified.",
+        "scope": "Route/lifecycle only; no role, freshness, eligibility or application verification"
+      },
+      "source_relationships": [
+        {
+          "kind": "renamed_to",
+          "name": "Nanox.AI",
+          "evidence_url": "https://investors.nanox.vision/news-releases/news-release-details/nanox-completes-merger-zebra-medical-vision-ltd-re-brand-nanoxai/",
+          "checked_on": "2026-11-28",
+          "same_ats_identity_proven": false,
+          "date": "2021-11-08"
+        },
+        {
+          "kind": "merged_into_group",
+          "name": "Nanox",
+          "evidence_url": "https://investors.nanox.vision/news-releases/news-release-details/nanox-completes-merger-zebra-medical-vision-ltd-re-brand-nanoxai/",
+          "checked_on": "2026-11-28",
+          "same_ats_identity_proven": false,
+          "date": "2021-11-08"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_zemingo",
+      "name": "Zemingo",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L113",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 113
+      },
+      "upstream_record": {
+        "name": "Zemingo",
+        "homepage": "https://zemingo.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Lod, Herzliya",
+        "jobs_url": "https://zemingo.com/join",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-Zemingo-EI_IE558965.11,18.htm"
+          }
+        ],
+        "source_line": 113
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [
+        {
+          "board_key": "comeet::80.005",
+          "company": "Zemingo",
+          "relationship": "company_level_discovery_overlap",
+          "matching_basis": [
+            "normalized_company_name",
+            "homepage_domain"
+          ],
+          "historical_upstream_provider_tenant_match": false,
+          "current_same_ats_identity_verified": false,
+          "grants_extended_freshness": false
+        }
+      ],
+      "manual_routes": [
+        {
+          "url": "https://zemingo.com/join",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
+    },
+    {
+      "id": "angular_israel_zoominfo",
+      "name": "ZoomInfo",
+      "aliases": [],
+      "origin": {
+        "directory_id": "angular_companies_israel",
+        "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+        "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md#L114",
+        "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+        "source_line": 114
+      },
+      "upstream_record": {
+        "name": "ZoomInfo",
+        "homepage": "https://zoominfo.com",
+        "alias": null,
+        "hiring_marker": "?",
+        "location": "Ra'anana",
+        "jobs_url": "https://zoominfo.com/about/careers",
+        "reference_links": [
+          {
+            "label": "Glassdoor",
+            "url": "https://glassdoor.com/Overview/Working-at-ZoomInfo-EI_IE22253.11,19.htm"
+          },
+          {
+            "label": "SNC",
+            "url": "https://finder.startupnationcentral.org/mnc_page/zoominfo"
+          }
+        ],
+        "source_line": 114
+      },
+      "source_group": "manual_employer_directory",
+      "manual_freshness_hours": 24,
+      "selected_for_search": true,
+      "lifecycle_state": "unverified_directory_entry",
+      "verification": {
+        "status": "not_checked",
+        "checked_on": null,
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false
+      },
+      "registry_relationships": [],
+      "manual_routes": [
+        {
+          "url": "https://zoominfo.com/about/careers",
+          "method": "public_page",
+          "purpose": "Unchecked upstream Jobs link for later authorized manual discovery; current access and opportunities unknown",
+          "access": "public_manual",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "not_checked"
+        }
+      ]
     }
   ],
   "attempt_contract": {
@@ -287,5 +5381,58 @@
     "preserve_redirect_targets": true,
     "per_employer_evidence_required": true,
     "loop_rule": "Record corporate and embedded URLs/methods actually attempted; never circle back to same failed pair. Mixed multi-company query is not separate board coverage."
-  }
+  },
+  "employer_directory_provenance": [
+    {
+      "id": "angular_companies_israel",
+      "repository": "https://github.com/eranshmil/angular-companies-israel",
+      "revision": "3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd",
+      "revision_date": "2024-08-13T11:07:04Z",
+      "source_url": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/README.md",
+      "retrieved_on": "2026-11-28",
+      "contribution": "Historical Angular employer discovery directory and exact upstream company rows; no runtime code or current job evidence imported",
+      "credit": "eranshmil and contributors to angular-companies-israel",
+      "license_declared": "CC0-1.0",
+      "license_source": "https://github.com/eranshmil/angular-companies-israel/blob/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd/LICENSE",
+      "snapshot_path": "sources/upstream/angular-companies-israel/README-3d14589.md",
+      "snapshot_sha256": "fca39b9d356c29425d2311821de5e9473b55390d6d23b6cfc5864117bf48f3ef",
+      "readme_git_blob_sha1": "ca3c26d4c6feb661bf1bb9ac0f4f6c3147172f8f",
+      "license_path": "sources/upstream/angular-companies-israel/LICENSE",
+      "license_sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "license_git_blob_sha1": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+      "guide": "sources/ANGULAR_COMPANIES_ISRAEL.md",
+      "counts": {
+        "imported_company_records": 83,
+        "original_jobs_urls": 77,
+        "original_missing_jobs_urls": 6,
+        "companies_with_registry_overlap": 14,
+        "companies_without_registry_overlap": 69,
+        "historical_exact_provider_tenant_matches": 3,
+        "companies_with_bounded_review": 21,
+        "unchecked_companies": 62,
+        "companies_with_enabled_manual_routes": 77,
+        "companies_with_all_routes_disabled": 6
+      },
+      "source_policy": {
+        "source_group": "manual_employer_directory",
+        "default_manual_freshness_hours": 24,
+        "interpretation": "Enabled means available for a later explicitly authorized manual discovery attempt, not a verified active board or opening",
+        "saved_brief_precedence": "Use the active saved other window, normally 24 hours for a new run; directory metadata never overrides saved bounds or enables a source-window exception.",
+        "employer_registry_extension_requires": "An explicitly configured window in the active saved manual brief and independently evidenced exact current opportunity membership in an existing employer_registry board; company overlap or historical provider/tenant equality alone grants no extension."
+      },
+      "limitations": [
+        "Directory revision is from 2024; historical hiring markers, locations, aliases and Angular membership are preserved verbatim but are not current employer or vacancy evidence.",
+        "Membership does not establish configured capability or role fit, active openings, work-location eligibility or an application route.",
+        "Only 21 companies have bounded supplied route/lifecycle evidence dated 2026-11-28; 62 upstream routes remain unchecked. These are not 21 fully verified boards.",
+        "Search-result-only evidence, opened corporate pages, unreadable ATS pages and transport failures remain distinct; unverified does not mean closed.",
+        "Acquisitions and group/product relationships do not merge employer/ATS/requisition identities. Only explicitly documented rebrands supply new aliases.",
+        "The source import reports no collector, loader or test execution and no source-health outcome or canonical opportunity creation. Its supplied route observations are historical evidence; this public transfer does not independently recheck live boards."
+      ],
+      "route_evidence_import": {
+        "repository": "https://github.com/lubochka/workhunt",
+        "revision": "6111fc6201f6f87572520f9778f778daa8947172",
+        "scope": "Supplied bounded route/lifecycle observations and their original dates; public integration does not make them fresh verification."
+      }
+    }
+  ]
 }

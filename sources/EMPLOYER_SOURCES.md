@@ -11,3 +11,9 @@ Run `python tools/maintain_workhunt_sources.py --workspace PATH --snapshot sourc
 Techmap exposes 19 category feeds when explicitly configured. Its title-only rows remain provisional discovery evidence; dates retain their provenance. Public source availability never substitutes for fit, freshness, geography, exact application-route or history checks.
 
 Manual recovery metadata in [MANUAL_DISCOVERY.md](MANUAL_DISCOVERY.md) is separate from the maintained 288-board registry. A documented career-page alternative neither changes a tenant nor proves collector health. Only separately authorized observed runs write private health, retaining prior success.
+
+## Separate manual employer directory
+
+The [Angular employer directory](ANGULAR_COMPANIES_ISRAEL.md) adds 83 records from pinned [eranshmil/angular-companies-israel](https://github.com/eranshmil/angular-companies-israel/tree/3d1458950d312e9d4245c07e6a1a1bcb41cb5bdd), under CC0-1.0, to `manual-discovery.json`. It preserves the seven existing manual recovery records, for 90 total, and uses the existing manual employer selector rather than a collector input or ATS import. The 21 supplied bounded route/lifecycle observations and 62 unchecked entries remain distinct; directory membership is not a current vacancy, capability/role match, work-location clearance or application route.
+
+The directory's 14 company overlaps with the registry are references, including only three historical exact provider/tenant matches; no tenant is replaced. Follow the active saved `other` window, normally 24 hours for a new run. A registry extension requires an explicitly configured saved manual window and independently evidenced exact current opportunity membership in that board. Directory membership or company/tenant overlap supplies neither condition. Existing registry data, private overrides and source-health records remain unchanged.
