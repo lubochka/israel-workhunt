@@ -54,3 +54,11 @@ The [AIHawk reference](../../sources/AIHAWK_REFERENCE.md) retains pinned LICENSE
 | [Answer provenance](../../skills/workhunt-apply/references/answer-provenance.md) and [empty worksheet](../../skills/workhunt-apply/assets/answer-evidence.md) | Confirmed answer source/version/time, factual conflicts and unresolved outcomes under existing private records; no status schema or sending transport. |
 
 All nineteen public skill identities, private profile setup, empty templates and existing runtime owners remain. Canonical public authorities drive shared-reference and provider regeneration. Historical source-repository package counts, model claims and checks are not current public validation; actual checks and limitations belong in [validation](../../PrepareToGPL/VALIDATION.md).
+
+## FormFilla local form-answer preparation
+
+[FormFilla provenance](../../sources/FORMFILLA_REFERENCE.md) records the pinned method reference and exact upstream MIT notice. It is neither an opportunity source nor an added skill package. All 47 base source identities, two manual supplements, nineteen public skills and prior adaptations remain.
+
+The existing [apply skill](../../skills/workhunt-apply/SKILL.md) now explicitly covers requested local plans for observed application-form answers. Its [field-review reference](../../skills/workhunt-apply/references/form-field-review.md) extends [answer provenance](../../skills/workhunt-apply/references/answer-provenance.md) and the existing [empty worksheet](../../skills/workhunt-apply/assets/answer-evidence.md). [Route observation](workhunt-verify-application-route/SKILL.md) supplies visible form evidence, and [CV selection](../../skills/workhunt-cv/SKILL.md) supplies exact source-row and file identity. Preserve original wording/owner, repeated-record identity, actual options, supported date precision, document purpose and separate persistence/acceptance/receipt evidence.
+
+No runtime field, automatic profile, extension operation or form action is introduced. Existing public authorities drive provider regeneration; completed plans and candidate evidence stay under private `.workhunt/`. Actual static checks belong in [validation](../../PrepareToGPL/VALIDATION.md), without treating upstream or earlier check claims as current verification.

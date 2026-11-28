@@ -18,6 +18,8 @@ Read [dated ATS observation notes](references/ats-observation-notes.md) when the
 
 For supplied scraped rows, read [scraped-result review](../workhunt-find-job-leads/references/scraped-result-review.md). `job_url_direct`, easy-apply flags, extracted emails and stored MCP details are discovery references, never an inspected exact form or permission to send. Preserve listing/employer/requisition identity and observe the real destination only within current task scope.
 
+For a requested local handoff to prepare form answers, use [form-field review](../workhunt-apply/references/form-field-review.md). Preserve observed original labels/legend and language, applicant-versus-reference ownership, section/repeated-row identity, actual options, date format and attachment purpose/limits. Record only visible scope; later steps, inaccessible frames and hidden controls remain unknown. Do not fill fields or advance/save/upload to discover requirements. Route observation alone starts neither CV work nor an answer packet.
+
 ## Workspace resolution
 
 Run this skill's `scripts/resolve_workspace.py [--workspace PATH]` when the workspace is uncertain. Precedence is explicit path, current checkout, then private `workspace.local.json` fallback; `workspace.json` is an unbound portable descriptor. Shared references under `references/workspace/` point to exact files in that resolved workspace; private records and CVs are never bundled. Keep automatic skill selection enabled.

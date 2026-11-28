@@ -45,11 +45,13 @@ def plan(root=ROOT):
         "aihawk-notice.txt": "sources/upstream/aihawk/NOTICE",
         "aihawk-source-inventory.json": "sources/upstream/aihawk/source-inventory.json",
         "jobspy-license.txt": "sources/upstream/jobspy/LICENSE",
+        "FORMFILLA_REFERENCE.md": "sources/FORMFILLA_REFERENCE.md",
+        "formfilla-license.txt": "sources/upstream/formfilla/LICENSE",
     }
     authorities.update(added_references)
     added_targets = {(root / source).resolve(): dest for dest, source in added_references.items()}
     authority_targets = {(root / source).resolve(): dest for dest, source in authorities.items()}
-    method_origins = ("career-ops", "ai-job-search", "community-portals", "aihawk", "jobspy")
+    method_origins = ("career-ops", "ai-job-search", "community-portals", "aihawk", "jobspy", "formfilla")
     for package in packages(root):
         for dest, source in authorities.items():
             text = (root / source).read_text(encoding="utf-8")
@@ -133,7 +135,7 @@ def plan(root=ROOT):
                         return match[0]
                     resolved = ((root / source).parent / target).resolve()
                     mapped = added_targets.get(resolved)
-                    if dest in {"AIHAWK_REFERENCE.md", "JOBSPY_REFERENCE.md"}:
+                    if dest in {"AIHAWK_REFERENCE.md", "JOBSPY_REFERENCE.md", "FORMFILLA_REFERENCE.md"}:
                         mapped = authority_targets.get(resolved, mapped)
                         if mapped is None and resolved.is_relative_to(root.resolve()):
                             mapped = os.path.relpath(resolved, package / "references").replace("\\", "/")

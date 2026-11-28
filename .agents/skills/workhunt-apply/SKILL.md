@@ -1,6 +1,6 @@
 ---
 name: workhunt-apply
-description: Prepare local applications/proposals and preserve observed submission evidence; sending requires direct bounded authorization.
+description: Prepare local applications/proposals and plans for observed application-form answers, and preserve observed submission evidence; sending requires direct bounded authorization.
 ---
 
 # Prepare an application
@@ -16,6 +16,8 @@ Consult a separately requested [skill-gap plan](../workhunt-plan-skill-gaps/SKIL
 Read [evidence and answer review](references/evidence-and-answer-review.md) for requirement-to-source support, ordered screening answers, actual field limits, truthful project ownership and a bounded proposed first deliverable. Review supported technical terms and original wording without inventing claims or commitments. For separately requested interview work use [interview preparation](../workhunt-cv/references/interview-and-skill-gaps.md); learning/proof requests retain the existing gap skill. These references create no submission, follow-up or learning event.
 
 Read [answer provenance and outcome evidence](references/answer-provenance.md) for observed screening questions and uncertain submission results. Use the optional private worksheet without adding runtime status values. Preserve confirmed facts across CV refreshes; a possible send without a reliable receipt blocks automatic retry and remains uncertain.
+
+For a requested local plan for application form answers, read [form-field review](references/form-field-review.md). Preserve original labels and field owner, exact repeated-record identity, option meaning, date precision and attachment purpose/version. Use the existing answer worksheet and keep completed plans under private `.workhunt/`. Local planning starts no extension, profile mutation, external entry or upload. Highlights and assignment results do not establish persisted answers or a receipt.
 
 ## Workspace resolution
 

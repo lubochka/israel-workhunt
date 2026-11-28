@@ -3383,6 +3383,53 @@
       "contribution": "Three existing manual-channel mentions formalized plus deferred Bayt; source-aware query/export/quality methods adapted to existing skills, no executable code or job data imported",
       "guide": "JOBSPY_REFERENCE.md",
       "review_origin": "Historical source review recorded in Workhunt e8d14aa9baa9d242670672bf50973854514c9abf; not a live recheck by this public transfer."
+    },
+    {
+      "id": "formfilla",
+      "repository": "https://github.com/AhmadHassan-BTed/FormFilla",
+      "revision": "89b0bcb93b4e612ea9496b6a94a043d73c6d1fcd",
+      "license_declared": "MIT",
+      "credit": "Ahmad Hassan (B-Ted)",
+      "license_path": "upstream/formfilla/LICENSE",
+      "license_source": "https://github.com/AhmadHassan-BTed/FormFilla/blob/89b0bcb93b4e612ea9496b6a94a043d73c6d1fcd/LICENSE",
+      "reviewed_on": "2026-11-28",
+      "review_method": "Pinned repository/documentation static inspection only; no extension execution, tests, live form or network-traffic verification",
+      "reviewed_paths": [
+        "README.md",
+        "LICENSE",
+        "PRIVACY.md",
+        "docs/architecture.md",
+        "manifest.json",
+        "src/content/dom/signal-extractor.ts",
+        "src/content/dom/field-scanner.ts",
+        "src/content/dom/repeated-block.ts",
+        "src/content/matching/normalizer.ts",
+        "src/content/matching/scorer.ts",
+        "src/content/matching/assignment.ts",
+        "src/content/core/value-path.ts",
+        "src/content/core/orchestrator.ts",
+        "src/content/fill/select-filler.ts",
+        "src/content/fill/radio-checkbox-filler.ts",
+        "src/content/fill/date-filler.ts",
+        "src/content/fill/file-filler.ts",
+        "src/content/fill/native-setter.ts",
+        "src/content/ui/review-highlighter.ts",
+        "src/content/ui/target-mapper.ts",
+        "src/shared/storage/learned-store.ts",
+        "src/background/service-worker.ts",
+        "src/shared/storage/feedback.ts",
+        "src/options/options.ts"
+      ],
+      "contribution": "Local field-answer planning, repeated-record/option/date/attachment review and bounded outcome/privacy interpretation within existing skills; no source identity, upstream executable code, profile/sample data or autofill behavior imported",
+      "guide": "FORMFILLA_REFERENCE.md",
+      "review_origin": "Historical static repository review recorded in Workhunt 91057218015767a5b2b8d3a6605b0ff32dbf5309; the reviewed_paths and findings describe that source review, not a new security audit or runtime verification by this public transfer.",
+      "source_review_revision": "91057218015767a5b2b8d3a6605b0ff32dbf5309",
+      "observed_at": null,
+      "public_transfer_license_verification": {
+        "revision": "89b0bcb93b4e612ea9496b6a94a043d73c6d1fcd",
+        "git_blob": "dc1a2fd21cb7155d2b1062d5a00397b2a10a402e",
+        "scope": "Exact MIT notice bytes only; no form, extension execution or network-traffic verification."
+      }
     }
   ],
   "repository_transfer_provenance": [
@@ -3429,6 +3476,15 @@
       "observations_origin": "Imported historical JobSpy static repository/provider observations from the source review dated 2026-11-28. Missing exact observation times remain null.",
       "public_transfer_live_reverification_performed": false,
       "policy_adaptation": "Candidate roles, capabilities, languages, country/work path and source windows come from explicit private configuration and the active fixed brief. No profile source or collector is enabled."
+    },
+    {
+      "source_repository": "https://github.com/lubochka/workhunt",
+      "source_revision": "91057218015767a5b2b8d3a6605b0ff32dbf5309",
+      "source_ids": [],
+      "opportunity_source_added": false,
+      "observations_origin": "Imported historical FormFilla static repository-review findings dated 2026-11-28. Missing exact observation times remain null. Conditional code capabilities are not observed traffic or deployed configuration.",
+      "public_transfer_live_reverification_performed": false,
+      "policy_adaptation": "Use existing public skills and private .workhunt/ outputs. Candidate facts, configured languages, actual form labels, exact CV version and action authority remain separate; no candidate defaults, source policy or runtime state is added."
     }
   ]
 }
