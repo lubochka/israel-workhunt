@@ -24,6 +24,8 @@ Use [evidence and answer review](../workhunt-apply/references/evidence-and-answe
 
 Label evidence for each conclusion `supported`, `partial` or `unknown`: traceable support, incomplete support, or missing/contradictory evidence respectively. Record met/unmet/unresolved separately; supported evidence can establish an unmet criterion. Evidence quality is not hiring probability or extra credit. Only complete supported fulfillment earns 1; unmet, partial or unknown fulfillment earns 0 in the unchanged mandatory M/N calculation. For separately requested recurring-gap analysis, pass cited opportunity IDs, exact requirements and candidate evidence to [plan skill gaps](../workhunt-plan-skill-gaps/SKILL.md). An omission from one CV does not prove missing capability.
 
+Read [aggregator fit and candidate-fact rules](references/fit-rules.md) for AIHawk scores or inferred metadata. For supplied scraped rows, use [scraped-result review](../workhunt-find-job-leads/references/scraped-result-review.md). Missing descriptions and remote/contract flags do not establish requirements or country/work-path eligibility. Keep raw pay provenance, currency and period: the pinned JobSpy version can label an Indeed estimate `direct_data`. Neither that label nor a model score changes qualification or supplies candidate preferences.
+
 ## Workspace resolution
 
 Run this skill's `scripts/resolve_workspace.py [--workspace PATH]` when the workspace is uncertain. Precedence is explicit path, current checkout, then private `workspace.local.json` fallback; `workspace.json` is an unbound portable descriptor. Shared references under `references/workspace/` point to exact files in that resolved workspace; private records and CVs are never bundled. Keep automatic skill selection enabled.

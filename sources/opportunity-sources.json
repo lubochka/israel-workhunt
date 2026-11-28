@@ -2283,6 +2283,961 @@
       ],
       "guide": "CAREER_REPOSITORY_ADAPTATION.md",
       "review_reason": "Exact opportunity qualification remains required; source-page observation is not a recommendation"
+    },
+    {
+      "id": "stapply",
+      "name": "Stapply (JobHive)",
+      "website": "https://data.stapply.ai",
+      "opportunity_kind": "employment_and_contract_discovery",
+      "discovery_method": "manual_public_search_and_specific_opportunity_review",
+      "priority": "conditional_manual_candidate",
+      "endpoints": [],
+      "documented_endpoint_candidates": [
+        {
+          "url": "https://storage.stapply.ai/jobs/v1/manifest.json",
+          "format": "documented_dataset_or_feed_location",
+          "evidence_status": "upstream_documented_not_live_verified",
+          "source_url": "https://github.com/kalil0321/ats-scrapers/blob/d84d09e55818aee67ea9feb72064c5aab71a7238/README.md",
+          "implemented_in_workhunt": false
+        },
+        {
+          "url": "https://storage.stapply.ai/jobhive/v1/all.parquet",
+          "format": "documented_dataset_or_feed_location",
+          "evidence_status": "upstream_documented_not_live_verified",
+          "source_url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md",
+          "implemented_in_workhunt": false,
+          "locator_status": "historical_upstream_locator_superseded",
+          "replacement_url": "https://storage.stapply.ai/jobs/v1/all.parquet"
+        },
+        {
+          "url": "https://storage.stapply.ai/jobs/v1/all.parquet",
+          "format": "documented_dataset_or_feed_location",
+          "evidence_status": "upstream_documented_not_live_verified",
+          "source_url": "https://github.com/kalil0321/ats-scrapers/blob/d84d09e55818aee67ea9feb72064c5aab71a7238/README.md",
+          "implemented_in_workhunt": false
+        }
+      ],
+      "channel_roles": [
+        "job_discovery_dataset"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "manual_routes": [
+        {
+          "url": "https://data.stapply.ai",
+          "purpose": "Bounded discovery starting point only; follow a selected record to the full employer posting and exact application route during a separately authorized search.",
+          "access": "public_manual",
+          "automated": false,
+          "method": "public_page",
+          "evidence_status": "upstream_documented_not_live_verified"
+        }
+      ],
+      "lifecycle_state": "conditional",
+      "aliases": [
+        "jobhive",
+        "https://github.com/kalil0321/ats-scrapers"
+      ],
+      "source_relationships": [],
+      "evidence_status": "upstream_documented_not_live_verified",
+      "directory_provenance": {
+        "repository": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
+        "revision": "3cccf37c1a0567091d360b76e0c46366bc71e8e7",
+        "file": "docs/data-sources.md",
+        "source_url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md",
+        "upstream_source_id": "jobhive",
+        "contribution": "Source-reference candidate and workflow ideas only; no executable code, job data or employer rows imported.",
+        "credit": "Federico Elia / feder-cr and AIHawk contributors",
+        "license_declared": "MIT for AIHawk software; source dataset rights are separate",
+        "license_source": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/LICENSE",
+        "retained_notice": "upstream/aihawk/LICENSE",
+        "retained_additional_notice": "upstream/aihawk/NOTICE"
+      },
+      "research_evidence": [
+        {
+          "date": "2026-11-28",
+          "method": "primary_documentation_read_not_probed",
+          "observation": "AIHawk uses older /jobhive/v1/all.parquet; current upstream documents /jobs/v1/all.parquet. Use public viewer for bounded discovery; hosted API is a waitlist, not available integration. Do not install scraper or download whole snapshot.",
+          "references": [
+            "https://github.com/kalil0321/ats-scrapers/blob/d84d09e55818aee67ea9feb72064c5aab71a7238/README.md",
+            "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md"
+          ],
+          "source_review_revision": "17ed15462c5df14a2d457ec55a959b109cf420dd",
+          "observed_at": null
+        }
+      ],
+      "runtime_check": {
+        "status": "not_run",
+        "scope": "Historical AIHawk source-review documentation and dataset-card observations imported from Workhunt 17ed15462c5df14a2d457ec55a959b109cf420dd. This public transfer performed no feed, ATS API, collector or application-route probe."
+      },
+      "eligibility": {
+        "work_path": "unverified_per_opportunity",
+        "note": "Require exact full-ad evidence matching the current private work_location_policy country and work path. Remote, publisher country and time zone alone are insufficient."
+      },
+      "data_rights": {
+        "upstream_statement": "Not stated for the data. The repository's code is MIT.",
+        "review_status": "primary_documentation_read_not_probed",
+        "review_note": "Current README separates MIT code from CC0 1.0 rights held in free daily dataset; employers retain original postings. Pinned AIHawk catalog still says data license not stated.",
+        "references": [
+          "https://github.com/kalil0321/ats-scrapers/blob/d84d09e55818aee67ea9feb72064c5aab71a7238/README.md",
+          "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md"
+        ]
+      },
+      "limitations": [
+        "AIHawk uses older /jobhive/v1/all.parquet; current upstream documents /jobs/v1/all.parquet. Use public viewer for bounded discovery; hosted API is a waitlist, not available integration. Do not install scraper or download whole snapshot.",
+        "Reference candidate only: no verified endpoint, enabled collector, exhaustive coverage or current qualifying opportunity is claimed.",
+        "Preserve original publication, update, first-seen, scraped, build and snapshot times separately; independently verify the exact employer event.",
+        "Read full requirements and exact route, verify the configured work-location eligibility and canonical history; source scores or metadata cannot satisfy these gates.",
+        "Use the active fixed search brief and saved source windows. Only independently evidenced exact opportunity membership can support a configured source-group exception; reference metadata never widens a window.",
+        "This employment discovery family is not a new paid-project marketplace; keep the separately requested client-project search."
+      ],
+      "references": [
+        "https://github.com/kalil0321/ats-scrapers/blob/d84d09e55818aee67ea9feb72064c5aab71a7238/README.md",
+        "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md"
+      ],
+      "guide": "AIHAWK_REFERENCE.md"
+    },
+    {
+      "id": "argus",
+      "name": "Argus (formerly roleBase)",
+      "website": "https://chandranshb.github.io/argus/",
+      "opportunity_kind": "employment_and_contract_discovery",
+      "discovery_method": "manual_public_search_and_specific_opportunity_review",
+      "priority": "conditional_manual_candidate",
+      "endpoints": [],
+      "documented_endpoint_candidates": [
+        {
+          "url": "https://github.com/chandranshB/argus/tree/main/data/jobs",
+          "format": "documented_dataset_or_feed_location",
+          "evidence_status": "upstream_documented_not_live_verified",
+          "source_url": "https://github.com/chandranshB/argus/blob/b6deb220615f8df1136be10a9c0ef33c66e7ab26/README.md",
+          "implemented_in_workhunt": false
+        }
+      ],
+      "channel_roles": [
+        "job_discovery_dataset"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "manual_routes": [
+        {
+          "url": "https://chandranshb.github.io/argus/",
+          "purpose": "Bounded discovery starting point only; follow a selected record to the full employer posting and exact application route during a separately authorized search.",
+          "access": "public_manual",
+          "automated": false,
+          "method": "public_page",
+          "evidence_status": "upstream_documented_not_live_verified"
+        }
+      ],
+      "lifecycle_state": "conditional",
+      "aliases": [
+        "rolebase",
+        "https://github.com/chandranshB/roleBase",
+        "https://github.com/chandranshB/argus"
+      ],
+      "source_relationships": [],
+      "evidence_status": "upstream_documented_not_live_verified",
+      "directory_provenance": {
+        "repository": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
+        "revision": "3cccf37c1a0567091d360b76e0c46366bc71e8e7",
+        "file": "docs/data-sources.md",
+        "source_url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md",
+        "upstream_source_id": "rolebase",
+        "contribution": "Source-reference candidate and workflow ideas only; no executable code, job data or employer rows imported.",
+        "credit": "Federico Elia / feder-cr and AIHawk contributors",
+        "license_declared": "MIT for AIHawk software; source dataset rights are separate",
+        "license_source": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/LICENSE",
+        "retained_notice": "upstream/aihawk/LICENSE",
+        "retained_additional_notice": "upstream/aihawk/NOTICE"
+      },
+      "research_evidence": [
+        {
+          "date": "2026-11-28",
+          "method": "primary_documentation_read_not_probed",
+          "observation": "GitHub repository metadata resolved old roleBase to argus (repository id 1404135230). Keep rolebase as provenance alias. Ghost scores and freshness cadence are source claims, not workhunt eligibility facts. No new account or Kaggle download. Current public client-side index is capped at 35 newest jobs per employer; it does not establish exhaustive coverage.",
+          "references": [
+            "https://github.com/chandranshB/argus/blob/b6deb220615f8df1136be10a9c0ef33c66e7ab26/README.md",
+            "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md"
+          ],
+          "source_review_revision": "17ed15462c5df14a2d457ec55a959b109cf420dd",
+          "observed_at": null
+        }
+      ],
+      "runtime_check": {
+        "status": "not_run",
+        "scope": "Historical AIHawk source-review documentation and dataset-card observations imported from Workhunt 17ed15462c5df14a2d457ec55a959b109cf420dd. This public transfer performed no feed, ATS API, collector or application-route probe."
+      },
+      "eligibility": {
+        "work_path": "unverified_per_opportunity",
+        "note": "Require exact full-ad evidence matching the current private work_location_policy country and work path. Remote, publisher country and time zone alone are insufficient."
+      },
+      "data_rights": {
+        "upstream_statement": "AGPL-3.0 (the repository's stated licence)",
+        "review_status": "primary_documentation_read_not_probed",
+        "review_note": "Current canonical README: AGPL-3.0 code; derived classifications, aggregates, and Parquet schemas CC BY 4.0; original titles, company names and URLs remain employers' property.",
+        "references": [
+          "https://github.com/chandranshB/argus/blob/b6deb220615f8df1136be10a9c0ef33c66e7ab26/README.md",
+          "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md"
+        ]
+      },
+      "limitations": [
+        "GitHub repository metadata resolved old roleBase to argus (repository id 1404135230). Keep rolebase as provenance alias. Ghost scores and freshness cadence are source claims, not workhunt eligibility facts. No new account or Kaggle download. Current public client-side index is capped at 35 newest jobs per employer; it does not establish exhaustive coverage.",
+        "Reference candidate only: no verified endpoint, enabled collector, exhaustive coverage or current qualifying opportunity is claimed.",
+        "Preserve original publication, update, first-seen, scraped, build and snapshot times separately; independently verify the exact employer event.",
+        "Read full requirements and exact route, verify the configured work-location eligibility and canonical history; source scores or metadata cannot satisfy these gates.",
+        "Use the active fixed search brief and saved source windows. Only independently evidenced exact opportunity membership can support a configured source-group exception; reference metadata never widens a window.",
+        "This employment discovery family is not a new paid-project marketplace; keep the separately requested client-project search."
+      ],
+      "references": [
+        "https://github.com/chandranshB/argus/blob/b6deb220615f8df1136be10a9c0ef33c66e7ab26/README.md",
+        "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md"
+      ],
+      "guide": "AIHAWK_REFERENCE.md"
+    },
+    {
+      "id": "scholarweave",
+      "name": "Scholarweave Jobs Dataset v2",
+      "website": "https://huggingface.co/datasets/scholarweave/Jobs-Dataset-v2",
+      "opportunity_kind": "employment_and_contract_discovery",
+      "discovery_method": "manual_public_search_and_specific_opportunity_review",
+      "priority": "conditional_manual_candidate",
+      "endpoints": [],
+      "documented_endpoint_candidates": [
+        {
+          "url": "https://huggingface.co/datasets/scholarweave/Jobs-Dataset-v2",
+          "format": "documented_dataset_or_feed_location",
+          "evidence_status": "upstream_documented_not_live_verified",
+          "source_url": "https://huggingface.co/datasets/scholarweave/Jobs-Dataset-v2",
+          "implemented_in_workhunt": false
+        }
+      ],
+      "channel_roles": [
+        "job_discovery_dataset"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "manual_routes": [
+        {
+          "url": "https://huggingface.co/datasets/scholarweave/Jobs-Dataset-v2",
+          "purpose": "Bounded discovery starting point only; follow a selected record to the full employer posting and exact application route during a separately authorized search.",
+          "access": "public_manual",
+          "automated": false,
+          "method": "public_page",
+          "evidence_status": "upstream_documented_not_live_verified"
+        }
+      ],
+      "lifecycle_state": "conditional",
+      "aliases": [],
+      "source_relationships": [],
+      "evidence_status": "upstream_documented_not_live_verified",
+      "directory_provenance": {
+        "repository": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
+        "revision": "3cccf37c1a0567091d360b76e0c46366bc71e8e7",
+        "file": "docs/data-sources.md",
+        "source_url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md",
+        "upstream_source_id": "scholarweave",
+        "contribution": "Source-reference candidate and workflow ideas only; no executable code, job data or employer rows imported.",
+        "credit": "Federico Elia / feder-cr and AIHawk contributors",
+        "license_declared": "MIT for AIHawk software; source dataset rights are separate",
+        "license_source": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/LICENSE",
+        "retained_notice": "upstream/aihawk/LICENSE",
+        "retained_additional_notice": "upstream/aihawk/NOTICE"
+      },
+      "research_evidence": [
+        {
+          "date": "2026-11-28",
+          "method": "primary_dataset_card_and_viewer_read_not_probed",
+          "observation": "Active-current partition exposes posting_id, lifecycle_id, posted_at, first_seen_at, last_seen_at and apply_url. Preserve distinct times. Actual viewer has malformed/future source dates, so validate dates and employer page.",
+          "references": [
+            "https://huggingface.co/datasets/scholarweave/Jobs-Dataset-v2",
+            "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md"
+          ],
+          "source_review_revision": "17ed15462c5df14a2d457ec55a959b109cf420dd",
+          "observed_at": null
+        }
+      ],
+      "runtime_check": {
+        "status": "not_run",
+        "scope": "Historical AIHawk source-review documentation and dataset-card observations imported from Workhunt 17ed15462c5df14a2d457ec55a959b109cf420dd. This public transfer performed no feed, ATS API, collector or application-route probe."
+      },
+      "eligibility": {
+        "work_path": "unverified_per_opportunity",
+        "note": "Require exact full-ad evidence matching the current private work_location_policy country and work path. Remote, publisher country and time zone alone are insufficient."
+      },
+      "data_rights": {
+        "upstream_statement": "Apache-2.0",
+        "review_status": "primary_dataset_card_and_viewer_read_not_probed",
+        "review_note": "Dataset/repository license statement is not a grant over all original employer postings; inspect exact terms before any separately requested ingestion or redistribution.",
+        "references": [
+          "https://huggingface.co/datasets/scholarweave/Jobs-Dataset-v2",
+          "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md"
+        ]
+      },
+      "limitations": [
+        "Active-current partition exposes posting_id, lifecycle_id, posted_at, first_seen_at, last_seen_at and apply_url. Preserve distinct times. Actual viewer has malformed/future source dates, so validate dates and employer page.",
+        "Reference candidate only: no verified endpoint, enabled collector, exhaustive coverage or current qualifying opportunity is claimed.",
+        "Preserve original publication, update, first-seen, scraped, build and snapshot times separately; independently verify the exact employer event.",
+        "Read full requirements and exact route, verify the configured work-location eligibility and canonical history; source scores or metadata cannot satisfy these gates.",
+        "Use the active fixed search brief and saved source windows. Only independently evidenced exact opportunity membership can support a configured source-group exception; reference metadata never widens a window.",
+        "This employment discovery family is not a new paid-project marketplace; keep the separately requested client-project search."
+      ],
+      "references": [
+        "https://huggingface.co/datasets/scholarweave/Jobs-Dataset-v2",
+        "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md"
+      ],
+      "guide": "AIHAWK_REFERENCE.md"
+    },
+    {
+      "id": "conorscode",
+      "name": "ConorsCode open jobs data",
+      "website": "https://github.com/ConorsCode/open-jobs-data",
+      "opportunity_kind": "employment_and_contract_discovery",
+      "discovery_method": "manual_public_search_and_specific_opportunity_review",
+      "priority": "conditional_manual_candidate",
+      "endpoints": [],
+      "documented_endpoint_candidates": [
+        {
+          "url": "https://github.com/ConorsCode/open-jobs-data/blob/main/data/new-jobs.xml",
+          "format": "documented_dataset_or_feed_location",
+          "evidence_status": "upstream_documented_not_live_verified",
+          "source_url": "https://github.com/ConorsCode/open-jobs-data/blob/main/README.md",
+          "implemented_in_workhunt": false
+        },
+        {
+          "url": "https://github.com/ConorsCode/open-jobs-data/blob/main/data/jobs.json",
+          "format": "documented_dataset_or_feed_location",
+          "evidence_status": "upstream_documented_not_live_verified",
+          "source_url": "https://github.com/ConorsCode/open-jobs-data/blob/main/README.md",
+          "implemented_in_workhunt": false
+        }
+      ],
+      "channel_roles": [
+        "job_discovery_dataset"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "manual_routes": [
+        {
+          "url": "https://github.com/ConorsCode/open-jobs-data",
+          "purpose": "Bounded discovery starting point only; follow a selected record to the full employer posting and exact application route during a separately authorized search.",
+          "access": "public_manual",
+          "automated": false,
+          "method": "public_page",
+          "evidence_status": "upstream_documented_not_live_verified"
+        }
+      ],
+      "lifecycle_state": "conditional",
+      "aliases": [],
+      "source_relationships": [
+        {
+          "relationship": "overlapping_fork",
+          "repository": "https://github.com/lookin4jobs/open-jobs-data",
+          "note": "Secondary copy in upstream inventory, not an additional independent catalog source or distinct opportunity."
+        }
+      ],
+      "evidence_status": "upstream_documented_not_live_verified",
+      "directory_provenance": {
+        "repository": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
+        "revision": "3cccf37c1a0567091d360b76e0c46366bc71e8e7",
+        "file": "docs/data-sources.md",
+        "source_url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md",
+        "upstream_source_id": "conorscode",
+        "contribution": "Source-reference candidate and workflow ideas only; no executable code, job data or employer rows imported.",
+        "credit": "Federico Elia / feder-cr and AIHawk contributors",
+        "license_declared": "MIT for AIHawk software; source dataset rights are separate",
+        "license_source": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/LICENSE",
+        "retained_notice": "upstream/aihawk/LICENSE",
+        "retained_additional_notice": "upstream/aihawk/NOTICE"
+      },
+      "research_evidence": [
+        {
+          "date": "2026-11-28",
+          "method": "primary_documentation_read_not_probed",
+          "observation": "Public JSON/CSV + RSS change feed; metadata only (no descriptions). postedAt distinct from scrapedAt; Workday and BambooHR postedAt may be null. MIT code is not a license grant over employer postings. Open actual employer full text.",
+          "references": [
+            "https://github.com/ConorsCode/open-jobs-data/blob/main/README.md",
+            "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md"
+          ],
+          "source_review_revision": "17ed15462c5df14a2d457ec55a959b109cf420dd",
+          "observed_at": null
+        }
+      ],
+      "runtime_check": {
+        "status": "not_run",
+        "scope": "Historical AIHawk source-review documentation and dataset-card observations imported from Workhunt 17ed15462c5df14a2d457ec55a959b109cf420dd. This public transfer performed no feed, ATS API, collector or application-route probe."
+      },
+      "eligibility": {
+        "work_path": "unverified_per_opportunity",
+        "note": "Require exact full-ad evidence matching the current private work_location_policy country and work path. Remote, publisher country and time zone alone are insufficient."
+      },
+      "data_rights": {
+        "upstream_statement": "MIT (the repository's licence). The README says postings belong to their employers.",
+        "review_status": "primary_documentation_read_not_probed",
+        "review_note": "Dataset/repository license statement is not a grant over all original employer postings; inspect exact terms before any separately requested ingestion or redistribution.",
+        "references": [
+          "https://github.com/ConorsCode/open-jobs-data/blob/main/README.md",
+          "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md"
+        ]
+      },
+      "limitations": [
+        "Public JSON/CSV + RSS change feed; metadata only (no descriptions). postedAt distinct from scrapedAt; Workday and BambooHR postedAt may be null. MIT code is not a license grant over employer postings. Open actual employer full text.",
+        "Reference candidate only: no verified endpoint, enabled collector, exhaustive coverage or current qualifying opportunity is claimed.",
+        "Preserve original publication, update, first-seen, scraped, build and snapshot times separately; independently verify the exact employer event.",
+        "Read full requirements and exact route, verify the configured work-location eligibility and canonical history; source scores or metadata cannot satisfy these gates.",
+        "Use the active fixed search brief and saved source windows. Only independently evidenced exact opportunity membership can support a configured source-group exception; reference metadata never widens a window.",
+        "This employment discovery family is not a new paid-project marketplace; keep the separately requested client-project search."
+      ],
+      "references": [
+        "https://github.com/ConorsCode/open-jobs-data/blob/main/README.md",
+        "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md"
+      ],
+      "guide": "AIHAWK_REFERENCE.md"
+    },
+    {
+      "id": "ats_new_jobs_feed",
+      "name": "ATS new jobs feed (fecklesspleb)",
+      "website": "https://github.com/fecklesspleb/ats-new-jobs-feed",
+      "opportunity_kind": "employment_and_contract_discovery",
+      "discovery_method": "manual_public_search_and_specific_opportunity_review",
+      "priority": "conditional_manual_candidate",
+      "endpoints": [],
+      "documented_endpoint_candidates": [
+        {
+          "url": "https://github.com/fecklesspleb/ats-new-jobs-feed/blob/main/data/new_jobs.csv",
+          "format": "documented_dataset_or_feed_location",
+          "evidence_status": "upstream_documented_not_live_verified",
+          "source_url": "https://github.com/fecklesspleb/ats-new-jobs-feed/blob/main/README.md",
+          "implemented_in_workhunt": false
+        },
+        {
+          "url": "https://github.com/fecklesspleb/ats-new-jobs-feed/blob/main/data/jobs.csv",
+          "format": "documented_dataset_or_feed_location",
+          "evidence_status": "upstream_documented_not_live_verified",
+          "source_url": "https://github.com/fecklesspleb/ats-new-jobs-feed/blob/main/README.md",
+          "implemented_in_workhunt": false
+        }
+      ],
+      "channel_roles": [
+        "job_discovery_dataset"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "manual_routes": [
+        {
+          "url": "https://github.com/fecklesspleb/ats-new-jobs-feed",
+          "purpose": "Bounded discovery starting point only; follow a selected record to the full employer posting and exact application route during a separately authorized search.",
+          "access": "public_manual",
+          "automated": false,
+          "method": "public_page",
+          "evidence_status": "upstream_documented_not_live_verified"
+        }
+      ],
+      "lifecycle_state": "conditional",
+      "aliases": [
+        "fecklesspleb",
+        "ats-new-jobs-feed"
+      ],
+      "source_relationships": [],
+      "evidence_status": "upstream_documented_not_live_verified",
+      "directory_provenance": {
+        "repository": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
+        "revision": "3cccf37c1a0567091d360b76e0c46366bc71e8e7",
+        "file": "docs/data-sources.md",
+        "source_url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md",
+        "upstream_source_id": "fecklesspleb",
+        "contribution": "Source-reference candidate and workflow ideas only; no executable code, job data or employer rows imported.",
+        "credit": "Federico Elia / feder-cr and AIHawk contributors",
+        "license_declared": "MIT for AIHawk software; source dataset rights are separate",
+        "license_source": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/LICENSE",
+        "retained_notice": "upstream/aihawk/LICENSE",
+        "retained_additional_notice": "upstream/aihawk/NOTICE"
+      },
+      "research_evidence": [
+        {
+          "date": "2026-11-28",
+          "method": "primary_documentation_and_data_file_listing_read_not_probed",
+          "observation": "Public daily CSV exists; uid=ats:board:id, posted_at separate from first_seen. Current directory listed jobs.csv 166395 bytes and new_jobs.csv 80 bytes: do not claim it currently has new matching jobs. Public source separate from paid Apify offering. No collector enabled. Primary README distinguishes append-only data/jobs.csv (every job ever seen, possibly closed) from overwritten new_jobs.csv (first seen in latest run, not newly published). Free feed covers configured Greenhouse, Lever and Ashby boards; broader ATS/Workday tools are separate paid products.",
+          "references": [
+            "https://github.com/fecklesspleb/ats-new-jobs-feed/blob/main/README.md",
+            "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md"
+          ],
+          "source_review_revision": "17ed15462c5df14a2d457ec55a959b109cf420dd",
+          "observed_at": null
+        }
+      ],
+      "runtime_check": {
+        "status": "not_run",
+        "scope": "Historical AIHawk source-review documentation and dataset-card observations imported from Workhunt 17ed15462c5df14a2d457ec55a959b109cf420dd. This public transfer performed no feed, ATS API, collector or application-route probe."
+      },
+      "eligibility": {
+        "work_path": "unverified_per_opportunity",
+        "note": "Require exact full-ad evidence matching the current private work_location_policy country and work path. Remote, publisher country and time zone alone are insufficient."
+      },
+      "data_rights": {
+        "upstream_statement": "MIT",
+        "review_status": "primary_documentation_and_data_file_listing_read_not_probed",
+        "review_note": "Dataset/repository license statement is not a grant over all original employer postings; inspect exact terms before any separately requested ingestion or redistribution.",
+        "references": [
+          "https://github.com/fecklesspleb/ats-new-jobs-feed/blob/main/README.md",
+          "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md"
+        ]
+      },
+      "limitations": [
+        "Public daily CSV exists; uid=ats:board:id, posted_at separate from first_seen. Current directory listed jobs.csv 166395 bytes and new_jobs.csv 80 bytes: do not claim it currently has new matching jobs. Public source separate from paid Apify offering. No collector enabled. Primary README distinguishes append-only data/jobs.csv (every job ever seen, possibly closed) from overwritten new_jobs.csv (first seen in latest run, not newly published). Free feed covers configured Greenhouse, Lever and Ashby boards; broader ATS/Workday tools are separate paid products.",
+        "Reference candidate only: no verified endpoint, enabled collector, exhaustive coverage or current qualifying opportunity is claimed.",
+        "Preserve original publication, update, first-seen, scraped, build and snapshot times separately; independently verify the exact employer event.",
+        "Read full requirements and exact route, verify the configured work-location eligibility and canonical history; source scores or metadata cannot satisfy these gates.",
+        "Use the active fixed search brief and saved source windows. Only independently evidenced exact opportunity membership can support a configured source-group exception; reference metadata never widens a window.",
+        "This employment discovery family is not a new paid-project marketplace; keep the separately requested client-project search."
+      ],
+      "references": [
+        "https://github.com/fecklesspleb/ats-new-jobs-feed/blob/main/README.md",
+        "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md"
+      ],
+      "guide": "AIHAWK_REFERENCE.md"
+    },
+    {
+      "id": "open_apply",
+      "name": "Open Apply jobs dataset",
+      "website": "https://huggingface.co/datasets/edwarddgao/open-apply-jobs",
+      "opportunity_kind": "employment_and_contract_discovery",
+      "discovery_method": "manual_public_search_and_specific_opportunity_review",
+      "priority": "conditional_manual_candidate",
+      "endpoints": [],
+      "documented_endpoint_candidates": [
+        {
+          "url": "https://huggingface.co/datasets/edwarddgao/open-apply-jobs/tree/main/data",
+          "format": "documented_dataset_or_feed_location",
+          "evidence_status": "upstream_documented_not_live_verified",
+          "source_url": "https://huggingface.co/datasets/edwarddgao/open-apply-jobs",
+          "implemented_in_workhunt": false
+        }
+      ],
+      "channel_roles": [
+        "job_discovery_dataset"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "manual_routes": [
+        {
+          "url": "https://huggingface.co/datasets/edwarddgao/open-apply-jobs",
+          "purpose": "Bounded discovery starting point only; follow a selected record to the full employer posting and exact application route during a separately authorized search.",
+          "access": "public_manual",
+          "automated": false,
+          "method": "public_page",
+          "evidence_status": "upstream_documented_not_live_verified"
+        }
+      ],
+      "lifecycle_state": "conditional",
+      "aliases": [
+        "open-apply"
+      ],
+      "source_relationships": [],
+      "evidence_status": "upstream_documented_not_live_verified",
+      "directory_provenance": {
+        "repository": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
+        "revision": "3cccf37c1a0567091d360b76e0c46366bc71e8e7",
+        "file": "docs/data-sources.md",
+        "source_url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md",
+        "upstream_source_id": "open-apply",
+        "contribution": "Source-reference candidate and workflow ideas only; no executable code, job data or employer rows imported.",
+        "credit": "Federico Elia / feder-cr and AIHawk contributors",
+        "license_declared": "MIT for AIHawk software; source dataset rights are separate",
+        "license_source": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/LICENSE",
+        "retained_notice": "upstream/aihawk/LICENSE",
+        "retained_additional_notice": "upstream/aihawk/NOTICE"
+      },
+      "research_evidence": [
+        {
+          "date": "2026-11-28",
+          "method": "primary_dataset_card_and_viewer_read_not_probed",
+          "observation": "Dataset card directly displays MIT tag; daily partitions and ATS native IDs apply_url. Dataset history includes older postings, so newest snapshot does not establish posting age.",
+          "references": [
+            "https://huggingface.co/datasets/edwarddgao/open-apply-jobs",
+            "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md"
+          ],
+          "source_review_revision": "17ed15462c5df14a2d457ec55a959b109cf420dd",
+          "observed_at": null
+        }
+      ],
+      "runtime_check": {
+        "status": "not_run",
+        "scope": "Historical AIHawk source-review documentation and dataset-card observations imported from Workhunt 17ed15462c5df14a2d457ec55a959b109cf420dd. This public transfer performed no feed, ATS API, collector or application-route probe."
+      },
+      "eligibility": {
+        "work_path": "unverified_per_opportunity",
+        "note": "Require exact full-ad evidence matching the current private work_location_policy country and work path. Remote, publisher country and time zone alone are insufficient."
+      },
+      "data_rights": {
+        "upstream_statement": "MIT",
+        "review_status": "primary_dataset_card_and_viewer_read_not_probed",
+        "review_note": "Dataset/repository license statement is not a grant over all original employer postings; inspect exact terms before any separately requested ingestion or redistribution.",
+        "references": [
+          "https://huggingface.co/datasets/edwarddgao/open-apply-jobs",
+          "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md"
+        ]
+      },
+      "limitations": [
+        "Dataset card directly displays MIT tag; daily partitions and ATS native IDs apply_url. Dataset history includes older postings, so newest snapshot does not establish posting age.",
+        "Reference candidate only: no verified endpoint, enabled collector, exhaustive coverage or current qualifying opportunity is claimed.",
+        "Preserve original publication, update, first-seen, scraped, build and snapshot times separately; independently verify the exact employer event.",
+        "Read full requirements and exact route, verify the configured work-location eligibility and canonical history; source scores or metadata cannot satisfy these gates.",
+        "Use the active fixed search brief and saved source windows. Only independently evidenced exact opportunity membership can support a configured source-group exception; reference metadata never widens a window.",
+        "This employment discovery family is not a new paid-project marketplace; keep the separately requested client-project search."
+      ],
+      "references": [
+        "https://huggingface.co/datasets/edwarddgao/open-apply-jobs",
+        "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/docs/data-sources.md"
+      ],
+      "guide": "AIHAWK_REFERENCE.md"
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn Jobs",
+      "website": "https://www.linkedin.com/jobs/",
+      "opportunity_kind": "employment_and_contracts",
+      "discovery_method": "manual_reference_candidate",
+      "priority": "manual_reference_channel",
+      "endpoints": [],
+      "channel_roles": [
+        "job_board"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "aliases": [
+        "LinkedIn"
+      ],
+      "source_relationships": [],
+      "source_group": "manual_opportunity_catalog",
+      "selected_for_search": true,
+      "lifecycle_state": "referenced_existing_channel",
+      "manual_routes": [
+        {
+          "url": "https://www.linkedin.com/jobs/",
+          "method": "public_page",
+          "purpose": "Referenced manual discovery route; current source access and exact opportunities unverified",
+          "access": "unverified",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "repo_reference_unverified"
+        }
+      ],
+      "evidence_status": "upstream_documented_not_live_verified",
+      "verification": {
+        "status": "repo_reference_unverified",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false,
+        "collector_health_updated": false
+      },
+      "upstream_provenance": {
+        "origin_id": "jobspy",
+        "repository": "https://github.com/speedyapply/JobSpy",
+        "revision": "c1be997b61d6acefec8328f5f56c968ceef7e28a",
+        "file": "jobspy/linkedin/__init__.py",
+        "source_url": "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/jobspy/linkedin/__init__.py",
+        "reviewed_on": "2026-11-28",
+        "contribution": "Provider/source semantics reviewed statically; transport code and execution claims not imported or reproduced"
+      },
+      "evidence": {
+        "date": "2026-11-28",
+        "method": "pinned_repository_static_review",
+        "references": [
+          "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/README.md",
+          "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/jobspy/linkedin/__init__.py"
+        ],
+        "observation": "The original pinned repository review documented this route and data semantics. It did not verify a job-site page, source API/feed or exact opportunity; this public transfer does not repeat a live check.",
+        "source_review_revision": "e8d14aa9baa9d242670672bf50973854514c9abf",
+        "observed_at": null
+      },
+      "runtime_check": {
+        "status": "not_run",
+        "scope": "Historical JobSpy static source review imported from Workhunt e8d14aa9baa9d242670672bf50973854514c9abf. This public transfer adds no execution, installation, job-site search, source API/feed probe, proxy use, job-platform sign-in or submission."
+      },
+      "limitations": [
+        "Formalizes an existing Workhunt manual channel; it is not a new independent board or job stream.",
+        "The pinned JobSpy provider ignores is_remote and job_type filters and infers remote output from title/location keywords.",
+        "Optional detail fetching can leave descriptions absent; date-only card output and returned URLs do not verify freshness or form availability.",
+        "Pinned repository/code review only; no current board access, terms, exact vacancy, candidate work-location eligibility, freshness or form was verified.",
+        "No JobSpy library, CLI, MCP, adapter, collector, account or schedule is installed or enabled; endpoints remain empty.",
+        "Remote, contract, easy-apply and direct-URL fields are discovery metadata, not Workhunt qualification or verified proposal/form capabilities.",
+        "Use the active fixed search brief and saved source windows. Only independently evidenced exact opportunity membership can support a configured source-group exception; reference metadata never widens a window.",
+        "Assess the full requirements, source event/date precision, exact employer/requisition, configured country and work path and canonical history independently."
+      ],
+      "references": [
+        "https://www.linkedin.com/jobs/",
+        "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/README.md",
+        "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/jobspy/linkedin/__init__.py"
+      ],
+      "guide": "JOBSPY_REFERENCE.md",
+      "review_reason": "Source reference only; every exact opportunity retains the existing independent qualification gates",
+      "selection_note": "Manual source-selection guidance only; current access remains unverified and enabled reference routes do not authorize execution."
+    },
+    {
+      "id": "indeed",
+      "name": "Indeed",
+      "website": "https://il.indeed.com/",
+      "opportunity_kind": "employment_and_contracts",
+      "discovery_method": "manual_reference_candidate",
+      "priority": "manual_reference_channel",
+      "endpoints": [],
+      "channel_roles": [
+        "job_board"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "aliases": [
+        "Indeed Israel"
+      ],
+      "source_relationships": [],
+      "source_group": "manual_opportunity_catalog",
+      "selected_for_search": true,
+      "lifecycle_state": "referenced_existing_channel",
+      "manual_routes": [
+        {
+          "url": "https://il.indeed.com/",
+          "method": "public_page",
+          "purpose": "Historical Israel-site discovery reference. Recommend this scoped route only when explicit private eligible_countries includes IL; source access and exact opportunities remain unverified.",
+          "access": "unverified",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "repo_reference_unverified",
+          "applicability": {
+            "eligible_countries_any": [
+              "IL"
+            ]
+          }
+        }
+      ],
+      "evidence_status": "upstream_documented_not_live_verified",
+      "verification": {
+        "status": "repo_reference_unverified",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false,
+        "collector_health_updated": false
+      },
+      "upstream_provenance": {
+        "origin_id": "jobspy",
+        "repository": "https://github.com/speedyapply/JobSpy",
+        "revision": "c1be997b61d6acefec8328f5f56c968ceef7e28a",
+        "file": "jobspy/indeed/__init__.py",
+        "source_url": "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/jobspy/indeed/__init__.py",
+        "reviewed_on": "2026-11-28",
+        "contribution": "Provider/source semantics reviewed statically; transport code and execution claims not imported or reproduced"
+      },
+      "evidence": {
+        "date": "2026-11-28",
+        "method": "pinned_repository_static_review",
+        "references": [
+          "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/README.md",
+          "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/jobspy/indeed/__init__.py"
+        ],
+        "observation": "The original pinned repository review documented this route and data semantics. It did not verify a job-site page, source API/feed or exact opportunity; this public transfer does not repeat a live check.",
+        "source_review_revision": "e8d14aa9baa9d242670672bf50973854514c9abf",
+        "observed_at": null
+      },
+      "runtime_check": {
+        "status": "not_run",
+        "scope": "Historical JobSpy static source review imported from Workhunt e8d14aa9baa9d242670672bf50973854514c9abf. This public transfer adds no execution, installation, job-site search, source API/feed probe, proxy use, job-platform sign-in or submission."
+      },
+      "limitations": [
+        "Formalizes an existing Workhunt manual channel; Israel country/locale routing is documented in pinned JobSpy code, not exercised here.",
+        "The dateOnIndeed filter/output denotes board addition and loses time precision; do not call it employer publication or a genuine refresh without evidence.",
+        "Salary estimates may serialize as salary_source=direct_data in this version; preserve actual pay evidence, currency/period and uncertainty.",
+        "Search terms can match description text as well as titles; the one-country site and exact location must remain distinct from Israel work eligibility.",
+        "Pinned repository/code review only; no current board access, terms, exact vacancy, candidate work-location eligibility, freshness or form was verified.",
+        "No JobSpy library, CLI, MCP, adapter, collector, account or schedule is installed or enabled; endpoints remain empty.",
+        "Remote, contract, easy-apply and direct-URL fields are discovery metadata, not Workhunt qualification or verified proposal/form capabilities.",
+        "Use the active fixed search brief and saved source windows. Only independently evidenced exact opportunity membership can support a configured source-group exception; reference metadata never widens a window.",
+        "Assess the full requirements, source event/date precision, exact employer/requisition, configured country and work path and canonical history independently."
+      ],
+      "references": [
+        "https://il.indeed.com/",
+        "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/README.md",
+        "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/jobspy/indeed/__init__.py"
+      ],
+      "guide": "JOBSPY_REFERENCE.md",
+      "review_reason": "Source reference only; every exact opportunity retains the existing independent qualification gates",
+      "selection_note": "Manual source-selection metadata only. The retained il.indeed.com route requires explicit matching country preferences through the existing applicability check; no candidate country is inferred or enabled."
+    },
+    {
+      "id": "glassdoor",
+      "name": "Glassdoor",
+      "website": "https://www.glassdoor.com/",
+      "opportunity_kind": "employment_and_contracts",
+      "discovery_method": "manual_reference_candidate",
+      "priority": "conditional_manual_channel",
+      "endpoints": [],
+      "channel_roles": [
+        "job_board"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "aliases": [
+        "Glassdoor Jobs"
+      ],
+      "source_relationships": [],
+      "source_group": "manual_opportunity_catalog",
+      "selected_for_search": true,
+      "lifecycle_state": "conditional",
+      "manual_routes": [
+        {
+          "url": "https://www.glassdoor.com/",
+          "method": "public_page",
+          "purpose": "Referenced manual discovery route; current source access and exact opportunities unverified",
+          "access": "unverified",
+          "automated": false,
+          "enabled": true,
+          "verification_status": "repo_reference_unverified"
+        }
+      ],
+      "evidence_status": "upstream_documented_not_live_verified",
+      "verification": {
+        "status": "repo_reference_unverified",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false,
+        "collector_health_updated": false
+      },
+      "upstream_provenance": {
+        "origin_id": "jobspy",
+        "repository": "https://github.com/speedyapply/JobSpy",
+        "revision": "c1be997b61d6acefec8328f5f56c968ceef7e28a",
+        "file": "jobspy/glassdoor/__init__.py",
+        "source_url": "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/jobspy/glassdoor/__init__.py",
+        "reviewed_on": "2026-11-28",
+        "contribution": "Provider/source semantics reviewed statically; transport code and execution claims not imported or reproduced"
+      },
+      "evidence": {
+        "date": "2026-11-28",
+        "method": "pinned_repository_static_review",
+        "references": [
+          "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/README.md",
+          "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/jobspy/glassdoor/__init__.py"
+        ],
+        "observation": "The original pinned repository review documented this route and data semantics. It did not verify a job-site page, source API/feed or exact opportunity; this public transfer does not repeat a live check.",
+        "source_review_revision": "e8d14aa9baa9d242670672bf50973854514c9abf",
+        "observed_at": null
+      },
+      "runtime_check": {
+        "status": "not_run",
+        "scope": "Historical JobSpy static source review imported from Workhunt e8d14aa9baa9d242670672bf50973854514c9abf. This public transfer adds no execution, installation, job-site search, source API/feed probe, proxy use, job-platform sign-in or submission."
+      },
+      "limitations": [
+        "Formalizes an existing Workhunt manual mention; a supported-domain worldwide location query is only a documented possibility.",
+        "Pinned JobSpy skips country_indeed=israel; Israel location on another supported site is separate and untested, not proof the board has no Israel jobs.",
+        "Hours filters are rounded up to days and returned dates are derived from whole-day age; full descriptions and exact place resolution require separate review.",
+        "Pinned repository/code review only; no current board access, terms, exact vacancy, candidate work-location eligibility, freshness or form was verified.",
+        "No JobSpy library, CLI, MCP, adapter, collector, account or schedule is installed or enabled; endpoints remain empty.",
+        "Remote, contract, easy-apply and direct-URL fields are discovery metadata, not Workhunt qualification or verified proposal/form capabilities.",
+        "Use the active fixed search brief and saved source windows. Only independently evidenced exact opportunity membership can support a configured source-group exception; reference metadata never widens a window.",
+        "Assess the full requirements, source event/date precision, exact employer/requisition, configured country and work path and canonical history independently."
+      ],
+      "references": [
+        "https://www.glassdoor.com/",
+        "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/README.md",
+        "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/jobspy/glassdoor/__init__.py"
+      ],
+      "guide": "JOBSPY_REFERENCE.md",
+      "review_reason": "Source reference only; every exact opportunity retains the existing independent qualification gates",
+      "selection_note": "Manual source-selection guidance only; current access remains unverified and enabled reference routes do not authorize execution."
+    },
+    {
+      "id": "bayt",
+      "name": "Bayt",
+      "website": "https://www.bayt.com/en/",
+      "opportunity_kind": "employment_and_contracts",
+      "discovery_method": "manual_reference_candidate",
+      "priority": "documented_candidate",
+      "endpoints": [],
+      "channel_roles": [
+        "job_board"
+      ],
+      "response_modes": [
+        "vacancy_application"
+      ],
+      "aliases": [
+        "Bayt.com"
+      ],
+      "source_relationships": [],
+      "source_group": "manual_opportunity_catalog",
+      "selected_for_search": false,
+      "lifecycle_state": "documented_candidate",
+      "manual_routes": [
+        {
+          "url": "https://www.bayt.com/en/",
+          "method": "public_page",
+          "purpose": "Referenced manual discovery route; current source access and exact opportunities unverified",
+          "access": "unverified",
+          "automated": false,
+          "enabled": false,
+          "verification_status": "repo_reference_unverified"
+        }
+      ],
+      "evidence_status": "upstream_documented_not_live_verified",
+      "verification": {
+        "status": "repo_reference_unverified",
+        "checked_on": "2026-11-28",
+        "checked_at": null,
+        "board_availability": "unverified",
+        "vacancy_or_form_verified": false,
+        "collector_health_updated": false
+      },
+      "upstream_provenance": {
+        "origin_id": "jobspy",
+        "repository": "https://github.com/speedyapply/JobSpy",
+        "revision": "c1be997b61d6acefec8328f5f56c968ceef7e28a",
+        "file": "jobspy/bayt/__init__.py",
+        "source_url": "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/jobspy/bayt/__init__.py",
+        "reviewed_on": "2026-11-28",
+        "contribution": "Provider/source semantics reviewed statically; transport code and execution claims not imported or reproduced"
+      },
+      "evidence": {
+        "date": "2026-11-28",
+        "method": "pinned_repository_static_review",
+        "references": [
+          "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/README.md",
+          "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/jobspy/bayt/__init__.py"
+        ],
+        "observation": "The original pinned repository review documented this route and data semantics. It did not verify a job-site page, source API/feed or exact opportunity; this public transfer does not repeat a live check.",
+        "source_review_revision": "e8d14aa9baa9d242670672bf50973854514c9abf",
+        "observed_at": null
+      },
+      "runtime_check": {
+        "status": "not_run",
+        "scope": "Historical JobSpy static source review imported from Workhunt e8d14aa9baa9d242670672bf50973854514c9abf. This public transfer adds no execution, installation, job-site search, source API/feed probe, proxy use, job-platform sign-in or submission."
+      },
+      "limitations": [
+        "Conditional/deferred Middle East and India-oriented discovery reference; no exact opportunity path for the configured country is established.",
+        "Unmatched location may broaden city to country to all countries with warnings; preserve requested and effective geography.",
+        "Missing active-date timestamps may pass cutoff filters; last-modification intervals and active-date fields are not automatically publication or genuine refresh.",
+        "The remote flag can be inferred from filtering and hybrid subtraction; it is not independent candidate work-location eligibility evidence.",
+        "Pinned repository/code review only; no current board access, terms, exact vacancy, candidate work-location eligibility, freshness or form was verified.",
+        "No JobSpy library, CLI, MCP, adapter, collector, account or schedule is installed or enabled; endpoints remain empty.",
+        "Remote, contract, easy-apply and direct-URL fields are discovery metadata, not Workhunt qualification or verified proposal/form capabilities.",
+        "Use the active fixed search brief and saved source windows. Only independently evidenced exact opportunity membership can support a configured source-group exception; reference metadata never widens a window.",
+        "Assess the full requirements, source event/date precision, exact employer/requisition, configured country and work path and canonical history independently."
+      ],
+      "references": [
+        "https://www.bayt.com/en/",
+        "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/README.md",
+        "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/jobspy/bayt/__init__.py"
+      ],
+      "guide": "JOBSPY_REFERENCE.md",
+      "review_reason": "Source reference only; every exact opportunity retains the existing independent qualification gates",
+      "selection_note": "Deferred by source-selection guidance. selected_for_search is metadata, not a resolver filter: this candidate remains visible in offline inventory; all enabled:false routes are omitted from fallback suggestions."
     }
   ],
   "manual_route_guide": "MANUAL_DISCOVERY.md",
@@ -2363,6 +3318,71 @@
       "reviewed_on": "2026-11-28",
       "guide": "CAREER_REPOSITORY_ADAPTATION.md",
       "license_source": "https://github.com/ai-job-search-dev/community-portals/blob/24c17637c9cd226ae9df512a2f3dd352d359c8cc/LICENSE"
+    },
+    {
+      "id": "aihawk",
+      "repository": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
+      "revision": "3cccf37c1a0567091d360b76e0c46366bc71e8e7",
+      "license_declared": "MIT for upstream software; job datasets and employer postings retain separate rights",
+      "credit": "Federico Elia / feder-cr and AIHawk contributors",
+      "license_path": "upstream/aihawk/LICENSE",
+      "additional_notice_path": "upstream/aihawk/NOTICE",
+      "license_source": "https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/3cccf37c1a0567091d360b76e0c46366bc71e8e7/LICENSE",
+      "reviewed_on": "2026-11-28",
+      "reviewed_paths": [
+        "docs/data-sources.md",
+        "pipeline/build.py",
+        "src/aihawk/profile.py",
+        "src/aihawk/store.py",
+        "docs/plugins.md",
+        "src/aihawk/plugins.py",
+        "src/aihawk/liveness.py",
+        "src/aihawk/key.sql",
+        "src/aihawk/scoring.py",
+        "src/aihawk/apply.py"
+      ],
+      "review_origin": "Historical source review recorded in Workhunt 17ed15462c5df14a2d457ec55a959b109cf420dd; not a live recheck by this public transfer.",
+      "contribution": "Six manual discovery families, source inventory and evidence/provenance guidance; no executable code, job dataset, employer rows or candidate defaults imported",
+      "guide": "AIHAWK_REFERENCE.md"
+    },
+    {
+      "id": "jobspy",
+      "repository": "https://github.com/speedyapply/JobSpy",
+      "revision": "c1be997b61d6acefec8328f5f56c968ceef7e28a",
+      "license_declared": "MIT",
+      "credit": "Cullen Watson",
+      "license_path": "upstream/jobspy/LICENSE",
+      "license_source": "https://github.com/speedyapply/JobSpy/blob/c1be997b61d6acefec8328f5f56c968ceef7e28a/LICENSE",
+      "reviewed_on": "2026-11-28",
+      "reviewed_paths": [
+        "README.md",
+        "LICENSE",
+        "jobspy/__init__.py",
+        "jobspy/model.py",
+        "jobspy/records.py",
+        "jobspy/cli.py",
+        "jobspy/mcp.py",
+        "jobspy/indeed/__init__.py",
+        "jobspy/indeed/constant.py",
+        "jobspy/indeed/util.py",
+        "jobspy/linkedin/__init__.py",
+        "jobspy/linkedin/util.py",
+        "jobspy/glassdoor/__init__.py",
+        "jobspy/glassdoor/constant.py",
+        "jobspy/bayt/__init__.py",
+        "jobspy/seek/__init__.py",
+        "jobspy/seek/constant.py",
+        "jobspy/ziprecruiter/__init__.py",
+        "jobspy/ziprecruiter/util.py",
+        "jobspy/naukri/__init__.py",
+        "jobspy/hellowork/__init__.py",
+        "jobspy/bdjobs/__init__.py",
+        "jobspy/google/__init__.py",
+        "jobspy/util.py"
+      ],
+      "contribution": "Three existing manual-channel mentions formalized plus deferred Bayt; source-aware query/export/quality methods adapted to existing skills, no executable code or job data imported",
+      "guide": "JOBSPY_REFERENCE.md",
+      "review_origin": "Historical source review recorded in Workhunt e8d14aa9baa9d242670672bf50973854514c9abf; not a live recheck by this public transfer."
     }
   ],
   "repository_transfer_provenance": [
@@ -2381,6 +3401,34 @@
       "observations_origin": "Imported historical source-review evidence dated 2026-11-28. Parent/worker actor labels and the Working Nomads scope incident refer to the original source review, not this public transfer. Missing exact observation times remain null.",
       "public_transfer_live_reverification_performed": false,
       "policy_adaptation": "Public profiles remain empty. Apply configured capabilities and current private work_location_policy independently of saved freshness; imported source metadata does not override those contracts."
+    },
+    {
+      "source_repository": "https://github.com/lubochka/workhunt",
+      "source_revision": "17ed15462c5df14a2d457ec55a959b109cf420dd",
+      "source_ids": [
+        "stapply",
+        "argus",
+        "scholarweave",
+        "conorscode",
+        "ats_new_jobs_feed",
+        "open_apply"
+      ],
+      "observations_origin": "Imported historical AIHawk repository documentation, source-page and dataset-card observations from the source review dated 2026-11-28. Missing exact observation times remain null.",
+      "public_transfer_live_reverification_performed": false,
+      "policy_adaptation": "Candidate roles, capabilities, languages, country/work path and source windows come from explicit private configuration and the active fixed brief. No profile source or collector is enabled."
+    },
+    {
+      "source_repository": "https://github.com/lubochka/workhunt",
+      "source_revision": "e8d14aa9baa9d242670672bf50973854514c9abf",
+      "source_ids": [
+        "linkedin",
+        "indeed",
+        "glassdoor",
+        "bayt"
+      ],
+      "observations_origin": "Imported historical JobSpy static repository/provider observations from the source review dated 2026-11-28. Missing exact observation times remain null.",
+      "public_transfer_live_reverification_performed": false,
+      "policy_adaptation": "Candidate roles, capabilities, languages, country/work path and source windows come from explicit private configuration and the active fixed brief. No profile source or collector is enabled."
     }
   ]
 }

@@ -14,6 +14,10 @@ An exact linked `proposal_observed` form may supply work-eligibility evidence on
 
 Distinguish a technically inaccessible page from employer-confirmed closure. A timeout, non-200 response, shell or generic redirect remains unverified; an exact vacancy tombstone needs its identity and wording recorded. HTTP 200 alone does not prove a live vacancy or specific form. Never copy a link-checker default that labels ambiguous responses alive. Record uncertainty precisely; do not bypass access controls or guess credentials.
 
+Read [dated ATS observation notes](references/ats-observation-notes.md) when the destination uses Lever, Ashby, Greenhouse, Workday or iCIMS. Use current identity and page evidence; host hints, HTTP success and not-closed fallbacks do not verify a route. Upload/Submit controls may have external effects; do not operate them for inspection.
+
+For supplied scraped rows, read [scraped-result review](../workhunt-find-job-leads/references/scraped-result-review.md). `job_url_direct`, easy-apply flags, extracted emails and stored MCP details are discovery references, never an inspected exact form or permission to send. Preserve listing/employer/requisition identity and observe the real destination only within current task scope.
+
 ## Workspace resolution
 
 Run this skill's `scripts/resolve_workspace.py [--workspace PATH]` when the workspace is uncertain. Precedence is explicit path, current checkout, then private `workspace.local.json` fallback; `workspace.json` is an unbound portable descriptor. Shared references under `references/workspace/` point to exact files in that resolved workspace; private records and CVs are never bundled. Keep automatic skill selection enabled.

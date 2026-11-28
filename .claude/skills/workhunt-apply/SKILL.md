@@ -15,6 +15,8 @@ Consult a separately requested [skill-gap plan](../workhunt-plan-skill-gaps/SKIL
 
 Read [evidence and answer review](references/evidence-and-answer-review.md) for requirement-to-source support, ordered screening answers, actual field limits, truthful project ownership and a bounded proposed first deliverable. Review supported technical terms and original wording without inventing claims or commitments. For separately requested interview work use [interview preparation](../workhunt-cv/references/interview-and-skill-gaps.md); learning/proof requests retain the existing gap skill. These references create no submission, follow-up or learning event.
 
+Read [answer provenance and outcome evidence](references/answer-provenance.md) for observed screening questions and uncertain submission results. Use the optional private worksheet without adding runtime status values. Preserve confirmed facts across CV refreshes; a possible send without a reliable receipt blocks automatic retry and remains uncertain.
+
 ## Workspace resolution
 
 Run this skill's `scripts/resolve_workspace.py [--workspace PATH]` when the workspace is uncertain. Precedence is explicit path, current checkout, then private `workspace.local.json` fallback; `workspace.json` is an unbound portable descriptor. Shared references under `references/workspace/` point to exact files in that resolved workspace; private records and CVs are never bundled. Keep automatic skill selection enabled.

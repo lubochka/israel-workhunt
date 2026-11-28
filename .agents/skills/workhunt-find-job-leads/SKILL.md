@@ -1,6 +1,6 @@
 ---
 name: workhunt-find-job-leads
-description: Find candidate employment leads for configured roles and capabilities; discovery is not verified qualification.
+description: Find candidate employment leads for configured roles and capabilities, or review supplied scraped job-result exports when requested; discovery is not verified qualification.
 ---
 
 # Find employment leads
@@ -10,7 +10,7 @@ Read the private profile/evidence ledger and `docs/skills/WORKHUNT_CONTEXT.md` i
 
 Read [workflow](references/workflow.md) for this task, then use [record](assets/record.md) for the requested local output. Keep completed records in `.workhunt/`. Do not count this template as a completed check.
 
-Read [manual discovery](references/MANUAL_DISCOVERY.md) and the 39 effective discovery sources: the 37-entry base preserves all previous 28 IDs and evidence and the seven Career Ops candidates, and adds Freehire/SOLID.Jobs; Workable public board and Drushim-Avodot remain two unverified manual employment-board supplements. Select routes using current candidate settings and the active request. Offline `discovery_routes.py` resolves aliases for source planning only; it neither fetches nor updates health. Generic intake does not count as an opportunity; exact agency vacancy screening remains eligible for the normal checks. A reviewed or attached request template does not invoke a search.
+Read [manual discovery](references/MANUAL_DISCOVERY.md) and the 49 effective discovery sources: the 47-entry base preserves all previous 37 identities and evidence and adds six AIHawk families plus four JobSpy-derived channel references; Workable public board and Drushim-Avodot remain two unverified manual employment-board supplements. Select routes using current candidate settings and the active request. Offline `discovery_routes.py` resolves aliases for source planning only; it neither fetches nor updates health. Generic intake does not count as an opportunity; exact agency vacancy screening remains eligible for the normal checks. A reviewed or attached request template does not invoke a search.
 
 Prefer documented working URL/method pairs before known failing defaults; preserve functional queries and redirects, bounded readiness and per-employer evidence. Continue actual partial-list pagination and stop completed scopes or exhausted pairs. Read the manual guide for historical recovery limits. Exact identified project invitations may undergo normal qualification; generic intake cannot. Keep HN item identity separate from normalized, explicitly evidenced employer requisition aliases.
 
@@ -21,6 +21,10 @@ Read [Jobsworm discovery guidance](references/JOBSWORM_REFERENCE.md) for Workabl
 Consult [Career Ops source candidates](references/CAREER_OPS_REFERENCE.md) and the [remote guide](references/REMOTE_JOB_FEEDS.md) for seven additional documented boards with unverified access and endpoint candidates. Retain official employer careers pointers only with observed ownership, ATS, region and tenant evidence; deduplicate against existing employers and preserve moved/retired history. Board pointers and capped feeds do not establish jobs or complete coverage. Use [import job alerts](../workhunt-import-job-alerts/SKILL.md) for requested pasted/file intake; intake alone does not start a search or verify listings.
 
 Read [remote-source instructions](references/remote-sources.md) for separately dated follow-up observations on four existing Career Ops boards and Freehire/SOLID.Jobs handling. Follow observed exact employer/job links; retain country, working-language, paid-access and coverage limits without guessing ATS tenants or activating feeds. The historical 2026-11-28 c1cab1 observations verify no current opportunity and do not replace the original documentation-only evidence.
+
+For dataset or change-feed discovery, read [AIHawk source candidates and limits](references/workspace/sources/AIHAWK_REFERENCE.md.md) and [candidate-supported query variants](references/queries.md). Its six source families are references; preserve native identity and date kind, follow each selected lead to the employer and deduplicate mirrors against history. The 37-entry upstream inventory is not 37 new or independent sources.
+
+For explicitly requested review of supplied JobSpy or comparable exports, follow [scraped-result review](references/scraped-result-review.md) and [provider/source semantics](references/workspace/sources/JOBSPY_REFERENCE.md.md). Preserve input scope, requested versus effective filters, missing details and supplied diagnostics. Review alone performs no acquisition, automatic import, canonical write or wider search. During a separately authorized search/import, use the existing private record contract; a supplied-export review alone remains unpersisted in canonical history. Hand unresolved checks to the existing skills only within the current task.
 
 ## Workspace resolution
 

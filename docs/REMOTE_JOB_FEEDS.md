@@ -1,6 +1,6 @@
 # Remote job and contract sources
 
-Read the authoritative [37-source base catalog](../sources/opportunity-sources.json). These are dated reference notes, not active collectors or fresh provider verification. Source selection follows explicit private preferences.
+Read the authoritative [47-source base catalog](../sources/opportunity-sources.json). These are dated reference notes, not active collectors or fresh provider verification. Source selection follows explicit private preferences.
 
 ## Himalayas (`himalayas`)
 
@@ -69,3 +69,9 @@ Apply the saved brief and shared freshness contract, including manual-context an
 ## Later source and method review
 
 The [AI Job Search follow-up](../sources/CAREER_REPOSITORY_ADAPTATION.md) adds Freehire and conditional SOLID.Jobs and retains bounded source-review observations for NoDesk, Jobspresso, Working Nomads and 4dayweek.io. Exact times remain unknown; this public transfer did not repeat the visits. Freehire remains documentation-only with disabled manual routes. Source-selection metadata does not enable a collector or an empty profile. Exact working-language, country/work-path, saved-date, history and response-route checks remain required.
+
+## AIHawk and JobSpy reference additions
+
+The [AIHawk guide](../sources/AIHAWK_REFERENCE.md) documents six manual dataset/feed families and 37 upstream entries with selection dispositions. Stapply, Argus, Scholarweave, Open Apply, ConorsCode and ATS new jobs feed remain discovery candidates; aggregate mirrors and Jobicy's alternate path do not create independent source or opportunity counts. The [JobSpy guide](../sources/JOBSPY_REFERENCE.md) adds channel references for LinkedIn, Indeed and Glassdoor, with Bayt deferred. JobSpy's library and regional reference-only providers are not new collectors or selected lanes.
+
+Apply configured country/work-path and engagement criteria to each full advertisement. Supplied rows, snapshots and metadata-only feeds need original listing, date-kind, identity, history and response-route checks within saved bounds. Imported review observations are historical and attributed; this public transfer did not probe feeds, ATS APIs or application forms. No scraper, account, paid access or application automation is enabled.

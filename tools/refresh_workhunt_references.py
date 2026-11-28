@@ -38,7 +38,18 @@ def plan(root=ROOT):
         "ai-job-search-license.txt": "sources/upstream/ai-job-search/LICENSE",
         "community-portals-license.txt": "sources/upstream/community-portals/LICENSE",
     })
-    method_origins = ("career-ops", "ai-job-search", "community-portals")
+    added_references = {
+        "AIHAWK_REFERENCE.md": "sources/AIHAWK_REFERENCE.md",
+        "JOBSPY_REFERENCE.md": "sources/JOBSPY_REFERENCE.md",
+        "aihawk-license.txt": "sources/upstream/aihawk/LICENSE",
+        "aihawk-notice.txt": "sources/upstream/aihawk/NOTICE",
+        "aihawk-source-inventory.json": "sources/upstream/aihawk/source-inventory.json",
+        "jobspy-license.txt": "sources/upstream/jobspy/LICENSE",
+    }
+    authorities.update(added_references)
+    added_targets = {(root / source).resolve(): dest for dest, source in added_references.items()}
+    authority_targets = {(root / source).resolve(): dest for dest, source in authorities.items()}
+    method_origins = ("career-ops", "ai-job-search", "community-portals", "aihawk", "jobspy")
     for package in packages(root):
         for dest, source in authorities.items():
             text = (root / source).read_text(encoding="utf-8")
@@ -86,7 +97,15 @@ def plan(root=ROOT):
                     provenance = item.get("directory_provenance", {})
                     if provenance.get("retained_notice") == "upstream/career-ops/LICENSE":
                         provenance["retained_notice"] = "career-ops-license.txt"
+                    if provenance.get("retained_notice") == "upstream/aihawk/LICENSE":
+                        provenance["retained_notice"] = "aihawk-license.txt"
+                    if provenance.get("retained_additional_notice") == "upstream/aihawk/NOTICE":
+                        provenance["retained_additional_notice"] = "aihawk-notice.txt"
+                    if provenance.get("retained_notice") == "upstream/jobspy/LICENSE":
+                        provenance["retained_notice"] = "jobspy-license.txt"
                 for provenance in catalog.get("repository_adaptation_provenance", []):
+                    if provenance.get("additional_notice_path") == "upstream/aihawk/NOTICE":
+                        provenance["additional_notice_path"] = "aihawk-notice.txt"
                     for origin in method_origins:
                         if provenance.get("license_path") == "upstream/" + origin + "/LICENSE":
                             provenance["license_path"] = origin + "-license.txt"
@@ -105,6 +124,25 @@ def plan(root=ROOT):
                     target = root / "docs/skills" / name / "SKILL.md"
                     relative = os.path.relpath(target, package / "references").replace("\\", "/")
                     text = text.replace(f"(../docs/skills/{name}/SKILL.md)", f"({relative})")
+            if dest == "aihawk-source-inventory.json":
+                text = text.replace('"../../AIHAWK_REFERENCE.md"', '"AIHAWK_REFERENCE.md"')
+            if dest.endswith(".md"):
+                def rewrite_added_reference(match):
+                    target, separator, fragment = match[1].partition("#")
+                    if not target or "://" in target:
+                        return match[0]
+                    resolved = ((root / source).parent / target).resolve()
+                    mapped = added_targets.get(resolved)
+                    if dest in {"AIHAWK_REFERENCE.md", "JOBSPY_REFERENCE.md"}:
+                        mapped = authority_targets.get(resolved, mapped)
+                        if mapped is None and resolved.is_relative_to(root.resolve()):
+                            mapped = os.path.relpath(resolved, package / "references").replace("\\", "/")
+                    if mapped is None and resolved.is_file() and any(resolved.is_relative_to((root / base).resolve()) for base in ("docs/skills", "skills")):
+                        mapped = os.path.relpath(resolved, package / "references").replace("\\", "/")
+                    if mapped is None:
+                        return match[0]
+                    return "](" + mapped + separator + fragment + ")"
+                text = re.sub(r"\]\(([^)]+)\)", rewrite_added_reference, text)
             updates[package / "references" / dest] = text.encode("utf-8")
         if package.name == "workhunt-search":
             updates[package / "assets/profile.example.json"] = (root / "templates/profile.template.json").read_bytes()

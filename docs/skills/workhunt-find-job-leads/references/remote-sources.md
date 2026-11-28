@@ -20,7 +20,7 @@ Hacker News remains the existing `hn` identity. The four overlapping boards are 
 
 ## Community-portal additions
 
-The follow-up adds only Freehire and SOLID.Jobs. Together with the retained records, the base catalog has 37 identities; the two existing manual supplements make 39. These counts describe references, not verified routes or coverage.
+The follow-up added only Freehire and SOLID.Jobs. That historical snapshot had 37 base identities plus two manual supplements, 39 total. These counts describe references, not verified routes or coverage; the current inventory also includes the AIHawk and JobSpy additions below.
 
 | Source and registry ID | Handling |
 | --- | --- |
@@ -30,3 +30,15 @@ The follow-up adds only Freehire and SOLID.Jobs. Together with the retained reco
 Follow observed original employer/requisition links; never guess ATS tenants. Retain aliases for opportunity deduplication. Working, advertisement and application languages are separate facts. Apply the saved source-specific windows only when both run type and execution context are manual and exact source-membership evidence supports them; collector/notification/assessment/fixture contexts remain exactly 24 hours. These added source identities grant no freshness exception.
 
 Route supplied pasted/file alerts to [alert intake](../../workhunt-import-job-alerts/SKILL.md), where receipt time remains discovery and no live verification follows automatically. Route an exact paid buyer brief to [project discovery](../../workhunt-find-freelance-projects/SKILL.md) only when that track and configured project policy apply. A contract tag alone is insufficient.
+
+## AIHawk-derived source candidates
+
+Read [AIHawk source provenance and its six-family table](../../../../sources/AIHAWK_REFERENCE.md) for Stapply (`stapply`), Argus (`argus`), Scholarweave (`scholarweave`), Open Apply (`open_apply`), ConorsCode (`conorscode`) and ATS new jobs feed (`ats_new_jobs_feed`). These are repository/dataset references, not current feed, vacancy or route verification. No collector is added.
+
+Use selected public views or supplied source records only within the current task. Retain source/ATS/native identity and read the employer's full description. New partitions, first-seen/change-feed dates, accumulated files, source scores and remote labels cannot establish freshness, closure, fit or the configured country/work path. The aggregate index, Jobicy alternate path and overlapping forks do not increase independent source or opportunity counts. Preserve the active saved bounds and exact source-membership rules; these identities grant no freshness exception.
+
+## JobSpy-derived manual channel references
+
+Read [JobSpy provenance and regional mapping](../../../../sources/JOBSPY_REFERENCE.md). LinkedIn, Indeed and Glassdoor formalize prior manual mentions; Bayt is a deferred conditional candidate. All four have repository-only evidence, empty endpoints and no current board/form or collector verification. Other regional providers and unavailable Google remain reference-only; a shared library does not create independent source coverage.
+
+For explicitly requested supplied exports, use [scraped-result review](scraped-result-review.md), preserving effective geography, missing details, diagnostics and date meaning. The current catalog has 47 base identities plus two manual supplements, 49 total. Historical counts above describe their dated integrations. The active brief controls applicable fixed windows without enabling deferred routes.

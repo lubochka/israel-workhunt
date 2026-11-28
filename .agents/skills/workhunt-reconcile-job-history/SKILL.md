@@ -14,6 +14,8 @@ Source-planning aliases and ownership relationships never merge opportunity iden
 
 Compare alternate boards, alerts, direct-client pages and supplier posts. A changed URL, title spelling, ATS ID or repost date does not automatically create a new opportunity or clear applied, suppressed or presented history. Use employer, normalized role, location, description and exact IDs together; boilerplate excerpt hashes alone are insufficient. Historical employer aliases from a source seed are identity clues, not authority to merge distinct requisitions. Retain the original attribution URL separately from a normalized comparison key.
 
+For aggregated employment feeds, read [identity and mirror cautions](references/project-identity.md#aggregated-employment-records). Preserve ATS/tenant/native IDs, functional parameters and all original discovery references; neither a new dataset row nor a supplier repost resets history.
+
 ## Workspace resolution
 
 Run this skill's `scripts/resolve_workspace.py [--workspace PATH]` when the workspace is uncertain. Precedence is explicit path, current checkout, then private `workspace.local.json` fallback; `workspace.json` is an unbound portable descriptor. Shared references under `references/workspace/` point to exact files in that resolved workspace; private records and CVs are never bundled. Keep automatic skill selection enabled.

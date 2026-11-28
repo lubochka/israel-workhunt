@@ -82,3 +82,15 @@ Career Ops' `employers/` registry is separately CC BY 4.0 with contribution mani
 **Mads Lorentzen and the [Community Portals contributors](https://github.com/ai-job-search-dev/community-portals/tree/24c17637c9cd226ae9df512a2f3dd352d359c8cc)** supply the Freehire and SOLID.Jobs discovery references. Their exact [MIT notice](sources/upstream/community-portals/LICENSE) remains separate from project-owned AGPL-3.0-only changes and all earlier notices.
 
 The [source and method adaptation](sources/CAREER_REPOSITORY_ADAPTATION.md) maps exact pinned files to Workhunt guidance and preserves historical evidence limits, including the original source review's Working Nomads navigation incident. No upstream executable code, candidate profile examples, employer dataset, credentials, personal account access or automated application workflow is imported.
+
+## Federico Elia / feder-cr and AIHawk
+
+**Federico Elia / feder-cr and AIHawk contributors** are credited for [AIHawk / Jobs Applier AI Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent/tree/3cccf37c1a0567091d360b76e0c46366bc71e8e7), pinned to `3cccf37c1a0567091d360b76e0c46366bc71e8e7`. The exact [MIT license](sources/upstream/aihawk/LICENSE), including `Copyright (c) 2026 feder-cr`, and the complete upstream [NOTICE](sources/upstream/aihawk/NOTICE) are retained without modification.
+
+The [contribution reference](sources/AIHAWK_REFERENCE.md) maps source discovery and date/identity/answer-evidence methods to pinned upstream files. Its 37-entry inventory records source metadata and inherited review limits; six source families join the catalog. No executable code, job rows, employer registry, candidate profile or automatic application workflow is imported. The upstream NOTICE identifies separate dataset rights, including Headcount Labs, OpenStreetMap/Overture and FDE Times; retaining it does not import those datasets or grant rights over employer postings. Project-owned adaptations remain AGPL-3.0-only while the original software, data and attribution rights remain separate.
+
+## Cullen Watson and JobSpy
+
+**Cullen Watson and JobSpy contributors** are credited for [speedyapply/JobSpy](https://github.com/speedyapply/JobSpy/tree/c1be997b61d6acefec8328f5f56c968ceef7e28a), pinned to `c1be997b61d6acefec8328f5f56c968ceef7e28a`. The unchanged [MIT notice](sources/upstream/jobspy/LICENSE) includes `Copyright (c) 2023 Cullen Watson`.
+
+The [JobSpy contribution reference](sources/JOBSPY_REFERENCE.md) records provider-specific query, location, date, salary, description, URL and export limitations used in supplied-result review. LinkedIn, Indeed and Glassdoor are formalized manual references; Bayt remains deferred. No JobSpy package, source code, proxy mechanism, scraper, API/MCP adapter, supplied job export or personal record is imported. JobSpy's software license does not grant board access or listing-reuse rights. Project-owned guidance remains AGPL-3.0-only with the retained upstream notice.

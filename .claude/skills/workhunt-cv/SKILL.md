@@ -11,6 +11,8 @@ If a separately requested [skill-gap plan](../workhunt-plan-skill-gaps/SKILL.md)
 
 Use [evidence and answer review](../workhunt-apply/references/evidence-and-answer-review.md) before selecting or rewording claims. For an explicit interview request, read [interview preparation](references/interview-and-skill-gaps.md). Use exact submitted versions when evidenced, keep selected/draft materials separate, and build supported personal-contribution examples. Learning/proof plans remain with the existing gap skill. Search and CV selection do not automatically invoke either task, and interview preparation starts no application, follow-up or new tracker.
 
+Read [candidate answer provenance](../workhunt-apply/references/answer-provenance.md) when CV facts inform screening drafts. A newly parsed CV does not silently replace direct confirmations; retain source/version/time and conflicts, leaving unknown answers unknown.
+
 ## Workspace resolution
 
 Run this skill's `scripts/resolve_workspace.py [--workspace PATH]` when the workspace is uncertain. Precedence is explicit path, current checkout, then private `workspace.local.json` fallback; `workspace.json` is an unbound portable descriptor. Shared references under `references/workspace/` point to exact files in that resolved workspace; private records and CVs are never bundled. Keep automatic skill selection enabled.

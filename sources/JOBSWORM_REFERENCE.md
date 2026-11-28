@@ -4,7 +4,7 @@
 
 ## Source integration
 
-The existing resolver combines 37 base identities in `opportunity-sources.json` (the prior 35 plus Freehire and SOLID.Jobs) with the two Jobsworm records in `manual-discovery.json`: **39 effective discovery sources**. The [career repository follow-up](CAREER_REPOSITORY_ADAPTATION.md) preserves the earlier source and employer integrations. Both new records have `repo_reference_unverified` evidence. No public board, provider API, application form or current terms were checked for this integration. No new paid-project marketplace was identified; keep employment and client-project searches separate.
+The existing resolver combines 47 base identities in `opportunity-sources.json` (the previous 37 plus six AIHawk families and four JobSpy channel references) with the two Jobsworm records in `manual-discovery.json`: **49 discovery reference identities**. The [career repository follow-up](CAREER_REPOSITORY_ADAPTATION.md) preserves the earlier source and employer integrations. Both new records have `repo_reference_unverified` evidence. No public board, provider API, application form or current terms were checked for this integration. No new paid-project marketplace was identified; keep employment and client-project searches separate.
 
 | Manual source | Use during a later authorized search | Limits retained from the pinned implementation |
 | --- | --- | --- |
