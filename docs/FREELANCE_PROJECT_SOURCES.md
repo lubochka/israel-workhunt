@@ -112,7 +112,7 @@ https://career.proxify.io/
 
 Access: Developer application and screening before access to matched client engagements.
 
-Limitations: No public project-discovery API, RSS feed or global new-project webhook was verified.; Israel intake and current matching availability remain unverified.; A recruitment page is not a verified client project; check actual Angular work, location and mandatory qualifications for each match.
+Limitations: No public project-discovery API, RSS feed or global new-project webhook was verified.; Israel intake and current matching availability remain unverified.; A recruitment page is not a verified client project; check actual work against the configured capability policy, location and mandatory qualifications for each match.
 
 ## YunoJuno (`yunojuno`)
 
@@ -128,7 +128,7 @@ https://www.toptal.com/
 
 Access: Talent application and screening; project access depends on acceptance and matching.
 
-Limitations: No public project-discovery API, RSS feed or global new-project webhook was verified.; Screening acceptance, Israel-specific access and current .NET/Angular matches remain unverified.; Distinguish Core network participation from TopAccess; do not present the paid subscription as a universal charge for every route.
+Limitations: No public project-discovery API, RSS feed or global new-project webhook was verified.; Screening acceptance, access from the configured location and matches to the configured capabilities remain unverified.; Distinguish Core network participation from TopAccess; do not present the paid subscription as a universal charge for every route.
 
 ## Contra (`contra`)
 

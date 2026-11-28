@@ -751,7 +751,7 @@
       "limitations": [
         "No public project-discovery API, RSS feed or global new-project webhook was verified.",
         "Israel intake and current matching availability remain unverified.",
-        "A recruitment page is not a verified client project; check actual Angular work, location and mandatory qualifications for each match."
+        "A recruitment page is not a verified client project; check actual work against the configured capability policy, location and mandatory qualifications for each match."
       ],
       "references": [
         "https://career.proxify.io/",
@@ -811,7 +811,7 @@
       },
       "limitations": [
         "No public project-discovery API, RSS feed or global new-project webhook was verified.",
-        "Screening acceptance, Israel-specific access and current .NET/Angular matches remain unverified.",
+        "Screening acceptance, access from the configured location and matches to the configured capabilities remain unverified.",
         "Distinguish Core network participation from TopAccess; do not present the paid subscription as a universal charge for every route."
       ],
       "references": [
@@ -876,7 +876,7 @@
       },
       "limitations": [
         "No public project-discovery API, RSS feed or global new-project webhook was verified.",
-        "Filter each opportunity for contract type, actual .NET and Angular work, country, hours and mandatory qualifications.",
+        "Filter each opportunity for contract type, actual work against configured capabilities, country, hours and mandatory qualifications.",
         "Payment-country support does not override client location restrictions."
       ],
       "references": [

@@ -6,19 +6,31 @@ Execute this workflow only when the user explicitly invokes it as a new manual s
 
 This is the complete public workflow. The [private search-request template](templates/search-request.template.md) supplies invocation parameters; it does not replace these phases. Resolve the current request and explicit private configuration into one complete run brief. Unknown facts remain unknown. This document supplies no candidate identity, country, technology stack, duration, requested minimum, result cap or permission to act externally. Store completed requests and all evidence under the selected workspace's ignored `.workhunt/` directory.
 
-After invocation, carry out the authorized research and deliver the evidence-supported set of distinct, newly recommendable employment, contract and paid-client opportunities in the requested lanes. A plan alone is not delivery. Use only currently authorized public search/page tools and an isolated hidden/headless browser. This manual workflow does not authorize collectors or platform API integrations, tool installation, product/skill changes, applications, bids, contact, CV uploads, account connections, access purchases, mailboxes, subscriptions or schedules. Do not interrupt the user with questions; continue independent work and report material blockers at the end. A later direct bounded instruction is a separate authorization, not a permission inferred from this prompt.
+After invocation, carry out the authorized research and deliver the evidence-supported set of distinct, newly recommendable employment, contract and paid-client opportunities in the requested lanes. A plan alone is not delivery. Use only currently authorized public search/page tools and an isolated hidden/headless browser. This manual workflow does not authorize tests, collectors or platform API integrations, tool installation, product/skill changes, applications, bids, contact, CV uploads, account connections, access purchases, mailboxes, subscriptions or schedules. Ordinary local JSON parsing and evidence-record readback remain allowed. Do not interrupt the user with questions; continue independent work and report material blockers at the end. A later direct bounded instruction is a separate authorization, not a permission inferred from this prompt.
 
 ## 1. Read the project and preserve current criteria
 
-Resolve the actual shared Workhunt checkout and the selected private working directory using the supported workspace resolver. Read [AGENTS.md](AGENTS.md), [shared context](docs/skills/WORKHUNT_CONTEXT.md), [tracking](docs/skills/JOB_TRACKING.md), `.workhunt/profile.json` and `.workhunt/profile-evidence.json`. Follow the private profile's `cv_manifest` pointer to the current language/role versions. Read the actual selected CV content and relevant direct user confirmations; a filename or matching hash does not prove that a CV was read. Missing or unconfigured settings block dependent research; do not invent defaults or modify the profile during a search.
+Resolve the actual shared Workhunt checkout and selected private working directory from explicit workspace information and the documented resolution rules. Read [AGENTS.md](AGENTS.md), [shared context](docs/skills/WORKHUNT_CONTEXT.md), [tracking](docs/skills/JOB_TRACKING.md), `.workhunt/profile.json` and `.workhunt/profile-evidence.json`. Follow the private profile's `cv_manifest` pointer to the current language/role versions. Read the actual selected CV content and relevant direct user confirmations; a filename or matching hash does not prove that a CV was read. Missing or unconfigured settings block dependent research; do not invent defaults or modify the profile during a search.
 
 Read `.workhunt/data/applied_jobs.json` and `.workhunt/data/jobs.json` before discovery. Inspect recent `search_runs` and relevant private research records for attempted sources, unresolved promising leads and recurring blockers. Historical records supply leads and history, not current verification.
 
 Use the focused skills `workhunt-plan-search`, `workhunt-find-job-leads`, `workhunt-find-freelance-projects`, `workhunt-assess-job-fit`, `workhunt-check-job-freshness`, `workhunt-verify-application-route`, `workhunt-reconcile-job-history` and `workhunt-report-new-matches`. Read their canonical guidance and necessary references, the [placement map](docs/skills/SOURCE_AND_PLACEMENT_MAP.md) and relevant [playbook](JOB_SEARCH_PLAYBOOK.md) sections. The current direct request and current project contracts take precedence over stale packaged wording. Do not install or rewrite skills during this research.
 
+Use [workhunt-search](skills/workhunt-search/SKILL.md) for orchestration, [workhunt-cv](skills/workhunt-cv/SKILL.md) for supported role/language selection, and [workhunt-apply](skills/workhunt-apply/SKILL.md) for local unsent drafts within the invoked scope. Selection and drafting do not authorize CV rewriting, uploading or sending. The package map describes available workflows, not tasks that must all be invoked; local helper use remains subject to the actual authorization and the exact-run requirement in section 2.
+
+Read [manual discovery](sources/MANUAL_DISCOVERY.md), the [Angular employer directory](sources/ANGULAR_COMPANIES_ISRAEL.md), [Jobsworm](sources/JOBSWORM_REFERENCE.md), [Career Ops](sources/CAREER_OPS_REFERENCE.md), [career-repository adaptation](sources/CAREER_REPOSITORY_ADAPTATION.md) and the current registries before allocating source lanes. Preserve each origin's revision, attribution and evidence limits; Career Ops, AI Job Search and Community Portals are separate origins. Historical counts or upstream/default freshness policies do not override the current JSON inventory or this run's resolved brief. Do not copy upstream code, datasets or seeds, refresh registries, alter source health or change employer overrides during a search.
+
+Use [workhunt-import-job-alerts](docs/skills/workhunt-import-job-alerts/SKILL.md) for supplied pasted or `.eml`/`.txt` alerts. Extract exact IDs, normalize genuine LinkedIn `/comm/jobs/view/{id}` to `/jobs/view/{id}`, and retain sanitized aliases and local input provenance. Remove recipient/tracking/token parameters while preserving required opportunity identity. Receipt, email-header and ingestion times do not establish publication or refresh. Preview-only input stays unpersisted with JSON unchanged; a later authorized import must reconcile its actual chat presentation. During an explicitly invoked search, supplied alerts without a preview-only restriction may proceed to the normal full-listing, freshness, eligibility, route and history checks under the existing search authorization. Intake alone neither starts a search nor connects an inbox or proves qualification.
+
+Use [workhunt-plan-skill-gaps](docs/skills/workhunt-plan-skill-gaps/SKILL.md) only when gap planning is explicitly requested. It is optional and outside ordinary search completion; it must not delay the cards or rewrite CV/profile/history. Count canonical unique opportunities, distinguish missing capability from incomplete proof and eligibility constraints, and never treat proposed learning as acquired experience.
+
+Read [evidence and answer review](skills/workhunt-apply/references/evidence-and-answer-review.md) for local fit/draft claim checks. Use [interview and skill-gap guidance](skills/workhunt-cv/references/interview-and-skill-gaps.md) only for explicitly requested preparation or practice. Such preparation distinguishes evidenced submitted versions from current selected or draft CVs and answers; it does not launch another gap analysis, training, follow-up or tracker.
+
 ## 2. Create a new manual run with the resolved fixed windows
 
 Resolve the invocation's duration or source-specific durations, time zone, requested minimum, optional cap, tracks, capabilities, source selection and allowed methods from the current explicit request and confirmed private settings. A one-run override changes this run only. Do not reinterpret an attached example as an override or rewrite persistent preferences, collector/notification settings or historical snapshots.
+
+Apply the resolved source windows consistently to employer directories, manual supplements, Career Ops and Community Portals candidates, and supplied-alert leads that are legitimately assessed. A duration override does not activate a deferred source or disabled route. Catalog defaults and upstream calendar-day or undated-offer policies do not replace the saved run bounds or establish freshness.
 
 Capture one anchor **T** when the authorized search begins. For each applicable source group, calculate **S(group) = T minus its resolved elapsed-hour duration through UTC**; express the bounds in the configured IANA time zone as aware ISO timestamps. Keep each **[S(group), T]** fixed for the entire run, including clock changes. Calendar dates and fixed UTC offsets do not substitute for elapsed time.
 
@@ -33,9 +45,15 @@ Create a unique search-run ID and save a modern `search_brief` containing:
 
 Use computed timestamps, never literal placeholders. Do not carry a contradictory old fallback into a new snapshot or reuse an old run as this new invocation. Retain truthful source membership even when all groups share one window. Exact opportunity ID and listing URL must pair on one identity or evidenced alias for any source-specific exception; unsupported membership uses this run's recorded `other` window.
 
-Read [runtime commands](docs/WORKHUNT_RUNTIME.md) and the [runtime schema](skills/workhunt-search/references/runtime.md). A scalar freshness preference does not replace explicit saved bounds. Collector, notification, assessment and fixture behavior remains 24 elapsed hours; do not invent widening flags, relabel a collector as manual or repair it during this search. Public research must cover the resolved manual interval. Scanner snapshots and zero-qualified counts are discovery evidence, not final results. If an authorized local renderer or packet helper is used, explicitly select this new run through its real selector. Keep saved run-ID/copied-brief context, provenance and original windows intact.
+Read [runtime commands](docs/WORKHUNT_RUNTIME.md) and the [runtime schema](skills/workhunt-search/references/runtime.md) as documentation. Build the source inventory by reading JSON; CLI examples do not authorize automatic resolver or scanner execution. A scalar freshness preference does not replace explicit saved bounds. Collector, notification, assessment and fixture behavior remains 24 elapsed hours; do not invent widening flags, relabel a collector as manual or repair it during this search. Public research must cover the resolved manual interval. Scanner snapshots and zero-qualified counts are discovery evidence, not final results. If an authorized local renderer or packet helper is used, explicitly select this new run through its real selector. Bind each new assessment and unsent draft to this run. Keep saved run-ID/copied-brief context, provenance and original windows intact. Ordinary JSON parsing/readback is allowed; tests and collectors remain outside this search.
 
 ## 3. Maximize suitable opportunities without weakening qualification
+
+Select the CV from the private manifest by the actual primary role or client deliverable and the application requirements. Use only configured role/language mappings and inspect the selected content. A platform name never selects a CV or expands eligibility. Keep the exact path, version, measured hash, review status and source evidence in the private canonical record; a missing or changed file remains explicit.
+
+Use an adjacent-role or language fallback only when explicitly selected or accepted in the current request/private configuration; record its reason and any `adaptation_needed`. Missing or ambiguous role/language mappings remain unresolved; do not create a mapping during a search. Missing a dedicated variant or unresolved adaptation blocks attachment readiness, not an otherwise evidenced opportunity or truthful unsent introduction. Facts from another language version may inform a draft only with their source retained. Preserve originals; this search does not rewrite a CV. Show selected variant, language, role/deliverable focus and adaptation/attachment limitations in the card without exposing private paths. Use relevant sourced experiences and the actual role's needs, with no invented experience, automatic role substitution, attachment claim or universal character cap.
+
+Keep advertisement language, application language and required working language separate. An ad's language alone neither proves nor rules out eligibility. Assess the actual required language and level against supported candidate facts; naming a language in a CV does not establish fluency or a proficiency level. Unsupported mandatory proficiency remains a zero-point gap, with material eligibility uncertainty assessed independently.
 
 Pursue the resolved requested minimum across the selected engagement types. A minimum is a target, not a guarantee or an automatic stopping rule. Respect an explicit cap; otherwise continue accessible planned coverage without inventing one. When jobs and projects are both requested, research both throughout the run; extra jobs do not substitute for an unsearched project lane, and no quota per category is implied.
 
@@ -43,7 +61,7 @@ Snapshot the explicitly confirmed employment `required_stack` and separate `proj
 
 Use only the profile/request's chosen role families, seniority, capabilities, accepted alternatives and engagement types. Search development, hands-on leadership, analysis or other families separately when selected. Concrete paid work may involve implementation, modernization, integration, performance, review or temporary leadership when supported and requested. Determine type from the actual brief, not the platform name. Label a genuinely accepted alternative; adjacent stacks, delivery-only work or other tracks require explicit inclusion. Broad discovery patterns do not change qualification criteria.
 
-After reading the complete description, apply the exact fit rule:
+Read every introduction, requirements, preferred and additional section, including conditions missing from list summaries. Preserve mandatory versus preferred wording and accepted alternatives. A list row, truncated feed or missing detail section does not establish full fit. After reading the complete description, apply the exact fit rule:
 
 - Extract distinct mandatory skill/experience criteria before scoring. Count each once. A skill plus its required duration is one criterion; explicitly accepted alternatives form one criterion.
 - Exclude preferences, repeated wording, incidental mentions and general duties from the denominator. Do not omit difficult requirements or split easy ones to inflate the score.
@@ -51,6 +69,8 @@ After reading the complete description, apply the exact fit rule:
 - Accept exactly 75% with `4*M >= 3*N` before rounding. Show M/N, percentage and gaps. An ordinary gap is not an independent veto when the threshold is met. An incomplete description or no assessable requirements leaves the score unverified.
 - A mandatory degree requires a supported qualifying degree or an explicitly accepted alternative that the candidate meets under the current degree policy. Studies alone do not prove completion.
 - Apply only explicitly configured, evidence-backed limited-experience constraints. A duration above a supported limit may exclude unless a stated accepted alternative is met; unspecified duration or a preference does not automatically trigger that veto. CV omission does not establish limited experience.
+
+Record evidence quality separately from the requirement outcome: `supported` means the conclusion traces to relevant current evidence; `partial` means decision-relevant support is incomplete; `unknown` means evidence is missing, contradictory or stale. A supported conclusion can establish that a requirement is unmet or an exclusion applies. Only evidence satisfying the complete criterion earns 1; unmet, partial or unknown fulfillment earns 0. These labels add no points and are neither upstream weighted scores nor hiring probabilities.
 
 Use only actual sourced confirmations for version-specific experience. A general capability confirmation does not prove years on an individual release or unrelated tools. Never invent degree completion, proficiency, tools, rates, availability, dates or titles.
 
@@ -60,11 +80,25 @@ Apply explicitly selected exclusion conditions to supported mandatory foreign vi
 
 ## 4. Cover every relevant source set
 
-Build a private coverage ledger from current registries and resolved source selection. Inventory is separate from sources actually checked. Factual catalog/provider names do not make a geographic or technology route applicable to this candidate.
+Build a private coverage ledger by reading current registries and guides directly. Reconcile `sources/opportunity-sources.json` with `sources/manual-discovery.json`, applying documented `source_overrides` and source aliases. Retain lifecycle references as references, not automatically selected sources. Honor current selection and disabled-route states; an entry with no attempt stays `not_attempted` with its reason. Inventory, attempted/checked sources and unique opportunities are separate counts. Factual catalog/provider names do not make a geographic or technology route applicable to this candidate.
+
+The public adaptation snapshot reviewed on 2026-11-28 contains:
+
+| Inventory | Snapshot count | Meaning and authority |
+| --- | ---: | --- |
+| Base and supplemental manual sources | 37 + 2 = 39 | The two source JSON files; includes conditional/unverified candidates and deferred Freehire, not 39 selected or checked sources. |
+| ATS employer boards | 288 | `sources/employer-boards.json.boards`, subject to current private overrides. |
+| Angular employer-directory records | 83 of 90 employer fallbacks | `manual-discovery.json.employer_fallbacks` with `origin.directory_id: angular_companies_israel`; seven other records are existing recovery routes. |
+| Jobsworm portfolio directories | 16 | Employer-discovery references in its guide, not additional opportunity-source identities. |
+| Public skill packages | 19 | The placement map and package manifests; available workflows, not completed searches. |
+
+Derive the actual inventory again when invoked; these groups overlap and cannot be summed into employers, checked sources, jobs or matches. Historical integration counts do not override current files. Record exact source/employer IDs, provenance, selected lane and scope before attempting a route.
 
 ### A. Employers, suppliers and local boards
 
 Search relevant employer/supplier career pages and exact vacancies for the configured geography and role families. Include public recruiting posts as well as job-board listings where selected and authorized. Trace board/recruiter discoveries to the exact employer or supplier requisition where possible. A suppressed requisition does not suppress every role at its employer. Choose local-language and regional sources from explicit settings, not the origin of this project.
+
+When selected and applicable, use the Jobsworm supplements: Workable public board (`workable_public_board`) is cross-employer discovery, distinct from one employer's Workable tenant; Drushim-Avodot (`drushimavodot`) is distinct from Drushim/Yad2. Both retain repository-reference evidence with current access and terms unverified. Workable's historical result caps and location ranking do not establish strict geography filters or complete coverage; inspect each full listing, deduplicate query unions and retain remaining scope. Keep Drushim-Avodot's source attribution and publication/expiry events separate. Documented API or partner routes authorize no API execution.
 
 ### B. Maintained employer boards and Techmap
 
@@ -72,9 +106,42 @@ Read shared `sources/employer-boards.json`, [employer maintenance](sources/EMPLO
 
 Include every configured Techmap category in planning, with separate discovery provenance. Inspect relevant titles even when a feed lacks full descriptions. An import, feed read or old health check does not verify a current vacancy. Preserve Itai Ahiraz/israel-job-search and Techmap attribution when using their data.
 
+For a selected, applicable Angular employer-directory lane, read each row's stable ID, `origin`, `upstream_record`, `registry_relationships`, lifecycle/verification state and ordered `manual_routes`. Preserve directory provenance and original URLs. Historical directory membership does not prove current duties, a configured capability match, hiring or work-location eligibility.
+
+Use only enabled URL/method pairs in documented order, respecting `selected_for_search:false` and `manual_routes[].enabled:false`. Keep wholly disabled/review-only rows unattempted with their recorded reason. A `needs_review` row with an enabled recovery route can be attempted on that route while uncertainty remains explicit. For `public_search`, treat the supplied query/target as discovery; do not claim the target page was opened. Preserve functional query parameters and section 4a's bounded recovery.
+
+The directory revision of 2024-08-13 and import/review of 2026-11-28 are source events, never vacancy dates. Historical hiring/location marks remain historical. Verify current ownership, ATS, region and tenant from official navigation; company/domain similarity, acquisitions and old overlap annotations do not authorize guessed slugs or automatic identity merges. Reuse current-run coverage only for an evidenced same employer/board and query/page scope, linking both discovery origins without double-counting. Apply this run's resolved source window.
+
+Use selected Jobsworm portfolio directories as employer-name/domain starting points, then trace actual official careers pages and board ownership. The historical 289 seed rows resolve to 283 identities already in the 288-board registry and add zero boards; do not copy or rerun the import. Preserve retired/moved history and private overrides. A directory or corporate page alone does not establish coverage of its jobs.
+
+Retain the documented conditional Recruitee public-XML policy and token deadline; upstream anonymous-JSON assumptions do not grant access or authorize obtaining tokens. HiBob/Teamtailor support remains a future reference; an independently documented enabled employer-page route can still be inspected within scope. EchoJobs' upstream retirement and the closed Muse API/challenged alternative remain recorded limitations, not new active integrations. This workflow uses authorized public pages/search, not API/feed execution.
+
 ### C. Remote employment and contracts
 
 Use applicable selected channels such as Himalayas, Remote OK, We Work Remotely, Jobicy, Remotive and identifiable Braintrust opportunities. Verify complete country, engagement and time-zone conditions. Remote/region labels, an ambiguous country abbreviation or platform payouts alone do not prove eligibility for this exact role from the configured location. Seek explicit supported terms without conflicting exclusions. Source API delay does not automatically describe website or original-employer delay.
+
+Consider the seven Career Ops candidates through recorded public-page routes and relevant public searches only when selected and applicable:
+
+| Candidate | Source ID | Evidence limit |
+| --- | --- | --- |
+| NoDesk | `nodesk` | The reviewed `/remote-jobs/` route still requires exact role, country and response checks; exclude ads, surveys and auto-apply promotions. |
+| Jobspresso | `jobspresso` | Home/worldwide-category observations are bounded; daily additions and a removal policy do not date an exact job or settle country conditions. |
+| Working Nomads | `working_nomads` | Use the reviewed `/jobs` route; verify geography and actual contract scope. Public and Premium inventories differ; no subscription follows. |
+| Startup Jobs | `startup_jobs` | Upstream describes roughly 50 recent feed items without pagination; an unscoped feed does not establish complete window coverage. |
+| 4 Day Week | `four_day_week` | Home/`/job-search` observations include flexible, compressed and reduced schedules. Verify actual days, hours and pay; Pro early access can limit public freshness. |
+| a16z speedrun talent network | `a16z_speedrun` | Retain exact employer/requisition identity; portfolio membership or masked/Stealth names do not supply missing identity. |
+| Arbeitnow | `arbeitnow` | EU/DACH-heavy inventory requires evidence for the configured country and work path; remote/EU labels alone are insufficient. |
+
+`documented_endpoint_candidates` records upstream addresses, not verified endpoints, implemented collectors or execution permission. Preserve original evidence/provenance and `runtime_check` alongside later `follow_up_verification`, `follow_up_evidence` and `manual_route_reviews` for NoDesk, Jobspresso, Working Nomads and 4 Day Week. Those dated public-page observations lack exact timestamps and prove neither complete coverage nor an exact vacancy, eligibility or available form. Obtain current-run evidence; the other three candidates were not rechecked in that follow-up. The recorded unintended Working Nomads feed navigation was not collector verification. Do not rewrite source health from public-page research. Existing HN remains `hn`, counted once. Apply this run's resolved windows and every independent gate.
+
+Keep the two Community Portals additions separate from the Career Ops seven:
+
+| Candidate | Source ID | Selection/access boundary |
+| --- | --- | --- |
+| Freehire | `freehire` | Deferred documentation-only inventory, `selected_for_search:false`, with disabled manual routes. Keep `not_attempted` and its reason; do not activate routes, guess slugs, call an API or buy original-link access. |
+| SOLID.Jobs | `solid_jobs` | A conditional public board at `https://solid.jobs/` with a bounded page observation. Polish remote/B2B wording does not establish eligibility from the configured country; verify country/residency/authorization, working language, currency/period and employment/B2B basis. |
+
+For any separately authorized exact Freehire listing review, retain documented first-party limitations: `url` may be empty, `source_url` absent, `apply_url` a redirect, and `closed_at` may describe a closed job. Only the observed exact employer/requisition/response destination can satisfy the route gate. This does not activate disabled discovery routes or paid/API access. SOLID.Jobs' upstream calendar-day filters and undated-offer acceptance do not replace this run's resolved freshness checks.
 
 ### D. Paid client projects
 
@@ -132,6 +199,8 @@ Use native recent/date filters and public search recency filters for discovery. 
 
 Stage the work: broad discovery and early identity/hard-mismatch checks; full description, fit, freshness, geography and route verification; then tailored drafts. Do not draft recommendations for unqualified leads or let one inaccessible site stall other lanes.
 
+Before scoring a social/community post, classify its whole-text intent: employer hiring or paid client demand versus job-seeker availability, service promotion, discussion or courses. Explicit hiring can coexist with first-person wording; do not exclude by a brittle pronoun or keyword rule. Retain exact public-post identity and any requested client result.
+
 ## 6. Verify freshness and application/proposal routes
 
 Require original publication or a genuine opportunity-specific refresh/repost inside the applicable fixed window. An older original can qualify through supported recent refresh; retain both events and identify the qualifying one.
@@ -152,7 +221,7 @@ Stop before entering personal data, autosaving external-form text, uploading, se
 
 ## 7. Reconcile history without losing legitimate new leads
 
-Recheck both private canonical history files immediately before finalizing, including concurrent changes. Deduplicate by employer/ATS/requisition or marketplace/project identity, evidenced aliases and identity-bearing URLs. Preserve functional job-ID parameters. Investigate supplier cross-posts of the same end-client requirement; count one underlying opportunity once. Possible duplicates remain unresolved; different requisitions at one employer can remain distinct.
+Recheck both private canonical history files immediately before finalizing, including concurrent changes. Deduplicate by employer/ATS/requisition or marketplace/project identity, evidenced aliases and identity-bearing URLs. Preserve functional job-ID parameters. Investigate supplier cross-posts of the same end-client requirement; count one underlying opportunity once. A changed ATS ID or migrated board is a possible alias to investigate, not permission to revive applied, declined, suppressed or previously presented work. Possible duplicates remain unresolved; different requisitions at one employer can remain distinct.
 
 Reassess promising previously discovered but never reported leads under this new run, retaining IDs and earlier decisions. Reported, applied, explicitly declined or suppressed opportunities stay excluded despite a new URL/refresh. A past technical/freshness failure is not automatically a permanent user rejection. Preserve actual reasons and new evidence.
 
@@ -164,7 +233,7 @@ If history is unreadable, continue useful discovery with newness unverified; do 
 
 Only when current delegation policy permits research workers, assign non-overlapping batches with the same fixed windows, criteria, history and browsing/no-submission limits. No nested delegation. Use one canonical JSON writer to avoid conflicts; otherwise process lanes sequentially. This workflow does not override model, cost, worker-count or current scope limits.
 
-For each source/lane retain queries/navigation, pages/cursors/date coverage, observation time, inspected leads and coverage status. Failure is unknown coverage, not zero jobs. Preserve progress after source batches and provide concise updates without stopping for questions.
+For each source/employer lane retain its canonical ID, discovery provenance, enabled/disabled/review state, queries/navigation, pages/cursors/date coverage, observation time, inspected leads and actual coverage status. Give reasons for unattempted lanes, including disabled routes, unresolved identity, unavailable authorized access, irrelevance or a real resource limit. Record inspected scope and remaining details/pages; reading a registry or guide is not checking its job source. Failure is unknown coverage, not zero jobs. Preserve progress after source batches and provide concise updates without stopping for questions.
 
 Do not stop merely at the minimum, after one dry source or after reading a registry. Complete accessible planned lanes and promising follow-ups within any explicit cap, then perform a focused gap-filling pass over undercovered tracks/sources. Stop at completed bounded coverage or a real tool/access/resource limit. State what remains; never claim a mathematically maximal or exhaustive internet search.
 
@@ -178,19 +247,22 @@ Provide a compact ranked index and a card for every qualifying opportunity withi
 - Listing URL and exact verified application/proposal URL or observed navigation.
 - City/country and on-site/hybrid/remote/unknown format, with current country/work-path eligibility evidence.
 - Fit M/N and percentage, main supported requirements and material gaps.
+- Selected CV variant, language and role/deliverable focus, with any fallback, missing/changed-file or attachment-readiness limitation; keep exact path/version/hash in private evidence. Selection is not upload and does not authorize rewriting the CV.
 - Degree state and other eligibility/access conditions.
 - Original publication and genuine refresh/repost evidence, the qualifying event and route-check time in the configured time zone.
 - Message-field visibility and observed limits.
 - Project outcome, scope, budget/payment basis, duration/deadline and material proposal conditions where applicable.
 - A short tailored **Draft — not sent**, following [recipient contracts](skills/workhunt-apply/references/recipient-drafts.md): employer requirement/evidence/contribution; client result/bounded paid deliverable/acceptance; agency exact vacancy/team contribution. A network/admission draft is separate source-access material, never a qualifying card. Keep selected portfolio relevance and individual contribution/disclosure evidence. Unresolved placeholders or factual/terms reviews remain not-ready. Never claim an attachment, sending, unsupported capability, unconfirmed rate or availability. CV selection is not attachment.
 
+Review local draft claims with [evidence and answer review](skills/workhunt-apply/references/evidence-and-answer-review.md). Map each actual requirement or screening question to the exact CV version/section or attributed user fact, the proposed narrow claim and any gap/conflict in the existing record. Distinguish individual contribution from team work, preserve supported chronology/scale, and use plain candidate wording. When observed screening questions are within the authorized draft scope, retain their order and separate fields; answer each or identify the evidence gap, and honor actual language and measured word/character limits. Repeated fields create no extra fit points. Do not invent questions, answers or generic limits. Keep missing-fact notes outside paste-ready copy and unresolved content visibly not-ready. This is local content review, not form filling, sending, independent career verification or an additional worker review; interview, practice and gap work still require their own request.
+
 After verified cards, show a separate compact promising-but-unverified table for strong unreported leads with supported fit of at least 75% that lack freshness, route, eligibility or identity resolution. Include every such new project within the explicitly selected project policy; do not reintroduce its employment-stack requirement at reporting. State score/gaps, exact link, missing evidence and the next check. This manual visibility rule does not change notification silence or activate alerts. They contribute zero to the verified count and receive no recommendation letters. Excluded, stale and suppressed records belong in the evidence/exclusion summary.
 
-Finish with actual coverage, access limits, exclusion/duplicate counts and unfinished lanes. Report the real count and shortfall against the resolved minimum. This explicit manual invocation receives a result even at zero; notification silence does not apply. If output limits prevent every card, preserve the full private report, use numbered chat batches where possible and identify exactly what remains undelivered. Do not silently truncate.
+Finish with actual `checked`/`checked_empty`, `partial`, `blocked` and `not_attempted` coverage, reasons and unfinished scope. Account explicitly for the applicable Angular employer lane, Jobsworm supplements/portfolio discovery, Career Ops candidates and Community Portals entries; deferred Freehire stays unattempted. Keep unselected/inapplicable lanes visible without treating snapshot counts as checks or double-counting overlapping sources/employers. Include access limits and exclusion/duplicate counts. Report the real count and shortfall against the resolved minimum. This explicit manual invocation receives a result even at zero; notification silence does not apply. If output limits prevent every card, preserve the full private report, use numbered chat batches where possible and identify exactly what remains undelivered. Do not silently truncate.
 
 ## 10. Save evidence and verify the final count
 
-Merge assessed opportunities, observations, source aliases, requirement evidence, unsent drafts and honest decisions into `.workhunt/data/jobs.json` under this new run. Preserve previous decisions, timestamps, provenance and unrelated/concurrent changes. Keep applied/exclusion history intact; create no submission events from research. Legacy `applications.json`, `manual-opportunities.json` and `reviews.json` are read-only compatibility inputs, not new destinations.
+Merge assessed opportunities, observations, source aliases, requirement evidence, unsent drafts and honest decisions into `.workhunt/data/jobs.json` under this new run. Preserve previous decisions, timestamps, provenance and unrelated/concurrent changes. Respect expressly preview-only alert input: keep its content/presentation unpersisted as instructed, and reconcile the actual preview before a later authorized import claims newness. This exception does not turn other authorized search records into previews. Keep applied/exclusion history intact; create no submission events from research. Legacy `applications.json`, `manual-opportunities.json` and `reviews.json` are read-only compatibility inputs, not new destinations.
 
 Save the exact run policy, source/query coverage, qualified IDs/counts, unresolved leads, blockers and continuation state. Keep found, qualified, reported, prepared, uploaded and submitted states distinct. Mark reported only after actual chat delivery; a saved draft/report is neither delivery nor an application.
 
