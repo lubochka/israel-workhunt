@@ -25,6 +25,9 @@ def plan(root=ROOT):
         raise ValueError("Shared work-location policy must remain empty and unconfigured")
     if template.get("search_brief", {}).get("project_stack_policy") != {"configured": False, "alternatives": [], "provenance": {}}:
         raise ValueError("Shared project policy must remain empty and unconfigured")
+    empty_fit_policy = {"configured": False, "id": None, "method": None, "provenance": {}, "automatic_any": [], "version_neutral": None, "base_score": None, "secondary_gap_penalty": None, "max_secondary_penalty": None, "fit_blockers": [], "blocking_technologies": []}
+    if template.get("fit_policy") != empty_fit_policy or template.get("current_fit_reassessment") is not None:
+        raise ValueError("Shared manual fit policy and reassessment pointer must remain empty")
     ledger = json.loads((root / "templates/profile-evidence.template.json").read_text(encoding="utf-8"))
     if any(ledger.get(key) for key in ("sources", "facts", "conflicts", "unknowns", "decisions")):
         raise ValueError("Shared evidence template must remain empty")
@@ -39,6 +42,7 @@ def plan(root=ROOT):
         "community-portals-license.txt": "sources/upstream/community-portals/LICENSE",
     })
     added_references = {
+        "FIT_POLICY.md": "docs/FIT_POLICY.md",
         "AIHAWK_REFERENCE.md": "sources/AIHAWK_REFERENCE.md",
         "JOBSPY_REFERENCE.md": "sources/JOBSPY_REFERENCE.md",
         "aihawk-license.txt": "sources/upstream/aihawk/LICENSE",
@@ -73,6 +77,7 @@ def plan(root=ROOT):
                 for origin in method_origins:
                     text = text.replace("(sources/upstream/" + origin + "/LICENSE)", "(" + origin + "-license.txt)")
             elif dest == "CAREER_REPOSITORY_ADAPTATION.md":
+                text = text.replace("(../docs/FIT_POLICY.md)", "(FIT_POLICY.md)")
                 for origin in method_origins:
                     text = text.replace("(upstream/" + origin + "/LICENSE)", "(" + origin + "-license.txt)")
                 for relative in set(re.findall(r"\]\((\.\./(?:docs|skills)/[^)]+)\)", text)):

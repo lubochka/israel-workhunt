@@ -24,6 +24,12 @@ No CV rewrite, application, message, upload, account connection, publication or 
 
 Separate employment and client-project preferences. Populate `search_brief.project_stack_policy` only from an explicit sourced user-confirmation decision, never a CV technology fact. Keep capability keys, discovery patterns and adoption provenance private; the shared default remains unconfigured with no alternatives. Saved policy presence/absence is historical, while current country/work-path policy remains independently applied.
 
+## Confirm a private manual fit policy
+
+Read [the manual fit contract](references/FIT_POLICY.md). A CV fact or technology mention never adopts a scoring preference. Only a sourced user instruction may configure `fit_policy` with a method, core capabilities, version handling, numeric parameters and permitted blocker categories/technologies. The shared policy remains empty and `configured: false`; `current_fit_reassessment` stays null.
+
+Map actual CV facts and direct confirmations to the existing private evidence ledger first, retaining unknown duration and credential completion. For an explicitly requested strong-fit setup, review and edit these optional private profile fields manually after ordinary setup. The helper does not accept `fit_policy` or `current_fit_reassessment` decision targets, and `profile_config.validate_profile` does not validate this contract. Do not pass unsupported targets or claim that scanning implements the new policy. Review against the fit contract and read back the exact private output, preserving existing history. A reassessment pointer may name only an actual reviewed identity/policy-bound overlay inside the selected private workspace; never invent a file or reuse another user's scores. Setup alone authorizes no reassessment or search.
+
 ## Workspace resolution
 
 Run this skill's `scripts/resolve_workspace.py [--workspace PATH]` when the workspace is uncertain. Precedence is explicit path, current checkout, then private `workspace.local.json` fallback; `workspace.json` is an unbound portable descriptor. Shared references under `references/workspace/` point to exact files in that resolved workspace; private records and CVs are never bundled. Keep automatic skill selection enabled.

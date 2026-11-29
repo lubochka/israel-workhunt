@@ -7,7 +7,8 @@
 - Individual-detail/mirror, source-only and no-evidenced-URL row totals; sum equals retained rows: {{link_coverage_by_row}}
 - Remaining individual-detail-link shortfall and bounded recovery limits: {{individual_link_shortfall}}
 - Saved/requested draft identities reconciled with retained drafts or specific limitations: {{draft_coverage_and_preservation}}
-- Score percentage with supported M/N, or not scored with missing-denominator reason: {{supported_score_or_limitation}}
+- Current policy/method, supported percentage, completeness, blockers and deductions, or not-scored reason: {{supported_score_or_limitation}}
+- Previous score/method and identity-bound reassessment overlay, if requested: {{prior_and_current_fit_views}}
 - Ordinary qualified draft or expressly requested review draft; actual exclusions/limits kept outside paste-ready text: {{draft_kind_and_limits}}
 
 Use the complete-review contract for an explicitly requested broader draft set. It takes precedence over the ordinary no-letter defaults below only for labeled unsent review drafts, preserving qualification, history and zero new-qualified credit. Empty placeholders are not observed facts or executable settings.
@@ -23,7 +24,7 @@ Use the complete-review contract for an explicitly requested broader draft set. 
 - city/country: {{city_country}}
 - work mode: {{work_mode}}
 - employment eligible-from evidence, or project foreign-applicant restriction screen: {{applicable_geographic_evidence}}
-- CV fit M/N: {{cv_fit_m_n}}
+- Legacy M/N only when that method was actually used: {{legacy_fit_ratio_if_applicable}}
 - gaps: {{gaps}}
 - original and refresh dates: {{original_and_refresh_dates}}
 - listing-check time: {{listing_check_time}}

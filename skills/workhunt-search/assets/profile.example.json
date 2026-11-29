@@ -60,5 +60,19 @@
   "project_employment_pattern": "",
   "evidence_references": [],
   "source_health_file": "sources/source-health.json",
-  "cv_manifest": "cv-manifest.json"
+  "cv_manifest": "cv-manifest.json",
+  "fit_policy": {
+    "configured": false,
+    "id": null,
+    "method": null,
+    "provenance": {},
+    "automatic_any": [],
+    "version_neutral": null,
+    "base_score": null,
+    "secondary_gap_penalty": null,
+    "max_secondary_penalty": null,
+    "fit_blockers": [],
+    "blocking_technologies": []
+  },
+  "current_fit_reassessment": null
 }

@@ -9,15 +9,20 @@ ROOT = Path(__file__).resolve().parent.parent
 FORBIDDEN_PARTS = {".git", ".workhunt", "__pycache__", ".venv", "tmp", "output", "validation", "data", "runs", "fixture-runs", "outcomes", "reports", "logs"}
 FORBIDDEN_NAMES = {"profile.json", "profile-evidence.json", "professional-summary.md", "cv-manifest.json", "applications.json", "reviews.json", "manual-opportunities.json", ".env", "workspace.local.json", "source-health.json", "employer-overrides.json", "legacy-collector-5f723c0.json", "generate_legacy_brief_fixture.py", "workhunt_prompt.md"}
 # Only this reviewed, parameterized public variant may use the otherwise private prompt name.
-PUBLIC_PROMPT_SHA256 = "064c1af22e96f5a5af1dcf81820fbecc5c073ea96249227cd14ca2360fe75b71"
+PUBLIC_PROMPT_SHA256 = "9cdbf9dfa85e695477363725e090f9065eb573789b8b9ca77e97aa90dd6a0dbe"
 PUBLIC_PROMPT_MARKER = b"<!-- Workhunt public prompt: unfilled candidate-configured workflow; completed requests stay private. -->"
 FORBIDDEN_SUFFIXES = {".pdf", ".docx", ".doc", ".pem", ".key", ".pyc", ".pyo"}
+EMPTY_FIT_POLICY = {"configured": False, "id": None, "method": None, "provenance": {}, "automatic_any": [], "version_neutral": None, "base_score": None, "secondary_gap_penalty": None, "max_secondary_penalty": None, "fit_blockers": [], "blocking_technologies": []}
 PRIVATE_DIAGNOSTIC_FIELDS = {"binding", "ignored_observation", "ignored_attempts", "other_observations", "project_scope", "stack_check"}
 
 
 def has_private_diagnostics(value):
     """Distributed JSON must not retain nested runtime observation diagnostics."""
     if isinstance(value, dict):
+        if "fit_policy" in value and value["fit_policy"] != EMPTY_FIT_POLICY:
+            return True
+        if value.get("current_fit_reassessment") is not None:
+            return True
         if "project_stack_policy" in value and value["project_stack_policy"] != {"configured": False, "alternatives": [], "provenance": {}}:
             return True
         return bool(PRIVATE_DIAGNOSTIC_FIELDS & value.keys()) or any(has_private_diagnostics(item) for item in value.values())

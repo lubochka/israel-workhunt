@@ -1,6 +1,45 @@
 # Current release validation
 
-Latest update: [Paid-project geography default and progress reporting](#paid-project-geography-default-and-progress-reporting-2026-11-28). Earlier entries record historical candidates and checks; no product tests were run for this update.
+Latest update: [Configurable manual strong-fit policy](#configurable-manual-strong-fit-policy-2026-11-29). Earlier sections retain their original scope and historical test results; no product tests were run for this update.
+
+## Configurable manual strong-fit policy — 2026-11-29
+
+### Scope and source accounting
+
+The current request authorizes selective public integration into `lubochka/israel-workhunt/main`, preserving the five minimal release requirements. The reviewed public parent is [`949ef1a4`](https://github.com/lubochka/israel-workhunt/commit/949ef1a4d4208a80d518c79963096574dba67cfa). No private source commit is merged or cherry-picked into public ancestry.
+
+| Supplied source commit | Reviewed change | Public treatment |
+| --- | --- | --- |
+| [`2420be23`](https://github.com/lubochka/workhunt/commit/2420be232718a72959996491d7f65c76bbd29a72) | Current strong-fit instructions, profile preferences and private reassessment/report changes | Adapt the reusable manual method, current-policy precedence, provisional scoring and private reassessment contract. Exclude populated profile, user confirmations, scores, rows and drafts. |
+| [`a0630075`](https://github.com/lubochka/workhunt/commit/a0630075112b553cd5aa807632fbe9c4695a1099) | Restores the canonical private tracking filename without content changes | No public file equivalent; preserve source history without importing it. |
+| [`940c4a05`](https://github.com/lubochka/workhunt/commit/940c4a05cddfc127271ed39e18ea0af371b0b711) | Merges private tracking/research and temporarily renames the tracking file | No reusable code or guidance to transfer. |
+| [`6c6884f2`](https://github.com/lubochka/workhunt/commit/6c6884f2094f71db527d25d2b108ab46862ef737) | Changes only populated private tracking data | Exclude those records from public content. |
+| [`86511881`](https://github.com/lubochka/workhunt/commit/8651188139cafe1e6f35e86dc7c2ab1582d0b2b6) | Individual-link recovery and source-only labeling in a private report | Already adapted in public `949ef1a4`; preserve that guidance. |
+| [`7b20acea`](https://github.com/lubochka/workhunt/commit/7b20aceab88d0a61fe2f9fc102e77055fe8383fa) | Linked report and complete saved draft set | Already adapted in public `949ef1a4`; do not publish the actual report or letters. |
+
+The GitHub comparison from `86511881` through `a0630075` contains three additional commits and one net changed file, `data/jobs.json`, with 534 additions and no deletions. The merge sequence contributes no hidden reusable code or skill change. The source scoring change itself leaves executable scoring unchanged; this public transfer does not claim an automated rescorer.
+
+### Public behavior and privacy
+
+[The fit authority](../docs/FIT_POLICY.md) selects an explicitly confirmed private manual policy, with no fallback from an invalid selected policy. Generic any-capability alignment, the 100 minus two-per-secondary-gap calculation capped at ten, two configured blocker categories, direct-confirmation provenance and provisional-versus-complete assessment are coherent across the prompt, playbook, fit/report/project skills and source guides. Legacy M/N remains labeled for historical or legacy-method assessments and unchanged executable helpers; it cannot override a selected current manual policy.
+
+Shared profile fields contain only false/null/empty values: no technology selections, candidate experience, adoption date, score or current reassessment path. The existing CV-to-template skill now explains how to record actual user confirmations and explicitly chosen manual preferences privately. Its helper does not map the new policy/overlay targets, and the existing validator does not validate that manual contract; reviewed private edits and readback are documented without implying runtime support. Existing originals, histories, selected CV versions and source evidence remain private.
+
+Current reassessment overlays bind each row to exact opportunity identity and policy provenance. They preserve prior scores, draft bodies, links, fixed windows, saved policies, presentation/application/suppression states and independent actionability. No new qualification, freshness, application or delivery is inferred from a score. Existing project geography and no-proposal-form rules remain intact.
+
+The reference generator distributes the new English fit authority to the same nineteen skills and rejects populated shared fit settings. The exporter additionally rejects populated fit policies and reassessment pointers, preserving all prior forbidden paths, diagnostic rules and the root prompt's exact path/marker/digest safeguard. These are packaging/privacy changes; product runtime, tests, installer, source catalogs, upstream snapshots and license bytes remain unchanged.
+
+### Review and checks performed
+
+Independent semantic and privacy/template reviews inspected the actual canonical candidate. Four active wording findings were repaired: the project-source paragraph, placement-map fit record, runtime legacy-score statement and the version-neutral exemption. The prompt now distinguishes a completed full-description assessment from a supported provisional discovery. The semantic reviewer read back those corrections and accepted the canonical result.
+
+Bounded static inspection covers UTF-8 files, English prose/comments/docstrings, JSON/YAML parsing, Python syntax without execution, candidate/private-path/credential patterns, local Markdown targets, empty templates, preserved protected code/catalog/license bytes, provider manifests and content hashes, and the reviewed public-prompt digest. Existing synthetic credential-URL negative fixtures and the unchanged upstream README placeholder link are identified as baseline exceptions, not newly introduced secrets or links. Pattern inspection is bounded; it is not a universal secret-detection claim.
+
+The first package-inventory check found three obsolete generated source-reference copies left after a link changed. Each was confirmed byte-identical to its previous owned-manifest hash before removal. Direct mapping of the new shared fit reference also removed redundant generated duplicates; ownership checks were preserved. The subsequent static check passed with 2,890 tracked ordinary text files, 394 JSON files, 76 YAML files, 174 Python placements (33 unique contents), 695 unchanged license/notice files, and nineteen skills / 730 owned files in each of the three provider roots. Provider manifests account for every retained file.
+
+The current prompt SHA-256 is `9cdbf9dfa85e695477363725e090f9065eb573789b8b9ca77e97aa90dd6a0dbe`, matching the exporter pin. Final synchronization, static readback and clean-export/tree equality are checked after this validation text is staged. Exact content-tree and publication receipts are kept outside the release to avoid self-referential hashes. Publication must preserve the inspected current public parent and use a non-forced update; a moved remote head requires reconciliation first.
+
+No product tests, profile setup, automated qualifier, collector, renderer, packet workflow, job search, live platform/API probe, account connection, application, message or personal skill installation was executed. Repository reference generation, static inspection and export packaging do not prove future skill behavior or automated fit-policy support. Earlier test counts below remain historical.
 
 ## CV setup prompt documentation acceptance — 2026-11-27
 
