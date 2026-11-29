@@ -26,6 +26,10 @@ Follow the current request or invoked complete manual-search workflow for candid
 
 Complete an identity first shown in this run's progress with a final card/draft when qualified, labeled already shown in progress and counted once. Pre-run presented/applied/declined items do not become new; retain history and suppression when explaining an actual filter decision. Report GitHub checkpoint completion only after a successful requested write to an explicitly authorized private destination, with commit/link; never publish populated progress here or claim a failed save succeeded.
 
+Use the [actual-presentation contract](references/tracking.md#actual-chat-presentations) for every delivered candidate, including unverified rows and filtering explanations. When persistence is authorized, retain `history.previously_presented_in_chat`, append evidence-backed `history.presentation_events`, and keep distinct run `presented_ids` separate from qualification, `reported_new_ids`, drafts and submissions. A zero qualifying count does not mean nothing was shown. Record delivery evidence, run context, surface, kind and qualification at delivery; leave an unobserved `presented_at` null and keep recording time separate. A planned reply or saved report is not delivered; preview-only requests still write nothing.
+
+An independently evidenced actionable change to a previously unresolved lead may appear once as a labeled update when requested or relevant. Show its earlier state and new evidence, count zero new leads, and preserve applied/declined suppression. The helpers do not implement run-aware presentation handling; never clear history flags to force a same-run completion or older update through them.
+
 ## Workspace resolution
 
 Run this skill's `scripts/resolve_workspace.py [--workspace PATH]` when the workspace is uncertain. Precedence is explicit path, current checkout, then private `workspace.local.json` fallback; `workspace.json` is an unbound portable descriptor. Shared references under `references/workspace/` point to exact files in that resolved workspace; private records and CVs are never bundled. Keep automatic skill selection enabled.

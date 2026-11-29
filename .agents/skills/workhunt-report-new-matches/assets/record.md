@@ -38,6 +38,11 @@ For an identified paid project, show and pass geography on available evidence un
 Use the configured report language. Label every draft `Draft — not sent`; do not invent a response channel, field, attachment, price, availability or commitment. Route inspection later requires a separate explicit platform-response preparation or exact route-inspection request.
 
 - Presentation context: {{first_in_this_run_or_pre_run_presentation}}
+- Actual delivered message/reference, surface, kind and evidenced run: {{delivery_evidence_and_context}}
+- Observed delivery time, or null when unknown; separate recording time: {{presented_at_and_recorded_at}}
+- Qualification at delivery, preserving false or unknown: {{qualified_at_presentation}}
+- Distinct run presented IDs, separate from qualified/reported-new/submitted IDs: {{presentation_count_reconciliation}}
+- Prior unresolved state and independently evidenced actionable change, if this is an update; zero new leads: {{prior_state_and_update_evidence}}
 - Current status and independent missing checks: {{actual_status_and_limits}}
 - Explicit conflicting geographic restriction, if any; quote/source/conflict reason: {{restriction_evidence}}
 - Ambiguous/preference wording disclosed while showing: {{disclosed_wording}}
@@ -45,3 +50,5 @@ Use the configured report language. Label every draft `Draft — not sent`; do n
 - Requested private checkpoint result, actual commit/link or failure only: {{private_save_result}}
 
 Use this record for requested candidate visibility as well as completed cards. Unscored, below-threshold and excluded candidates retain their actual status and receive no qualifying recommendation draft. A geography pass does not establish the other qualification gates. Completed records remain private.
+
+Fill delivery fields only after observed chat delivery under an authorized persistence request. A draft or saved report is not delivered; do not premark a planned final reply. Preview-only requests leave canonical files unchanged. Use the tracking contract for presentation events and preserve prior flags/suppressions; current helpers have no run-aware completion behavior.
