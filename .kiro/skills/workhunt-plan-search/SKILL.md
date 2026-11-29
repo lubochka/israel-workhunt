@@ -28,6 +28,8 @@ For requested source expansion, consult [AIHawk candidates](references/workspace
 
 Carry the active request or invoked manual-search workflow's progress cadence into the brief. When it calls for candidate-level updates, plan actual international job/project candidates and exclusion evidence after at most five tool calls, including unscored or below-threshold candidates without calling them qualified. A batch with none reports the actual checked sources. Plan same-run completion labels and counting once; older presentations/suppressions remain separate. GitHub checkpoints apply only when explicitly requested for an authorized private destination, never this public repository.
 
+Plan [bounded recovery](references/tracking.md#bounded-runs-and-interrupted-run-recovery) before treating interrupted work as a new search. Preserve selected checkpoints and each saved window, record explicit execution limits and reserve final delivery/save capacity. Capture any requested full-review/draft scope separately from ordinary qualification using the [review contract](references/tracking.md#complete-candidate-review-and-requested-drafts); such a request permits labeled unsent review drafts without making unqualified candidates new matches. Planning starts no discovery or persistence.
+
 ## Workspace resolution
 
 Run this skill's `scripts/resolve_workspace.py [--workspace PATH]` when the workspace is uncertain. Precedence is explicit path, current checkout, then private `workspace.local.json` fallback; `workspace.json` is an unbound portable descriptor. Shared references under `references/workspace/` point to exact files in that resolved workspace; private records and CVs are never bundled. Keep automatic skill selection enabled.

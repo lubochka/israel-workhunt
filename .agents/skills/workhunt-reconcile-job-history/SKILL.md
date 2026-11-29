@@ -5,6 +5,8 @@ description: Compare employment/project identities against prior reports, suppre
 
 # Reconcile history
 
+Apply [bounded recovery](references/tracking.md#bounded-runs-and-interrupted-run-recovery) when continuing saved work and [concurrent private checkpoints](references/tracking.md#concurrent-private-checkpoints) before an authorized save. Reconcile against the current branch head and canonical histories, preserve each source run and all concurrent events, and verify the resulting commit/content. A report threshold or review draft changes neither suppression nor qualification; unknown chat delivery cannot be inferred from a saved report.
+
 Read the private profile/evidence ledger and `docs/skills/WORKHUNT_CONTEXT.md` in the selected workspace. The latter is a project reference; installed packages carry a shared copy in `references/context.md`. Use `references/playbook.md` and `references/tracking.md` when installed outside the repository. Do not infer candidate criteria from this package. Preserve user scope, privacy, uncertainty and actual evidence. Use public read-only sources or isolated hidden browsing; no personal desktop, tabs, profile or credentials.
 
 

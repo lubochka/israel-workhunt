@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent
 FORBIDDEN_PARTS = {".git", ".workhunt", "__pycache__", ".venv", "tmp", "output", "validation", "data", "runs", "fixture-runs", "outcomes", "reports", "logs"}
 FORBIDDEN_NAMES = {"profile.json", "profile-evidence.json", "professional-summary.md", "cv-manifest.json", "applications.json", "reviews.json", "manual-opportunities.json", ".env", "workspace.local.json", "source-health.json", "employer-overrides.json", "legacy-collector-5f723c0.json", "generate_legacy_brief_fixture.py", "workhunt_prompt.md"}
 # Only this reviewed, parameterized public variant may use the otherwise private prompt name.
-PUBLIC_PROMPT_SHA256 = "00623640b70f3325921d115cc6ce8f58560738bf949b8d81ce15d3213e9d11af"
+PUBLIC_PROMPT_SHA256 = "14851bf4bad381c2cc40dc20c9b3af3e986e8e9e9261b53b98d9c7d4a746e5ef"
 PUBLIC_PROMPT_MARKER = b"<!-- Workhunt public prompt: unfilled candidate-configured workflow; completed requests stay private. -->"
 FORBIDDEN_SUFFIXES = {".pdf", ".docx", ".doc", ".pem", ".key", ".pyc", ".pyo"}
 PRIVATE_DIAGNOSTIC_FIELDS = {"binding", "ignored_observation", "ignored_attempts", "other_observations", "project_scope", "stack_check"}

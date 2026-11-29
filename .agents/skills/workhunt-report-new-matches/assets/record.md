@@ -1,5 +1,14 @@
 # Report new matches record
 
+- Requested review/draft scope and threshold, if explicit; instruction provenance: {{review_and_draft_scope}}
+- Selected new/recovered runs, saved windows and checkpoint references: {{run_and_recovery_context}}
+- Recovered evidence versus checks performed now: {{evidence_freshness_and_provenance}}
+- Row/known-unique/presented/qualified-new/draft/submission totals and unresolved aliases: {{distinct_counts_and_limits}}
+- Score percentage with supported M/N, or not scored with missing-denominator reason: {{supported_score_or_limitation}}
+- Ordinary qualified draft or expressly requested review draft; actual exclusions/limits kept outside paste-ready text: {{draft_kind_and_limits}}
+
+Use the complete-review contract for an explicitly requested broader draft set. It takes precedence over the ordinary no-letter defaults below only for labeled unsent review drafts, preserving qualification, history and zero new-qualified credit. Empty placeholders are not observed facts or executable settings.
+
 - Title/ID: {{title_id}}
 - engagement type: {{engagement_type}}
 - listing URL: {{listing_url}}

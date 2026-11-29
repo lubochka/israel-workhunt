@@ -12,9 +12,12 @@ This is an unfilled request template, not execution authority. Fill it only from
 - Current employment work-location policy: {{base_country}}, {{work_path}}, {{explicit_exclusion_conditions}}, {{unknown_eligibility_handling}}. Read current private policy and its provenance; do not infer citizenship, permits or preferences from CV location. Manual paid client projects use the available-evidence geographic screen below; no stated conflicting restriction means show and pass.
 - Manual project-policy provenance: {{current_instruction_source_and_date}}. Keep the actual instruction and assessment in existing private notes; this is not a new executable profile field or a change to saved briefs.
 - Run type and execution context: {{run_type}}, {{execution_context}}
+- Invocation mode and recovered run/checkpoint references, if continuing: {{new_search_or_continuation_or_report_only}}, {{source_run_ids_and_checkpoints}}. Preserve each saved window and provenance.
 - Fixed anchor/time zone and source windows: {{run_anchor}}, {{time_zone}}, {{source_windows}}
 - Explicit one-run override, if authorized: {{override_and_current_authorization}}. No duration here is a standing default. Preserve saved run bounds when reusing history.
 - Requested minimum and optional cap: {{requested_minimum}}, {{optional_result_cap}}
+- Explicit execution limits: {{deadline_or_elapsed_limit}}, {{maximum_rounds}}, {{maximum_tool_operations}}, {{progress_cadence}}. Include setup, recovery, delivery and persistence; reserve closing time and calls. Leave unspecified limits unconfigured.
+- Explicit full-review and local-draft scope, if requested: {{candidate_review_scope}}, {{review_draft_threshold_percent}}, {{draft_scope}}. These private request notes add no runtime fields or standing defaults and do not lower ordinary qualification.
 - Report language and destination: {{language}}, {{destination}}
 - Progress visibility: show actual identified international job/project candidates, status and filtering evidence after at most five tool calls during the invoked manual search; preserve any stricter current cadence.
 - Remote checkpoints, only if explicitly requested: {{authorized_private_repository}}, {{checkpoint_branch}}, {{permitted_checkpoint_content}}. Verify repository privacy; never save populated records to this public checkout.
@@ -22,6 +25,8 @@ This is an unfilled request template, not execution authority. Fill it only from
 - Permitted research methods and boundaries: {{current_authorized_methods}}
 
 Resolve the latest explicit instruction into one complete brief before research. Its minimum/cap, fixed bounds and source selection govern the run; current profile preferences fill only unspecified new-run settings. A pasted or reviewed template never starts a search.
+
+Use the tracking contract for bounded recovery, complete candidate review and concurrent private checkpoints. Account for all requested rows, statuses, supported scores and gaps; use `not scored` when no reliable denominator exists. An expressly requested broader draft set takes precedence over the default promising table and no-letter rules below. Label unqualified letters `Review draft; not a qualified recommendation; not sent`; preserve independent gates, suppressions and zero new-qualified credit. A continuation does not reset spent limits unless the user provides a new budget, or regenerate historical search windows. Read back a requested private save against the reconciled current head before reporting it complete.
 
 Require exact full-listing identity and requirements, supported publication/refresh events, fit and history checks. Employment and employee-style contracts retain current country/work-path eligibility and exact application-route verification. Remote labels, publisher nationality and sponsorship wording do not establish legal status; keep unresolved employment eligibility outside recommendations.
 
