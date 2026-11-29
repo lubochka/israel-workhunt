@@ -4,6 +4,9 @@
 - Selected new/recovered runs, saved windows and checkpoint references: {{run_and_recovery_context}}
 - Recovered evidence versus checks performed now: {{evidence_freshness_and_provenance}}
 - Row/known-unique/presented/qualified-new/draft/submission totals and unresolved aliases: {{distinct_counts_and_limits}}
+- Individual-detail/mirror, source-only and no-evidenced-URL row totals; sum equals retained rows: {{link_coverage_by_row}}
+- Remaining individual-detail-link shortfall and bounded recovery limits: {{individual_link_shortfall}}
+- Saved/requested draft identities reconciled with retained drafts or specific limitations: {{draft_coverage_and_preservation}}
 - Score percentage with supported M/N, or not scored with missing-denominator reason: {{supported_score_or_limitation}}
 - Ordinary qualified draft or expressly requested review draft; actual exclusions/limits kept outside paste-ready text: {{draft_kind_and_limits}}
 
@@ -12,6 +15,9 @@ Use the complete-review contract for an explicitly requested broader draft set. 
 - Title/ID: {{title_id}}
 - engagement type: {{engagement_type}}
 - listing URL: {{listing_url}}
+- Link purpose: individual detail/mirror, source only, or no evidenced URL: {{link_evidence_kind}}
+- Source run/row, exact identity or evidenced alias, original support URL and recovered-link provenance: {{link_recovery_provenance}}
+- Saved versus current access observation, time and direct-link limitation: {{link_access_observation}}
 - employment verified application URL/navigation: {{employment_application_url}}
 - project actual supporting source and direct-link limitation, if any: {{project_supporting_source_and_link_limit}}
 - city/country: {{city_country}}
@@ -58,6 +64,6 @@ Use the configured report language. Label every draft `Draft — not sent`; do n
 - Current-run progress reference and final completion label; count this identity at most once: {{progress_completion_context}}
 - Requested private checkpoint result, actual commit/link or failure only: {{private_save_result}}
 
-Use this record for requested candidate visibility as well as completed cards. Unscored, below-threshold and excluded candidates retain their actual status and receive no qualifying recommendation draft. A geography pass does not establish the other qualification gates. Completed records remain private.
+Use this record for requested candidate visibility as well as completed cards. Make evidenced URLs clickable and label a board/shared-thread/parent-index fallback `Source only; individual details not recovered` when it does not identify an individual detail or brief destination. Classify by evidenced identity, not page type. If no evidenced URL exists, keep the row and disclose the missing link. Link coverage does not establish open status or qualification. A link-only repair preserves the complete draft bodies, labels and history; reconcile table and draft content after saving. Unscored, below-threshold and excluded candidates retain their actual status and receive no qualifying recommendation draft. A geography pass does not establish the other qualification gates. Completed records remain private.
 
 Fill delivery fields only after observed chat delivery under an authorized persistence request. A draft or saved report is not delivered; do not premark a planned final reply. Preview-only requests leave canonical files unchanged. Use the tracking contract for presentation events and preserve prior flags/suppressions; current helpers have no run-aware completion behavior.
